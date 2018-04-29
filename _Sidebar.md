@@ -1,4 +1,4 @@
-Main
+## Main
 * [[Home]]
 
-How it Works
+## How it Works
