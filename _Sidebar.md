@@ -1,3 +1,4 @@
-Home
+Main
+* [[Home]]
 
 How it Works
