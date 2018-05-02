@@ -26,8 +26,8 @@ const bench = require('fastbench')
 const fs = require('fs')
 var dest = fs.createWriteStream('/dev/null')
 
-const plog = pino(dest)
 const jlog = jrep.create({stream: dest})
+const plog = pino(dest)
 
 const run = bench([
   function jrep (done) {
