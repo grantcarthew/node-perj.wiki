@@ -1,5 +1,7 @@
 ## Main
+
 * [[Home]]
+* [[Performance]]
 
 ## How it Works
 
