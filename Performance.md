@@ -1,4 +1,4 @@
-## jrep Performance
+## jrep vs pino
 
 The decision to use a flexible logging API has caused a minor performance hit when compared to [pino](https://github.com/pinojs/pino). In `jrep` you can log any number of strings or objects in any order. This was a design decision from the start to enable flexible content in log entries.
 
