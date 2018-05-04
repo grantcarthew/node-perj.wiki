@@ -2,7 +2,7 @@
 
 The decision to use a flexible constructor and logging API has caused a minor performance hit when compared to [pino](https://github.com/pinojs/pino). In `jrep` you can log any number of strings or objects in any order. This was a design decision from the start to enable rich content in log entries.
 
-After performing 1,000,000 log operations the `pino` logger ended up being around 10% to 20% faster. If using the risky _unsafe_ and _extreme_ options with `pino` it will be significantly faster than `jrep`.
+After performing 1,000,000 log operations the `pino` logger ended up being around 10% to 20% faster. If using the risky _unsafe_ and _extreme_ options with `pino`, it will be significantly faster than `jrep`.
 
 If you want the fastest logger and you are happy with the API and resulting JSON output from `pino`, then head over to the [pino repository](https://github.com/pinojs/pino) and have a closer look.
 
