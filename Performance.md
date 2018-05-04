@@ -44,3 +44,24 @@ jrepCommonWithChild*1000000: 47713.016ms
 pinoCommonWithChild*1000000: 23578.636ms
 
 ```
+
+## Results Explained
+
+There are three test cases in the benchmark:
+
+1. Common logging operations.
+1. Common logging operations with an `Error` object.
+1. Common logging operations with a child logger.
+
+### Common Logging
+
+For common logging operations the log API is very flexible. For example you can call `log.info()` with either a single string, multiple strings, single object, multiple objects, or any mix of string and objects as the log arguments. Internally the arguments are seperated into `Strings`, `Errors`, and `Objects` before logging. This is why `jrep` shows a performance hit in the first set of benchmark tests.
+
+### Logging Error Objects.
+
+Error object properties are not enumerable. They need special attention. The `jrep` logger use analysis code from the [serializerr](https://github.com/timoxley/serializerr) package to deconstruct Error objects. This will not only log the `message` and `stack` properties, it will log any properties that have been added to the Error object. This Error analysis slows down the logging process for Error objects.
+
+### Child Logger
+
+The constructor options object for `jrep` gets split into two parts, the operation options, and the top level properties. This splitting process slows down the logger when creating child logger objects.
+
