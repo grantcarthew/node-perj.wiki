@@ -26,7 +26,7 @@ If you would like to try out the benchmark yourself, follow these steps:
 
 `npm run benchmark`.
 
-Here are the result of the benchmark running on Lenovo P50 laptop:
+Here are the results of the benchmark running on Lenovo P50 laptop:
 
 ```js
 
