@@ -28,7 +28,7 @@ If you would like to try out the benchmark yourself, follow these steps:
 
 Here are the results of the benchmark running on Lenovo P50 laptop:
 
-```js
+```sh
 
 jrepCommonOperations*1000000: 23901.047ms
 pinoCommonOperations*1000000: 19054.185ms
