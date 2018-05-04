@@ -12,7 +12,7 @@ log.info({foo: 'bar'}, 'hello world')
 
 ```
 
-This performance test was carried out with limited configuration on both `jrep` and `pino`. If using unsafe and extreme options with `pino` it will be significantly faster than `jrep`.
+This performance test was carried out with limited configuration on both `jrep` and `pino`. If using risky _unsafe_ and _extreme_ options with `pino` it will be significantly faster than `jrep`.
 
 If you want the fastest logger and you are happy with the API and resulting JSON output from `pino` then look no further.
 
