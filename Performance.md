@@ -55,7 +55,7 @@ There are three test cases in the benchmark:
 
 ### Common Logging
 
-For common logging operations the log API is very flexible. For example you can call `log.info()` with either a single string, multiple strings, single object, multiple objects, or any mix of string and objects as the log arguments. Internally the arguments are seperated into `Strings`, `Errors`, and `Objects` before logging. This is why `jrep` shows a performance hit in the first set of benchmark tests.
+For common logging operations the `jrep` log API is very flexible. For example you can call `log.info()` with either a single string, multiple strings, single object, multiple objects, or any mix of string and objects as the log arguments. Internally the arguments are seperated into `Strings`, `Errors`, and `Objects` before logging. This is why `jrep` shows a performance hit in the first set of benchmark tests.
 
 ### Logging Error Objects.
 
