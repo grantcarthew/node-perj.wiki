@@ -10,13 +10,23 @@ If you want the fastest logger and you are happy with the API and resulting JSON
 
 If you would like to try out the benchmark yourself, follow these steps:
 
-1. Clone the `jrep` repository:
-   * `git clone https://github.com/grantcarthew/node-jrep`
-1. Change directory into `node-jrep` and run an `npm install`.
-1. Install `pino` (it is not a dependency of `jrep`) `npm install pino`.
-1. Run the benchmark `npm run benchmark`.
+1) Clone the `jrep` repository:
 
-Here is the result of the benchmark running on Lenovo P50 laptop:
+`git clone https://github.com/grantcarthew/node-jrep`
+
+2) Change directory into `node-jrep` and install the package dependencies:
+
+`npm install`
+
+3) The `pino` logger is not a dependency of the `jrep` package. You will need to install `pino`:
+
+`npm install pino`.
+
+4) Run the benchmark:
+
+`npm run benchmark`.
+
+Here are the result of the benchmark running on Lenovo P50 laptop:
 
 ```js
 
