@@ -1,56 +1,36 @@
 ## jrep vs pino
 
-The decision to use a flexible logging API has caused a minor performance hit when compared to [pino](https://github.com/pinojs/pino). In `jrep` you can log any number of strings or objects in any order. This was a design decision from the start to enable flexible content in log entries.
+The decision to use a flexible constructor and logging API has caused a minor performance hit when compared to [pino](https://github.com/pinojs/pino). In `jrep` you can log any number of strings or objects in any order. This was a design decision from the start to enable rich content in log entries.
 
-After performing 1,000,000 log operations the `pino` logger ended up being around 10% to 15% faster or around 2 seconds faster. The following was logged for each cycle of the performance test.
+After performing 1,000,000 log operations the `pino` logger ended up being around 10% to 20% faster. If using the risky _unsafe_ and _extreme_ options with `pino` it will be significantly faster than `jrep`.
+
+If you want the fastest logger and you are happy with the API and resulting JSON output from `pino`, then head over to the [pino repository](https://github.com/pinojs/pino) and have a closer look.
+
+## Benchmark Tests
+
+If you would like to try out the benchmark yourself, follow these steps:
+
+1. Clone the `jrep` repository:
+  * `git clone https://github.com/grantcarthew/node-jrep`
+1. Change directory into `node-jrep` and run an `npm install`.
+1. Install `pino` (it is not a dependency of `jrep`) `npm install pino`.
+1. Run the benchmark `npm run benchmark`.
+
+Here is the result of the benchmark running on Lenovo P50 laptop:
 
 ```js
 
-log.info('hello world')
-log.info({foo: 'bar'})
-log.info({foo: 'bar'}, 'hello world')
-
-```
-
-This performance test was carried out with limited configuration on both `jrep` and `pino`. If using risky _unsafe_ and _extreme_ options with `pino` it will be significantly faster than `jrep`.
-
-If you want the fastest logger and you are happy with the API and resulting JSON output from `pino` then look no further.
-
-Here is the complete code used for the performance test:
-
-```js
-
-const jrep = require('./jrep')
-const pino = require('pino')
-const bench = require('fastbench')
-const fs = require('fs')
-var dest = fs.createWriteStream('/dev/null')
-
-const jlog = jrep.create({stream: dest})
-const plog = pino(dest)
-
-const run = bench([
-  function jrep (done) {
-    jlog.info('hello world')
-    jlog.info({foo: 'bar'})
-    jlog.info({foo: 'bar'}, 'hello world')
-    setImmediate(done)
-  },
-  function pino (done) {
-    plog.info('hello world')
-    plog.info({foo: 'bar'})
-    plog.info({foo: 'bar'}, 'hello world')
-    setImmediate(done)
-  }
-], 1000000)
-
-// Run the tests twice
-run(run)
-
-// Example output. Values swing greatly between each run.
-// jrep*1000000: 17988.165ms
-// pino*1000000: 15746.315ms
-// jrep*1000000: 17391.911ms
-// pino*1000000: 16131.821ms
+jrepCommonOperations*1000000: 23901.047ms
+pinoCommonOperations*1000000: 19054.185ms
+jrepCommonWithError*1000000: 73884.355ms
+pinoCommonWithError*1000000: 63429.441ms
+jrepCommonWithChild*1000000: 48046.529ms
+pinoCommonWithChild*1000000: 24731.097ms
+jrepCommonOperations*1000000: 23381.422ms
+pinoCommonOperations*1000000: 19523.328ms
+jrepCommonWithError*1000000: 73476.008ms
+pinoCommonWithError*1000000: 59666.585ms
+jrepCommonWithChild*1000000: 47713.016ms
+pinoCommonWithChild*1000000: 23578.636ms
 
 ```
