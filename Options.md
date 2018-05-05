@@ -70,7 +70,7 @@ This example changes the levels significantly:
 
 const jrep = require('j-rep')
 const levels = { silly: 100, crazy: 200, nuts: 300 }
-const log = jrep.create({ levels })
+const log = jrep.create({ levels, level: 'silly' })
 
 log.silly('This is a very silly log entry')
 log.crazy('This log entry is just looney!')
