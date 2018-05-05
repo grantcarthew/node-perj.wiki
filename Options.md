@@ -1,11 +1,11 @@
 The below options are supported when creating a log object:
 
-| Name                     | Type   | Default              |
-|--------------------------|--------|----------------------|
-| [ver](#ver-option)       | Number | 1                    |
-| [levels](#levels-option) | Object | Default Levels       |
-| [level](#level-option)   | string | 'info'               |
-| [write](#write-option)   | Object | process.stdout.write |
+| Name                     | Type   | Default                    |
+|--------------------------|--------|----------------------------|
+| [ver](#ver-option)       | Number | 1                          |
+| [levels](#levels-option) | Object | Default Levels (see below) |
+| [level](#level-option)   | string | 'info'                     |
+| [write](#write-option)   | Object | process.stdout.write       |
 
 None of these options are required due to the default values.
 
