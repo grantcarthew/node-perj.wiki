@@ -60,7 +60,7 @@ __Valid:__ Object with keys set to `Number` values.
 
 __Description:__
 
-The `levels` options is used to build the logger level functions. The `Number` value is logged under the `lvl` key.
+The `levels` option is used to build the logger level functions. The `Number` value is logged under the `lvl` key.
 
 __Example:__
 
@@ -82,3 +82,37 @@ log.nuts('And this one is a few screws loose')
 // {"ver":1,"level":"nuts","lvl":300,"time":1525495702934,"msg":"And this one is a few screws loose","data":""}
 
 ```
+
+## `level` Option
+
+__Type:__ `String`
+
+__Default:__ `info`
+
+__Valid:__ One of the `levels` object key values.
+
+__Description:__
+
+The `level` option is used .
+
+__Example:__
+
+This example :
+
+```js
+
+const jrep = require('j-rep')
+const levels = { silly: 100, crazy: 200, nuts: 300 }
+const log = jrep.create({ levels })
+
+log.silly('This is a very silly log entry')
+log.crazy('This log entry is just looney!')
+log.nuts('And this one is a few screws loose')
+
+// Standard out:
+// {"ver":1,"level":"silly","lvl":100,"time":1525495702926,"msg":"This is a very silly log entry","data":""}
+// {"ver":1,"level":"crazy","lvl":200,"time":1525495702930,"msg":"This log entry is just looney!","data":""}
+// {"ver":1,"level":"nuts","lvl":300,"time":1525495702934,"msg":"And this one is a few screws loose","data":""}
+
+```
+
