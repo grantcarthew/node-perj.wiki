@@ -15,7 +15,7 @@ __Type:__ `Number
 
 __Default:__ 1
 
-__Valid:__ Any number you would like to indicate the log version.
+__Valid:__ Any number you would like.
 
 __Description:__
 
