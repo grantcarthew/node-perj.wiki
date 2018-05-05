@@ -2,7 +2,7 @@ The below options are supported when creating a log object:
 
 | Name   | Type   | Default              |
 |--------|--------|----------------------|
-| ver    | Number | 1                    |
+| [ver]()    | Number | 1                    |
 | levels | Object | Default Levels       |
 | level  | string | 'info'               |
 | write  | Object | process.stdout.write |
