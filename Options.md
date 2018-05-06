@@ -178,3 +178,33 @@ log.info('some information')
 // {"level":"error","lvl":30,"time":1525643291716,"message":"some information","data":""}
 
 ```
+
+## `dataKey` Option
+
+__Type:__ `String`
+
+__Default:__ `data`
+
+__Valid:__ Any `String` value.
+
+__Description:__
+
+The value of the `dataKey` is a reserved key for the log output. It can not be disabled. When a log message is output any objects or extra string arguments will be assigned to this key.
+
+This option enables you to change the default `data` key string to some other desired string value.
+
+__Example:__
+
+This example sets the `dataKey` to 'extra' for log output:
+
+```js
+
+const jrep = require('j-rep')
+const log = jrep.create({ dataKey: 'extra' })
+
+log.info('message', { foo: 'bar' })
+
+// Standard out:
+// {"level":"error","lvl":30,"time":1525643291716,"msg":"message","data":{"foo":"bar"}}
+
+```
