@@ -1,4 +1,4 @@
-The following options are reserved and will be in every log string. Apart from `lvl`, you may change them if you are not happy with the defaults:
+The following options can be changed when creating a log object:
 
 | Name                             | Type   | Default                         |
 |----------------------------------|--------|---------------------------------|
