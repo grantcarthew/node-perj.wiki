@@ -148,3 +148,33 @@ log.info('message')
 // {"level":"error","lvl":30,"dateTime":1525643291716,"msg":"message","data":""}
 
 ```
+
+## `messageKey` Option
+
+__Type:__ `String`
+
+__Default:__ `msg`
+
+__Valid:__ Any `String` value.
+
+__Description:__
+
+The value of the `messageKey` is a reserved key for the log output. It can not be disabled. When a log message is output the first string value detected as either a string argument or `Error` message will be set on this key.
+
+This option enables you to change the default `msg` key string to some other desired string value.
+
+__Example:__
+
+This example sets the `messageKey` to 'message' for log output:
+
+```js
+
+const jrep = require('j-rep')
+const log = jrep.create({ messageKey: 'message' })
+
+log.info('some information')
+
+// Standard out:
+// {"level":"error","lvl":30,"time":1525643291716,"message":"some information","data":""}
+
+```
