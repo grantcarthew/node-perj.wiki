@@ -1,11 +1,12 @@
-The below options are supported when creating a log object:
+The following options are reserved and will be in every log string. Apart from `lvl`, you may change them if you are not happy with the defaults:
 
-| Name                     | Type   | Default                    |
-|--------------------------|--------|----------------------------|
-| [ver](#ver-option)       | Number | 1                          |
-| [levels](#levels-option) | Object | Default Levels (see below) |
-| [level](#level-option)   | string | 'info'                     |
-| [write](#write-option)   | Object | process.stdout.write       |
+| Name                             | Type   | Default                         |
+|----------------------------------|--------|---------------------------------|
+| [levels](#levels-option)         | Object | Default Levels (see below)      |
+| [level](#level-option)           | String | 'info'                          |
+| [write](#write-option)           | Object | process.stdout.write            |
+| [messageKey](#messageKey-option) | String | 'msg'                           | 
+| [dataKey](#dataKey-option)       | String | 'data'                          |
 
 None of these options are required due to the default values.
 
