@@ -97,7 +97,7 @@ __Valid:__ Any `String` value.
 
 __Description:__
 
-The `levelNumberKey` is a reserved key for the log output. It holds the number associated with the level of the log message. If you use the statement `log.debug('message')` the `lvl` value in the log output will be set to `20` by default.
+The `levelNumberKey` is a reserved key for the log output. It can not be disabled. It holds the number associated with the level of the log message. If you use the statement `log.debug('message')` the `lvl` value in the log output will be set to `20` by default.
 
 This option enables you to change the default `lvl` key string to some other desired string value.
 
