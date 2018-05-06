@@ -5,7 +5,7 @@ The following options can be changed when creating a log object. None of these o
 | [levels](#levels-option)                 | Object   | Default Levels (see below)      |
 | [level](#level-option)                   | String   | 'info'                          |
 | [levelNumberKey](#levelnumberkey-option) | String   | 'lvl'                           |
-| [timeKey](#timekey-option)               | String   | 'time'                          |
+| [dateTimeKey](#datetimekey-option)           | String   | 'time'                          |
 | [messageKey](#messageKey-option)         | String   | 'msg'                           | 
 | [dataKey](#dataKey-option)               | String   | 'data'                          |
 | [write](#write-option)                   | Function | process.stdout.write            |
