@@ -113,7 +113,7 @@ const log = jrep.create({ levelNumberKey: 'levelNo' })
 log.info('message')
 
 // Standard out:
-// {"level":"error","levelNo":30,"time":1525643291716,"msg":"message","data":""}
+// {"level":"info","levelNo":30,"time":1525643291716,"msg":"message","data":""}
 
 ```
 
@@ -145,7 +145,7 @@ const log = jrep.create({ dateTimeKey: 'dateTime' })
 log.info('message')
 
 // Standard out:
-// {"level":"error","lvl":30,"dateTime":1525643291716,"msg":"message","data":""}
+// {"level":"info","lvl":30,"dateTime":1525643291716,"msg":"message","data":""}
 
 ```
 
@@ -175,7 +175,7 @@ const log = jrep.create({ messageKey: 'message' })
 log.info('some information')
 
 // Standard out:
-// {"level":"error","lvl":30,"time":1525643291716,"message":"some information","data":""}
+// {"level":"info","lvl":30,"time":1525643291716,"message":"some information","data":""}
 
 ```
 
@@ -205,6 +205,43 @@ const log = jrep.create({ dataKey: 'extra' })
 log.info('message', { foo: 'bar' })
 
 // Standard out:
-// {"level":"error","lvl":30,"time":1525643291716,"msg":"message","data":{"foo":"bar"}}
+// {"level":"info","lvl":30,"time":1525643291716,"msg":"message","data":{"foo":"bar"}}
 
 ```
+
+## `write` Option
+
+__Type:__ `Function`
+
+__Default:__ `process.stdout.write.bind(process.stdout)`
+
+__Valid:__ Any `Function` that accepts one argument.
+
+__Description:__
+
+By default `jrep` will send all log output to the process standard output. This can be changed by setting the `write` option to function. The function must accept one argument which will contain the log output in the form of a JSON string.
+
+See the [write]() document for more details.
+
+__Example:__
+
+This example changes the write option to a function:
+
+```js
+
+const jrep = require('j-rep')
+
+function newWriteFunction (logJson) {
+  // Do something with the logJson string.
+}
+
+const log = jrep.create({ write: newWriteFunction })
+
+log.info('message', { foo: 'bar' })
+
+// The logJson value in the newWriteFunction will be set to the following string:
+// {"level":"info","lvl":30,"time":1525643291716,"msg":"message","data":{"foo":"bar"}}
+
+```
+
+
