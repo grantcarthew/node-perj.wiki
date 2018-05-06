@@ -66,7 +66,7 @@ __Description:__
 
 The `level` option is used to determine the logging level. Setting this value to the key with the highest number such as 'fatal' will prevent all log messages except 'fatal' messages. Setting it to the key with lowest number such as 'trace' will cause all log messages to be output. The default value of 'info' will cause the logger to output 'fatal', 'error', 'warn', and 'info' messages. The remaining 'debug' and 'trace' messages will be suppressed.
 
-The level number such as `30` for the 'info' level, is output with the log output under the `lvl` key by default.
+The level number such as `30` for the 'info' level, is sent with the log output under the `lvl` key by default.
 
 __Example:__
 
@@ -87,3 +87,32 @@ log.fatal('As will this one.')
 
 ```
 
+## `levelNumberKey` Option
+
+__Type:__ `String`
+
+__Default:__ `lvl`
+
+__Valid:__ Any `String` value.
+
+__Description:__
+
+The `levelNumberKey` is a reserved key for the log output. It holds the number associated with the level of the log message. If you use the statement `log.debug('message')` the `lvl` value in the log output will be set to `20` by default.
+
+This option enables you to change the default `lvl` key string to some other desired string value.
+
+__Example:__
+
+This example sets the `levelNumberKey` to 'levelNo' for log output:
+
+```js
+
+const jrep = require('j-rep')
+const log = jrep.create({ levelNumberKey: 'levelNo' })
+
+log.info('message')
+
+// Standard out:
+// {"level":"error","levelNo":30,"time":1525643291716,"msg":"message","data":""}
+
+```
