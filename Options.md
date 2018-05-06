@@ -1,22 +1,14 @@
 The following options can be changed when creating a log object. None of these options are required due to the default values:
 
-| Name                             | Type   | Default                         |
-|----------------------------------|--------|---------------------------------|
-| [levels](#levels-option)         | Object | Default Levels (see below)      |
-| [level](#level-option)           | String | 'info'                          |
-| [write](#write-option)           | Object | process.stdout.write            |
-| [messageKey](#messageKey-option) | String | 'msg'                           | 
-| [dataKey](#dataKey-option)       | String | 'data'                          |
-
-The following keys are reserved and will always be present in log strings. Do not provide these as options when creating the logger unless you are changing the defaults above. Both `lvl` and `time` are not options and will be in the log output:
-
-| Name                             | Type   | Value                                     |
-|----------------------------------|--------|-------------------------------------------|
-| [level](#level-option)           | String | The level of the log output               |
-| [lvl](#levels-option)            | Number | The numeric value of the log level        |
-| [time](#write-option)            | Date   | The Date / Time of the log output         |
-| [msg](#messageKey-option)        | String | The first string argument of the log call | 
-| [data](#dataKey-option)          | String | Objects and extra string arguments        |
+| Name                                     | Type     | Default                         |
+|------------------------------------------|----------|---------------------------------|
+| [levels](#levels-option)                 | Object   | Default Levels (see below)      |
+| [level](#level-option)                   | String   | 'info'                          |
+| [levelNumberKey](#levelnumberkey-option) | String   | 'lvl'                           |
+| [timeKey](#timekey-option)               | String   | 'time'                          |
+| [messageKey](#messageKey-option)         | String   | 'msg'                           | 
+| [dataKey](#dataKey-option)               | String   | 'data'                          |
+| [write](#write-option)                   | Function | process.stdout.write            |
 
 ## `levels` Option
 
