@@ -27,11 +27,11 @@ __Default:__
 }
 ```
 
-__Valid:__ Object with keys set to `Number` values.
+__Valid:__ `Object` with keys set to `Number` values.
 
 __Description:__
 
-The `levels` option is used to build the logger level functions. The `Number` value is logged under the `lvl` key.
+The `levels` option is used to build the logger level functions. The `Number` value is logged under the `lvl` key by default.
 
 __Example:__
 
@@ -48,9 +48,9 @@ log.crazy('This log entry is just looney!')
 log.nuts('And this one is a few screws loose')
 
 // Standard out:
-// {"ver":1,"level":"silly","lvl":100,"time":1525495702926,"msg":"This is a very silly log entry","data":""}
-// {"ver":1,"level":"crazy","lvl":200,"time":1525495702930,"msg":"This log entry is just looney!","data":""}
-// {"ver":1,"level":"nuts","lvl":300,"time":1525495702934,"msg":"And this one is a few screws loose","data":""}
+// {"level":"silly","lvl":100,"time":1525495702926,"msg":"This is a very silly log entry","data":""}
+// {"level":"crazy","lvl":200,"time":1525495702930,"msg":"This log entry is just looney!","data":""}
+// {"level":"nuts","lvl":300,"time":1525495702934,"msg":"And this one is a few screws loose","data":""}
 
 ```
 
