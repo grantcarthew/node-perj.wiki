@@ -97,7 +97,7 @@ __Valid:__ Any `String` value.
 
 __Description:__
 
-The `levelNumberKey` is a reserved key for the log output. It can not be disabled. It holds the number associated with the level of the log message. If you use the statement `log.debug('message')` the `lvl` value in the log output will be set to `20` by default.
+The value of the `levelNumberKey` is a reserved key for the log output. It can not be disabled. It holds the number associated with the level of the log message. If you use the statement `log.debug('message')` the `lvl` value in the log output will be set to `20` by default.
 
 This option enables you to change the default `lvl` key string to some other desired string value.
 
@@ -114,5 +114,37 @@ log.info('message')
 
 // Standard out:
 // {"level":"error","levelNo":30,"time":1525643291716,"msg":"message","data":""}
+
+```
+
+## `dateTimeKey` Option
+
+__Type:__ `String`
+
+__Default:__ `time`
+
+__Valid:__ Any `String` value.
+
+__Description:__
+
+The value of the `dateTimeKey` is a reserved key for the log output. It can not be disabled. When a log message is output, this key will hold a number representing the milliseconds elapsed between 1 January 1970 00:00:00 UTC and the given date.
+
+See [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/getTime) for more detail.
+
+This option enables you to change the default `time` key string to some other desired string value.
+
+__Example:__
+
+This example sets the `dateTimeKey` to 'dateTime' for log output:
+
+```js
+
+const jrep = require('j-rep')
+const log = jrep.create({ dateTimeKey: 'dateTime' })
+
+log.info('message')
+
+// Standard out:
+// {"level":"error","lvl":30,"dateTime":1525643291716,"msg":"message","data":""}
 
 ```
