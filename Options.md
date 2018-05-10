@@ -150,6 +150,38 @@ log.info('message')
 
 ```
 
+## `dateTimeFunction` Option
+
+__Type:__ `Function`
+
+__Default:__ `dateTimeFunctions.epoch` which is a function that returns `Date.now()`
+
+__Valid:__ A function that returns a JSON data number or string.
+
+__Description:__
+
+The `dateTimeFunction` options gives you full control over the date or time format of the JSON output for the `dateTimeKey` value.
+
+To save you having to write the date time functions for epoch time, unix time, and iso string, there is a member of the logger with these functions created for you to use. See [[log.dateTimeFunctions]] for more detail.
+
+This option enables you to change the default `time` value in the JSON log output to any format or value you like.
+
+__Example:__
+
+This example sets the `dateTimeFunction` to produce an ISO string for log output:
+
+```js
+
+const jrep = require('j-rep')
+const log = jrep.create({ dateTimeFunction: jrep.dateTimeFunctions.iso })
+
+log.info('message')
+
+// Standard out:
+// {"level":"info","lvl":30,"dateTime":1525643291716,"msg":"message","data":""}
+
+```
+
 ## `messageKey` Option
 
 __Type:__ `String`
