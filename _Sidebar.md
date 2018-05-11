@@ -21,5 +21,6 @@
 ### perj
 
 * [[perj.create]]
+* [[perj.dateTimeFunctions]]
 
 ### logger
