@@ -8,7 +8,7 @@
 * [[Options]]
   * [[levels]]
   * [[level]]
-  * [[levelKey]]
+  * [[levelKey|levelkey]]
   * [[levelNumberKey]]
   * [[dateTimeKey]]
   * [[dateTimeFunction]]
@@ -23,4 +23,4 @@
 * [[perj.create]]
 * [[perj.dateTimeFunctions]]
 
-### logger
+### log
