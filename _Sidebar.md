@@ -6,6 +6,7 @@
 ## How it Works
 
 * [[Options]]
+  * [[level]]
 
 ## API
 
