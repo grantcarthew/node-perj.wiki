@@ -9,11 +9,11 @@
   * [[levels]]
   * [[level]]
   * [[levelKey|levelkey]]
-  * [[levelNumberKey]]
-  * [[dateTimeKey]]
-  * [[dateTimeFunction]]
-  * [[messagekey]]
-  * [[dataKey]]
+  * [[levelNumberKey|levelnumberkey]]
+  * [[dateTimeKey|datetimekey]]
+  * [[dateTimeFunction|datetimefunction]]
+  * [[messageKey|messagekey]]
+  * [[dataKey|datakey]]
   * [[write]]
 
 ## API
@@ -24,3 +24,14 @@
 * [[perj.dateTimeFunctions]]
 
 ### log
+
+*  [[log.level]]
+*  [[log.levels]]
+*  [[log.addLevel]]
+*  [[log.write]]
+*  [[log.child]]
+*  [[log.stringify]]
+*  [[log.json]]
+
+
+
