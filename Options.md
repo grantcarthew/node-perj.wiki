@@ -6,7 +6,7 @@ The following options can be changed when creating a log object. None of these o
 | [level](#level-option)                        | String     | 'info'                          |
 | [levelNumberKey](#levelnumberkey-option)      | String     | 'lvl'                           |
 | [dateTimeKey](#datetimekey-option)            | String     | 'time'                          |
-| [dateTimeFunction](#datetimefunction-option)  | Function   | jrep.dateTimeFunctions.epoch    |
+| [dateTimeFunction](#datetimefunction-option)  | Function   | perj.dateTimeFunctions.epoch    |
 | [messageKey](#messagekey-option)              | String     | 'msg'                           | 
 | [dataKey](#datakey-option)                    | String     | 'data'                          |
 | [write](#write-option)                        | Function   | process.stdout.write            |
@@ -40,9 +40,9 @@ This example changes the levels significantly:
 
 ```js
 
-const jrep = require('j-rep')
+const perj = require('perj')
 const levels = { silly: 100, crazy: 200, nuts: 300 }
-const log = jrep.create({ levels, level: 'silly' })
+const log = perj.create({ levels, level: 'silly' })
 
 log.silly('This is a very silly log entry')
 log.crazy('This log entry is just looney!')
@@ -75,8 +75,8 @@ This example sets the log level to 'error' causing only 'error' and 'fatal' log 
 
 ```js
 
-const jrep = require('j-rep')
-const log = jrep.create({ level: 'error' })
+const perj = require('perj')
+const log = perj.create({ level: 'error' })
 
 log.info('This message will not be output by the logger.')
 log.error('This message will be output by the logger.')
@@ -108,8 +108,8 @@ This example sets the `levelNumberKey` to 'levelNo' for log output:
 
 ```js
 
-const jrep = require('j-rep')
-const log = jrep.create({ levelNumberKey: 'levelNo' })
+const perj = require('perj')
+const log = perj.create({ levelNumberKey: 'levelNo' })
 
 log.info('message')
 
@@ -140,8 +140,8 @@ This example sets the `dateTimeKey` to 'dateTime' for log output:
 
 ```js
 
-const jrep = require('j-rep')
-const log = jrep.create({ dateTimeKey: 'dateTime' })
+const perj = require('perj')
+const log = perj.create({ dateTimeKey: 'dateTime' })
 
 log.info('message')
 
@@ -172,8 +172,8 @@ This example sets the `dateTimeFunction` to produce an ISO string for log output
 
 ```js
 
-const jrep = require('j-rep')
-const log = jrep.create({ dateTimeFunction: jrep.dateTimeFunctions.iso })
+const perj = require('perj')
+const log = perj.create({ dateTimeFunction: perj.dateTimeFunctions.iso })
 
 log.info('message')
 
@@ -202,8 +202,8 @@ This example sets the `messageKey` to 'message' for log output:
 
 ```js
 
-const jrep = require('j-rep')
-const log = jrep.create({ messageKey: 'message' })
+const perj = require('perj')
+const log = perj.create({ messageKey: 'message' })
 
 log.info('some information')
 
@@ -232,8 +232,8 @@ This example sets the `dataKey` to 'extra' for log output:
 
 ```js
 
-const jrep = require('j-rep')
-const log = jrep.create({ dataKey: 'extra' })
+const perj = require('perj')
+const log = perj.create({ dataKey: 'extra' })
 
 log.info('message', { foo: 'bar' })
 
@@ -252,7 +252,7 @@ __Valid:__ Any `Function` that accepts one argument.
 
 __Description:__
 
-By default `jrep` will send all log output to the process standard output. This can be changed by setting the `write` option to function. The function must accept one argument which will contain the log output in the form of a JSON string.
+By default `perj` will send all log output to the process standard output. This can be changed by setting the `write` option to function. The function must accept one argument which will contain the log output in the form of a JSON string.
 
 See the [write]() document for more details.
 
@@ -262,13 +262,13 @@ This example changes the write option to a function:
 
 ```js
 
-const jrep = require('j-rep')
+const perj = require('perj')
 
 function newWriteFunction (logJson) {
   // Do something with the logJson string.
 }
 
-const log = jrep.create({ write: newWriteFunction })
+const log = perj.create({ write: newWriteFunction })
 
 log.info('message', { foo: 'bar' })
 

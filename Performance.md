@@ -1,8 +1,8 @@
-## jrep vs pino
+## perj vs pino
 
-The decision to use a flexible constructor and logging API has caused a minor performance hit when compared to [pino](https://github.com/pinojs/pino). In `jrep` you can log any number of strings or objects in any order. This was a design decision from the start to enable rich content in log entries.
+The decision to use a flexible constructor and logging API has caused a minor performance hit when compared to [pino](https://github.com/pinojs/pino). In `perj` you can log any number of strings or objects in any order. This was a design decision from the start to enable rich content in log entries.
 
-After performing 1,000,000 log operations the `pino` logger ended up being around 10% to 20% faster. If using the risky _unsafe_ and _extreme_ options with `pino`, it will be significantly faster than `jrep`.
+After performing 1,000,000 log operations the `pino` logger ended up being around 10% to 20% faster. If using the risky _unsafe_ and _extreme_ options with `pino`, it will be significantly faster than `perj`.
 
 If you want the fastest logger and you are happy with the API and resulting JSON output from `pino`, then head over to the [pino repository](https://github.com/pinojs/pino) and have a closer look.
 
@@ -10,15 +10,15 @@ If you want the fastest logger and you are happy with the API and resulting JSON
 
 If you would like to try out the benchmark yourself, follow these steps:
 
-1) Clone the `jrep` repository:
+1) Clone the `perj` repository:
 
-`git clone https://github.com/grantcarthew/node-jrep`
+`git clone https://github.com/grantcarthew/node-perj`
 
-2) Change directory into `node-jrep` and install the package dependencies:
+2) Change directory into `node-perj` and install the package dependencies:
 
 `npm install`
 
-3) The `pino` logger is not a dependency of the `jrep` package. You will need to install `pino`:
+3) The `pino` logger is not a dependency of the `perj` package. You will need to install `pino`:
 
 `npm install pino`.
 
@@ -30,17 +30,17 @@ Here are the results of the benchmark running on a Lenovo P50 laptop:
 
 ```sh
 
-jrepCommonOperations*1000000: 23901.047ms
+perjCommonOperations*1000000: 23901.047ms
 pinoCommonOperations*1000000: 19054.185ms
-jrepCommonWithError*1000000: 73884.355ms
+perjCommonWithError*1000000: 73884.355ms
 pinoCommonWithError*1000000: 63429.441ms
-jrepCommonWithChild*1000000: 48046.529ms
+perjCommonWithChild*1000000: 48046.529ms
 pinoCommonWithChild*1000000: 24731.097ms
-jrepCommonOperations*1000000: 23381.422ms
+perjCommonOperations*1000000: 23381.422ms
 pinoCommonOperations*1000000: 19523.328ms
-jrepCommonWithError*1000000: 73476.008ms
+perjCommonWithError*1000000: 73476.008ms
 pinoCommonWithError*1000000: 59666.585ms
-jrepCommonWithChild*1000000: 47713.016ms
+perjCommonWithChild*1000000: 47713.016ms
 pinoCommonWithChild*1000000: 23578.636ms
 
 ```
@@ -55,13 +55,13 @@ There are three test cases in the benchmark:
 
 ### Common Logging
 
-For common logging operations the `jrep` log API is very flexible. For example you can call `log.info()` with either a single string, multiple strings, single object, multiple objects, or any mix of string and objects as the log arguments. Internally the arguments are seperated into `Strings`, `Errors`, and `Objects` before logging. This is why `jrep` shows a performance hit in the first set of benchmark tests.
+For common logging operations the `perj` log API is very flexible. For example you can call `log.info()` with either a single string, multiple strings, single object, multiple objects, or any mix of string and objects as the log arguments. Internally the arguments are seperated into `Strings`, `Errors`, and `Objects` before logging. This is why `perj` shows a performance hit in the first set of benchmark tests.
 
 ### Logging Error Objects.
 
-Error object properties are not enumerable. They need special attention. The `jrep` logger use analysis code from the [serializerr](https://github.com/timoxley/serializerr) package to deconstruct Error objects. This will not only log the `message` and `stack` properties, it will log any properties that have been added to the Error object. This Error analysis slows down the logging process for Error objects.
+Error object properties are not enumerable. They need special attention. The `perj` logger use analysis code from the [serializerr](https://github.com/timoxley/serializerr) package to deconstruct Error objects. This will not only log the `message` and `stack` properties, it will log any properties that have been added to the Error object. This Error analysis slows down the logging process for Error objects.
 
 ### Child Logger
 
-The constructor options object for `jrep` gets split into two parts, the operation options, and the top level properties. This splitting process slows down the logger when creating child logger objects.
+The constructor options object for `perj` gets split into two parts, the operation options, and the top level properties. This splitting process slows down the logger when creating child logger objects.
 

@@ -9,8 +9,8 @@
 
 ## API
 
-### jrep
+### perj
 
-* [[jrep.create]]
+* [[perj.create]]
 
 ### logger
