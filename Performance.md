@@ -1,8 +1,14 @@
 ## `perj` vs `pino`
 
-The decision to use a flexible constructor and logging API has caused a minor performance hit when compared to [pino](https://github.com/pinojs/pino). In `perj` you can log any number of strings or objects in any order. This was a design decision from the start to enable rich content in log entries.
+The decision to use a flexible logging API and intelligent error serialization has caused a minor performance hit when compared to [pino](https://github.com/pinojs/pino).
 
-To determine the performance of `perj`, a benchmark file performs three different logging operations on each benchmark run as described below:
+In `perj` you can log any number of strings or objects in any order. This was a design decision from the start to enable rich content in log entries.
+
+When logging `Error` objects with `perj`, the error object is serialized down through the prototype chain looking for any extra data added to the object.
+
+## Benchmark Operations
+
+To determine the performance of `perj`, a benchmark file performs different logging operations on each benchmark run as described below. The benchmark jobs are also performed against `pino` as a comparison:
 
 __Common Operations__
 
