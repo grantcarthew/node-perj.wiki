@@ -8,6 +8,8 @@ One of the goals of `perj` was to ensure the logger worked as fast as possible. 
 * [Run The Test](#run-the-test)
 * [Version Benchmark History](#version-benchmark-history)
 
+_Note:_ The `pino` logger is feature rich and mature. Please consider using [pino](https://www.npmjs.com/package/pino) prior to choosing to use `perj`.
+
 ## `perj` vs `pino`
 
 The decision to use a flexible logging API and intelligent error serialization has caused a minor performance hit when compared to [pino](https://github.com/pinojs/pino).
