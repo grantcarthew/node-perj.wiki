@@ -2,7 +2,7 @@
 
 The decision to use a flexible constructor and logging API has caused a minor performance hit when compared to [pino](https://github.com/pinojs/pino). In `perj` you can log any number of strings or objects in any order. This was a design decision from the start to enable rich content in log entries.
 
-To determine the performance of `perj` a benchmark file performs three different logging operations on each benchmark run as described below:
+To determine the performance of `perj`, a benchmark file performs three different logging operations on each benchmark run as described below:
 
 __Common Operations__
 
@@ -22,7 +22,21 @@ __Common Operations with Child__
 
 To benchmark the creation and use of a child logger the common log operations above are carried out with a new child log object.
 
+## Benchmark Results
 
+When running the benchmark tests over 10 million loops the following performance characteristics were noted.
+
+Common Operations: `perj` appears to be ---%  than `pino`
+Common Operations with Error: `perj` appears to be ---%  than `pino`
+Common Operations with Child: `perj` appears to be ---&  than `pino`
+
+Here are the times for the 10 million loops:
+
+| Operation                    | pino | perj |
+|------------------------------|------|------|
+| Common Operations            |  |  |
+| Common Operations with Error |  | |
+| Common Operations with Child |  |  |
 
 ## Benchmark Tests
 
@@ -38,7 +52,7 @@ If you would like to try out the benchmark yourself, follow these steps:
 
 3) The `pino` logger is not a dependency of the `perj` package. You will need to install `pino`:
 
-`npm install pino`.
+`npm install pino --no-save`.
 
 4) Run the benchmark:
 
