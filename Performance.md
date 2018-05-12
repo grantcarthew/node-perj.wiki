@@ -104,6 +104,7 @@ _Note: Each time the benchmark file is run it will run the tests twice._
 
 ```sh
 
+[2018-05-12] Lenovo P50
 perjCommonOperations*10000000: 211953.173ms
 pinoCommonOperations*10000000: 232990.590ms
 perjCommonWithError*10000000: 363468.663ms
