@@ -5,7 +5,6 @@ One of the goals of `perj` was to ensure the logger worked as fast as possible. 
 * [`perj` vs `pino`](#perj-vs-pino)
 * [Benchmark Operations](#benchmark-operations)
 * [Benchmark Results](#benchmark-results)
-* [Results Explained](#results-explained)
 * [Run The Test](#run-the-test)
 * [Version Benchmark History](#version-benchmark-history)
 
@@ -63,49 +62,15 @@ To benchmark the creation and use of a child logger the common log operations ab
 
 When running the benchmark tests over 10 million loops the following performance characteristics were noted.
 
-Common Operations: `perj` appears to be ---%  than `pino`
+__Common Operations:__ `perj` appears to be ---%  than `pino`
 
-Common Operations with Error: `perj` appears to be ---%  than `pino`
+__Common Operations with Error:__ `perj` appears to be ---%  than `pino`
 
-Common Operations with Child: `perj` appears to be ---&  than `pino`
+__Common Operations with Child:__ `perj` appears to be ---&  than `pino`
 
-Here are the times for the 10 million loops:
+The tests were performed on a Lenovo P50 laptop within a Debian 9 virtual machine.
 
-| Operation                    | pino | perj |
-|------------------------------|------|------|
-| Common Operations            |  |  |
-| Common Operations with Error |  | |
-| Common Operations with Child |  |  |
-
-
-
-Here are the results of the benchmark running on a Lenovo P50 laptop:
-
-```sh
-
-
-
-```
-
-## Results Explained
-
-There are three test cases in the benchmark:
-
-1. Common logging operations.
-1. Common logging operations with an `Error` object.
-1. Common logging operations with a child logger.
-
-### Common Logging
-
-For common logging operations the `perj` log API is very flexible. For example you can call `log.info()` with either a single string, multiple strings, single object, multiple objects, or any mix of string and objects as the log arguments. Internally the arguments are seperated into `Strings`, `Errors`, and `Objects` before logging. This is why `perj` shows a performance hit in the first set of benchmark tests.
-
-### Logging Error Objects.
-
-Error object properties are not enumerable. They need special attention. The `perj` logger use analysis code from the [serializerr](https://github.com/timoxley/serializerr) package to deconstruct Error objects. This will not only log the `message` and `stack` properties, it will log any properties that have been added to the Error object. This Error analysis slows down the logging process for Error objects.
-
-### Child Logger
-
-The constructor options object for `perj` gets split into two parts, the operation options, and the top level properties. This splitting process slows down the logger when creating child logger objects.
+See below for some [history of the benchmark tests](#version-benchmark-history).
 
 ## Run The Test
 
