@@ -8,7 +8,7 @@ When logging `Error` objects with `perj`, the error object is serialized down th
 
 ## Benchmark Operations
 
-To determine the performance of `perj`, a [benchmark file](/benchmarks/benchmark.js) performs different logging operations on each benchmark run. The benchmark jobs are also performed against `pino` as a comparison.
+To determine the performance of `perj`, a [benchmark file](benchmarks/benchmark.js) performs different logging operations on each benchmark run. The benchmark jobs are also performed against `pino` as a comparison.
 
 Both logging packages are configured to have a similar payload when logging a simple message.
 
