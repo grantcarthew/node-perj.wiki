@@ -6,7 +6,7 @@ One of the goals of `perj` was to ensure the logger worked as fast as possible. 
 * [Benchmark Operations](#benchmark-operations)
 * [Benchmark Results](#benchmark-results)
 * [Results Explained](#results-explained)
-* [Run Tests](#run-tests)
+* [Run The Test](#run-the-test)
 
 ## `perj` vs `pino`
 
@@ -104,7 +104,7 @@ Error object properties are not enumerable. They need special attention. The `pe
 
 The constructor options object for `perj` gets split into two parts, the operation options, and the top level properties. This splitting process slows down the logger when creating child logger objects.
 
-## Benchmark Tests
+## Run The Test
 
 If you would like to try out the benchmark yourself, follow these steps:
 
