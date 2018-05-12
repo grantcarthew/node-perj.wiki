@@ -66,11 +66,11 @@ _Note:_ I am not an expert at benchmarks. If there is something I have done wron
 
 When running the benchmark tests over 10 million loops the following performance characteristics were noted:
 
-__Common Operations:__ `perj` appears to be ---%  than `pino`
+__Common Operations:__ `perj` appears to be 8% to 9% __faster__ than `pino`
 
-__Common Operations with Error:__ `perj` appears to be ---%  than `pino`
+__Common Operations with Error:__ `perj` appears to be 12% to 15% __slower__ than `pino`
 
-__Common Operations with Child:__ `perj` appears to be ---&  than `pino`
+__Common Operations with Child:__ `perj` appears to be 5% to 6% __faster__ than `pino`
 
 The tests were performed on a Lenovo P50 laptop within a Debian 9 virtual machine.
 
@@ -102,5 +102,17 @@ If you would like to try out the benchmark yourself, follow these steps:
 
 ```js
 
+perjCommonOperations*10000000: 211953.173ms
+pinoCommonOperations*10000000: 232990.590ms
+perjCommonWithError*10000000: 363468.663ms
+pinoCommonWithError*10000000: 319822.224ms
+perjCommonWithChild*10000000: 249099.569ms
+pinoCommonWithChild*10000000: 265694.501ms
+perjCommonOperations*10000000: 207562.113ms
+pinoCommonOperations*10000000: 224173.990ms
+perjCommonWithError*10000000: 364081.946ms
+pinoCommonWithError*10000000: 310269.152ms
+perjCommonWithChild*10000000: 244835.954ms
+pinoCommonWithChild*10000000: 257366.842ms
 
 ```
