@@ -36,14 +36,3 @@ After having some performance issues with a popular Node.js logging package I de
 There were a couple of things I found a little restrictive within the `pino` API. Specifically I wanted to be able to log content in any order without being tied down to a fixed argument list. I also wanted to ensure all extra log data was nested under a root property.
 
 Using `pino` as a yard stick I created `perj` to meet my goals.
-
-| level   | lvl | When to Use                                         |
-|---------|-----|-----------------------------------------------------|
-| `fatal` | 60  | Stop errors. Process crash.                         |
-| `error` | 50  | Processing failed for a known or unknown reason.    |
-| `warn`  | 40  | Something went wrong however it is not critical.    |
-| `info`  | 30  | Hey Dad? I dug a hole! (see The Castle).            |
-| `debug` | 20  | When you need to find out where something happened. |
-| `trace` | 10  | When you need to know everything that happens.      |
-
-
