@@ -7,6 +7,8 @@ A simple, fast JSON logger.
 
 Documentations is not complete. See the [[WORKLOG]] for more detail.
 
+Use the Wiki side menu on the right to learn how to use `perj`. 👉
+
 ## Goals
 
 The `perj` project has the following goals:
