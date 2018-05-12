@@ -98,6 +98,8 @@ If you would like to try out the benchmark yourself, follow these steps:
 
 ## Version Benchmark History
 
+_Note: Each time the benchmark file is run it will run the tests twice._
+
 ### v0.0.2
 
 ```sh
