@@ -7,6 +7,7 @@ One of the goals of `perj` was to ensure the logger worked as fast as possible. 
 * [Benchmark Results](#benchmark-results)
 * [Results Explained](#results-explained)
 * [Run The Test](#run-the-test)
+* [Version Benchmark History](#version-benchmark-history)
 
 ## `perj` vs `pino`
 
@@ -125,3 +126,12 @@ If you would like to try out the benchmark yourself, follow these steps:
 4) Run the benchmark:
 
 `npm run benchmark`.
+
+## Version Benchmark History
+
+### v0.0.2
+
+```js
+
+
+```
