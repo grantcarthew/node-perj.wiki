@@ -1,8 +1,8 @@
-## `levels` Option
+## perj `levels` Option
 
-__Type:__ `Object`
+### Type: `Object`
 
-__Default:__ 
+### Default:
 
 ```js
 {
