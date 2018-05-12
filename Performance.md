@@ -2,11 +2,11 @@
 
 The decision to use a flexible constructor and logging API has caused a minor performance hit when compared to [pino](https://github.com/pinojs/pino). In `perj` you can log any number of strings or objects in any order. This was a design decision from the start to enable rich content in log entries.
 
-To determine the performance of `perj` a benchmark file performs three different logging operations as described below:
+To determine the performance of `perj` a benchmark file performs three different logging operations on each benchmark run as described below:
 
 __Common Operations__
 
-To benchmark common log operations the log methods are called five times with the following arguments:
+To benchmark common log operations the log methods are called five times per test with the following arguments:
 
 * String message only.
 * Large object.
