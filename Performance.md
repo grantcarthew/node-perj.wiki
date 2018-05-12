@@ -1,3 +1,13 @@
+## `perj` Performance and Benchmark Tests
+
+One of the goals of `perj` was to ensure the logger worked as fast as possible. This document gives a rundown on the benchmarking process.
+
+* [`perj` vs `pino`](#perj-vs-pino)
+* [Benchmark Operations](#benchmark-operations)
+* [Benchmark Results](#benchmark-results)
+* [Results Explained](#results-explained)
+* [Run Tests](#run-tests)
+
 ## `perj` vs `pino`
 
 The decision to use a flexible logging API and intelligent error serialization has caused a minor performance hit when compared to [pino](https://github.com/pinojs/pino).
