@@ -16,6 +16,8 @@ In `perj` you can log any number of strings or objects in any order. This was a 
 
 When logging `Error` objects with `perj`, the error object is serialized down through the prototype chain looking for any extra data added to the object.
 
+It is worth noting that `pino` has some advanced options being [extreme mode](https://getpino.io/#/docs/extreme) and [unsafe](https://getpino.io/#/docs/API?id=parameters). If you enable these options, `pino` will far out perform `perj`.
+
 ## Benchmark Operations
 
 To determine the performance of `perj`, a [benchmark file](/grantcarthew/node-perj/blob/master/benchmarks/benchmark.js) performs different logging operations on each benchmark run. The benchmark jobs are also performed against `pino` as a comparison.
