@@ -15,9 +15,9 @@
 }
 ```
 
-__Valid:__ `Object` with keys set to `Number` values.
+### Valid: `Object` with keys set to `Number` values.
 
-__Description:__
+## Description:
 
 The `levels` option object is used to build the logger level functions. The key values, such as 'trace' become the function names. The `Number` value is used in conjunction with the `level` option.
 
@@ -34,7 +34,7 @@ The following table gives a summary of the levels and when to use them:
 | `debug` | 20  | When you need to find out where something happened. |
 | `trace` | 10  | When you need to know everything that happens.      |
 
-__Example:__
+## Example:
 
 This example changes the levels significantly:
 
