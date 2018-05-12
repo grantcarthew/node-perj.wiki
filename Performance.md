@@ -8,7 +8,7 @@ When logging `Error` objects with `perj`, the error object is serialized down th
 
 ## Benchmark Operations
 
-To determine the performance of `perj`, a benchmark file performs different logging operations on each benchmark run. The benchmark jobs are also performed against `pino` as a comparison.
+To determine the performance of `perj`, a [benchmark file](/benchmarks/benchmark.js) performs different logging operations on each benchmark run. The benchmark jobs are also performed against `pino` as a comparison.
 
 Both logging packages are configured to have a similar payload when logging a simple message.
 
@@ -28,7 +28,7 @@ pino will log the following for the benchmark tests:
 
 ```
 
-__Common Operations__
+### Common Operations
 
 To benchmark common log operations the log methods are called five times per test with the following arguments:
 
@@ -38,11 +38,11 @@ To benchmark common log operations the log methods are called five times per tes
 * Medium object and a string message.
 * Large object and a string message.
 
-__Common Operations with Error__
+### Common Operations with Error
 
 To see the log performance when serializing an Error object a pre-created Error object is logged prior to also running the common log operations described above.
 
-__Common Operations with Child__
+### Common Operations with Child
 
 To benchmark the creation and use of a child logger the common log operations above are carried out with a new child log object.
 
