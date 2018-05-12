@@ -54,7 +54,7 @@ To see the log performance when serializing an Error object a pre-created Error 
 
 ### Common Operations with Child
 
-To benchmark the creation and use of a child logger the common log operations above are carried out with a new child log object.
+To benchmark the creation and use of a child logger the common log operations above are carried out with a new child log object created within the test.
 
 ## Benchmark Results
 
