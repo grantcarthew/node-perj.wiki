@@ -60,7 +60,9 @@ To benchmark the creation and use of a child logger the common log operations ab
 
 ## Benchmark Results
 
-When running the benchmark tests over 10 million loops the following performance characteristics were noted.
+_Note:_ I am not an expert at benchmarks. If there is something I have done wrong, please let me know.
+
+When running the benchmark tests over 10 million loops the following performance characteristics were noted:
 
 __Common Operations:__ `perj` appears to be ---%  than `pino`
 
