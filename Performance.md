@@ -1,10 +1,28 @@
-## perj vs pino
+## `perj` vs `pino`
 
 The decision to use a flexible constructor and logging API has caused a minor performance hit when compared to [pino](https://github.com/pinojs/pino). In `perj` you can log any number of strings or objects in any order. This was a design decision from the start to enable rich content in log entries.
 
-After performing 1,000,000 log operations the `pino` logger ended up being around 10% to 20% faster. If using the risky _unsafe_ and _extreme_ options with `pino`, it will be significantly faster than `perj`.
+To determine the performance of `perj` a benchmark file performs three different logging operations as described below:
 
-If you want the fastest logger and you are happy with the API and resulting JSON output from `pino`, then head over to the [pino repository](https://github.com/pinojs/pino) and have a closer look.
+__Common Operations__
+
+To benchmark common log operations the log methods are called five times with the following arguments:
+
+* String message only.
+* Large object.
+* Small object and a string message.
+* Medium object and a string message.
+* Large object and a string message.
+
+__Common Operations with Error__
+
+To see the log performance when serializing an Error object a pre-created Error object is logged prior to also running the common log operations described above.
+
+__Common Operations with Child__
+
+To benchmark the creation and use of a child logger the common log operations above are carried out with a new child log object.
+
+
 
 ## Benchmark Tests
 
