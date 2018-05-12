@@ -33,7 +33,9 @@ To benchmark the creation and use of a child logger the common log operations ab
 When running the benchmark tests over 10 million loops the following performance characteristics were noted.
 
 Common Operations: `perj` appears to be ---%  than `pino`
+
 Common Operations with Error: `perj` appears to be ---%  than `pino`
+
 Common Operations with Child: `perj` appears to be ---&  than `pino`
 
 Here are the times for the 10 million loops:
