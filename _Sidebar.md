@@ -2,19 +2,19 @@
 
 * [[Home]]
 * [[Performance]]
-* [[Change Log|changelog]]
+* [[Change Log|ChangeLog]]
 
 ## How it Works
 
 * [[Options]]
   * [[levels]]
   * [[level]]
-  * [[levelKey|levelkey]]
-  * [[levelNumberKey|levelnumberkey]]
-  * [[dateTimeKey|datetimekey]]
-  * [[dateTimeFunction|datetimefunction]]
-  * [[messageKey|messagekey]]
-  * [[dataKey|datakey]]
+  * [[levelKey]]
+  * [[levelNumberKey]]
+  * [[dateTimeKey]]
+  * [[dateTimeFunction]]
+  * [[messageKey]]
+  * [[dataKey]]
   * [[write]]
 
 ## API
