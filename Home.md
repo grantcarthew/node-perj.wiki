@@ -1,7 +1,10 @@
-Welcome to the node-perj wiki!
+# perj
 
-Notes:
-- Child logger options can't take behavior options.
+A simple, fast JSON logger.
+
+[![perj](https://rawgit.com/grantcarthew/node-perj/master/perj.svg)](https://github.com/grantcarthew/node-perj)
+
+
 
 ## Goals
 
