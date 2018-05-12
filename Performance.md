@@ -8,7 +8,25 @@ When logging `Error` objects with `perj`, the error object is serialized down th
 
 ## Benchmark Operations
 
-To determine the performance of `perj`, a benchmark file performs different logging operations on each benchmark run as described below. The benchmark jobs are also performed against `pino` as a comparison:
+To determine the performance of `perj`, a benchmark file performs different logging operations on each benchmark run. The benchmark jobs are also performed against `pino` as a comparison.
+
+Both logging packages are configured to have a similar payload when logging a simple message.
+
+```js
+
+log.info('hello world')
+
+/*
+
+perj will log the following for the benchmark tests:
+{"level":"info","lvl":30,"v":1,"hostname":"Dev","pid":239309,"time":1526111032987,"msg":"hello world","data":""}
+
+pino will log the following for the benchmark tests:
+{"level":30,"time":1526111032989,"msg":"hello world","pid":239309,"hostname":"Dev","v":1}
+
+*/
+
+```
 
 __Common Operations__
 
