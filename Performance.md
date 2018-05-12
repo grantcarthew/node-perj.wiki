@@ -100,7 +100,7 @@ If you would like to try out the benchmark yourself, follow these steps:
 
 ### v0.0.2
 
-```js
+```sh
 
 perjCommonOperations*10000000: 211953.173ms
 pinoCommonOperations*10000000: 232990.590ms
