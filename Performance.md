@@ -118,4 +118,30 @@ pinoCommonWithError*10000000: 310269.152ms
 perjCommonWithChild*10000000: 244835.954ms
 pinoCommonWithChild*10000000: 257366.842ms
 
+perjCommonOperations*10000000: 221902.675ms
+pinoCommonOperations*10000000: 229869.434ms
+perjCommonWithError*10000000: 360947.515ms
+pinoCommonWithError*10000000: 321850.846ms
+perjCommonWithChild*10000000: 246478.258ms
+pinoCommonWithChild*10000000: 263361.427ms
+perjCommonOperations*10000000: 208710.943ms
+pinoCommonOperations*10000000: 228544.844ms
+perjCommonWithError*10000000: 357485.934ms
+pinoCommonWithError*10000000: 319188.200ms
+perjCommonWithChild*10000000: 245529.891ms
+pinoCommonWithChild*10000000: 266443.112ms
+
+perjCommonOperations*10000000: 185190.976ms
+pinoCommonOperations*10000000: 218888.516ms
+perjCommonWithError*10000000: 348671.249ms
+pinoCommonWithError*10000000: 309523.675ms
+perjCommonWithChild*10000000: 238080.387ms
+pinoCommonWithChild*10000000: 259901.919ms
+perjCommonOperations*10000000: 211442.088ms
+pinoCommonOperations*10000000: 230330.505ms
+perjCommonWithError*10000000: 370577.455ms
+pinoCommonWithError*10000000: 322785.969ms
+perjCommonWithChild*10000000: 249316.572ms
+pinoCommonWithChild*10000000: 260383.574ms
+
 ```
