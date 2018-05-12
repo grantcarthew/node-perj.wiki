@@ -46,42 +46,13 @@ Here are the times for the 10 million loops:
 | Common Operations with Error |  | |
 | Common Operations with Child |  |  |
 
-## Benchmark Tests
 
-If you would like to try out the benchmark yourself, follow these steps:
-
-1) Clone the `perj` repository:
-
-`git clone https://github.com/grantcarthew/node-perj`
-
-2) Change directory into `node-perj` and install the package dependencies:
-
-`npm install`
-
-3) The `pino` logger is not a dependency of the `perj` package. You will need to install `pino`:
-
-`npm install pino --no-save`.
-
-4) Run the benchmark:
-
-`npm run benchmark`.
 
 Here are the results of the benchmark running on a Lenovo P50 laptop:
 
 ```sh
 
-perjCommonOperations*1000000: 23901.047ms
-pinoCommonOperations*1000000: 19054.185ms
-perjCommonWithError*1000000: 73884.355ms
-pinoCommonWithError*1000000: 63429.441ms
-perjCommonWithChild*1000000: 48046.529ms
-pinoCommonWithChild*1000000: 24731.097ms
-perjCommonOperations*1000000: 23381.422ms
-pinoCommonOperations*1000000: 19523.328ms
-perjCommonWithError*1000000: 73476.008ms
-pinoCommonWithError*1000000: 59666.585ms
-perjCommonWithChild*1000000: 47713.016ms
-pinoCommonWithChild*1000000: 23578.636ms
+
 
 ```
 
@@ -105,3 +76,22 @@ Error object properties are not enumerable. They need special attention. The `pe
 
 The constructor options object for `perj` gets split into two parts, the operation options, and the top level properties. This splitting process slows down the logger when creating child logger objects.
 
+## Benchmark Tests
+
+If you would like to try out the benchmark yourself, follow these steps:
+
+1) Clone the `perj` repository:
+
+`git clone https://github.com/grantcarthew/node-perj`
+
+2) Change directory into `node-perj` and install the package dependencies:
+
+`npm install`
+
+3) The `pino` logger is not a dependency of the `perj` package. You will need to install `pino`:
+
+`npm install pino --no-save`.
+
+4) Run the benchmark:
+
+`npm run benchmark`.
