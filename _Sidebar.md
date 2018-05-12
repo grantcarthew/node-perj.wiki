@@ -2,7 +2,7 @@
 
 * [[Home]]
 * [[Performance]]
-* [[Change Log|ChangeLog]]
+* [[Change Log]]
 
 ## How it Works
 
