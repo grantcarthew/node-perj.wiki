@@ -42,14 +42,14 @@ function write (logString) {
   console.log(output)
 }
 
-log.info({ foo: 'bar' })
+log.info('example text for logging', { foo: 'bar' })
 
 
 /*
 
 console output will be:
 
-[2018-05-03T02:46:54.611Z][info][full](Dev:7094:console-full.js)
+[2018-05-03T02:46:54.611Z][info][full](Dev:7094:console-full.js) example text for logging
 {
   "foo": "bar"
 }
