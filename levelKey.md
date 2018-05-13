@@ -16,7 +16,7 @@ The `levelKey` option is used to change the key used in the output JSON for the 
 
 If you set the `levelKey` options to 'log_level' then the output from the logger would look like:
 
-`{"log_level": "info",...`.
+`{"log_level": "info",...`
 
 ## Example
 
