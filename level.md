@@ -6,7 +6,9 @@ The level option enables you to set the logging level.
 
 ### Default: `info`
 
-### Valid: A string key that matches one of the keys supplied with the [[levels]] option. The default level strings are 'fatal', 'error', 'warn', 'info', 'debug', and 'trace'. These can be completely customized using the [[levels]] option.
+### Valid: One of the [[levels]] object keys.
+
+A string key that matches one of the keys supplied with the [[levels]] option. The default level strings are 'fatal', 'error', 'warn', 'info', 'debug', and 'trace'. These can be completely customized using the [[levels]] option.
 
 ## Description:
 
