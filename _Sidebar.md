@@ -16,6 +16,9 @@
   * [[messageKey]]
   * [[dataKey]]
   * [[write]]
+* [[Top Level Properties]]
+* [[Logging Functions]]
+* [[Transports]]
 
 ## API
 
