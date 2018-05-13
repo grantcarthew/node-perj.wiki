@@ -22,6 +22,35 @@ let log = perj.create(options)
 
 ## Examples
 
+Following is an example of the [[Options object]] being used to create a logger object. The options are simply being set to their default value on Node.js. This is just to show the syntax:
+
+```js
+
+const perj = require('perj')
+
+const logOptions = {
+  levels: {
+    fatal: 60,
+    error: 50,
+    warn: 40,
+    info: 30,
+    debug: 20,
+    trace: 10
+  },
+  level: 'info',
+  levelKey: 'level',
+  levelNumberKey: 'lvl',
+  dateTimeKey: 'time',
+  dateTimeFunction: perj.dateTimeFunctions.epoch,
+  messageKey: 'msg',
+  dataKey: 'data',
+  write: process.stdout.write.bind(process.stdout)
+}
+
+const log = perj.create(logOptions)
+
+```
+
 As with the quick start above, the following example adds a `name`, `host`, `pid`, and `file` as top level properties to the log entries. These properties do not exist by default because that would require `perj` to import the `os` Node.js module. Node.js modules are not imported to ease the use of `perj` on either Node.js or in the Browser.
 
 ```js
