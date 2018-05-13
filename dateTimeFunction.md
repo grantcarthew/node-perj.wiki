@@ -63,9 +63,9 @@ const log = perj.create({ dateTimeFunction: myDateFormat })
 
 function myDateFormat () {
   const dt = new Date()
-  return '"' + ('0' + dt.getDate()).slice(-2) +
+  return '"' + dt.getFullYear() +
   '-' + ('0' + (dt.getMonth() + 1)).slice(-2) +
-  '-' + dt.getFullYear() +
+  '-' + ('0' + dt.getDate()).slice(-2) +
   ' ' + ('0' + dt.getHours()).slice(-2) +
   ':' + ('0' + dt.getMinutes()).slice(-2) +
   ':' + ('0' + dt.getSeconds()).slice(-2) +
@@ -79,7 +79,7 @@ log.info('How\'s this for a format?')
 
 Standard out will be:
 
-{"level":"info","lvl":30,"time":"13-05-2018 20:09:34.242","msg":"How's this for a format?","data":""}
+{"level":"info","lvl":30,"time":"2018-05-13 20:16:09.786","msg":"How's this for a format?","data":""}
 
 */
 
