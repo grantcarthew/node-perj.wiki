@@ -16,7 +16,7 @@ The assigned function should take no arguments and return a valid JSON data type
 
 The `dateTimeFunction` option is used to change the value assigned to the [[dateTimeKey]] key in the JSON output. There is a set of [[helper functions|perj.dateTimeFunctions]] you can use to switch from the default epoch time to unix time or iso format.
 
-Here is copy of the [[helper functions|perj.dateTimeFunctions]] in the [perj.js file](https://github.com/grantcarthew/node-perj/blob/master/perj.js):
+Here is a copy of the [[helper functions|perj.dateTimeFunctions]] in the [perj.js file](https://github.com/grantcarthew/node-perj/blob/master/perj.js):
 
 ```js
 
