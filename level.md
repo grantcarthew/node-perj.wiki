@@ -12,9 +12,11 @@ A string key that matches one of the keys supplied with the [[levels]] option. T
 
 ## Description:
 
-The `level` option is used to determine the logging level. Setting this value to the logging [[levels]] key with the highest number such as 'fatal' will prevent all log messages except 'fatal' messages. Setting it to the key with lowest number such as 'trace' will cause all log messages to be output. The default value of 'info' will cause the logger to output 'fatal', 'error', 'warn', and 'info' messages. The remaining 'debug' and 'trace' messages will be suppressed.
+The `level` option is used to determine the logging level. Setting this value to the logging [[levels]] key with the highest number, such as 'fatal', will prevent all log messages except 'fatal' messages. Setting it to the key with lowest number such as 'trace' will cause all log messages to be output. The default value of 'info' will cause the logger to output 'fatal', 'error', 'warn', and 'info' messages. The remaining 'debug' and 'trace' messages will be suppressed.
 
 The level number such as `30` for the 'info' level, is sent with the log output under the `lvl` key by default. See the [[levels]] document for more detail.
+
+The logging level can be changed on an existing logger object by setting the [[log.level]] property. For example: `log.level = 'debug'`
 
 __Example:__
 
