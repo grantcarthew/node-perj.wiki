@@ -7,6 +7,7 @@ The `write` option enables you to change the default output target of `process.s
 ### Default:
 
 Node: `process.stdout.write.bind(process.stdout)`
+
 Browser: `console.log`
 
 ### Valid: `function (text) { // process JSON here }`
