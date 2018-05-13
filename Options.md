@@ -14,3 +14,33 @@ The following options can be changed when creating a log object. None of these o
 | [[dataKey]]           | String     | 'data'                          |
 | [[write]]             | Function   | process.stdout.write            |
 
+## Example
+
+Following is an example of the options object being used to create a logger object. The options are simply being set to their default value on Node.js. This is just to show the syntax:
+
+```js
+
+const perj = require('perj')
+
+const logOptions = {
+  levels: {
+    fatal: 60,
+    error: 50,
+    warn: 40,
+    info: 30,
+    debug: 20,
+    trace: 10
+  },
+  level: 'info',
+  levelKey: 'level',
+  levelNumberKey: 'lvl',
+  dateTimeKey: 'time',
+  dateTimeFunction: perj.dateTimeFunctions.epoch,
+  messageKey: 'msg',
+  dataKey: 'data',
+  write: process.stdout.write.bind(process.stdout)
+}
+
+const log = perj.create(logOptions)
+
+```
