@@ -94,7 +94,9 @@ JSON result in a readable format:
 
 ```
 
-Now that is starting to look like a more feature rich JSON log message. You can use any valid JSON type as the value assigned to the top level properties. Here we are nesting the platform properties under a 'platform' top level property.
+Now that is starting to look like a more feature rich JSON log message.
+
+You can use any valid JSON type as the value assigned to the top level properties. Here we are nesting the platform properties under a 'platform' top level property.
 
 ```js
 
