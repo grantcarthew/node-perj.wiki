@@ -24,11 +24,10 @@
 
 ### [[perj]]
 
-* [[perj Object]]
 * [[perj.create]]
 * [[perj.dateTimeFunctions]]
 
-### log
+### [[log]]
 
 *  [[log Object]]
 *  [[log.level]]
