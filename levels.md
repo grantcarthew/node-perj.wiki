@@ -46,3 +46,6 @@ log.nuts('And this one is a few screws loose')
 
 ```
 
+_Note: In the above example, the `log` object will only have a `silly`, `crazy`, and `nuts` log functions. The default levels such as `info` do not get created._
+
+
