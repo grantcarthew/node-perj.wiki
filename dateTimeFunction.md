@@ -16,7 +16,7 @@ The assigned function should take no arguments and return a valid JSON data type
 
 The `dateTimeFunction` option is used to change the value assigned to the [[dateTimeKey]] key in the JSON output. There is a set of [[helper functions|perj.dateTimeFunctions]] you can use to switch from the default epoch time to unix time or iso format.
 
-Here is copy of the [[helper functions|perj.dateTimeFunctions]] in the [perj.js file]():
+Here is copy of the [[helper functions|perj.dateTimeFunctions]] in the [perj.js file](https://github.com/grantcarthew/node-perj/blob/master/perj.js):
 
 ```js
 
@@ -30,20 +30,49 @@ const dateTimeFunctions = Object.freeze({
 
 ## Example
 
-This example changes the `dateTimeKey` from the default of 'time' to 'dt':
+This example changes the `dateTimeFunction` to show the different results of the three [[helper functions|perj.dateTimeFunctions]]:
 
 ```js
 
 const perj = require('perj')
-const log = perj.create({ dateTimeKey: 'dt' })
+const epochLog = perj.create({ dateTimeFunction: perj.dateTimeFunctions.epoch })
+const unixLog = perj.create({ dateTimeFunction: perj.dateTimeFunctions.unix })
+const isoLog = perj.create({ dateTimeFunction: perj.dateTimeFunctions.iso })
 
-log.info('You have advanced to the next level!')
+epochLog.info('epoch time format')
+unixLog.info('unix time format')
+isoLog.info('iso time format')
 
 /*
 
 Standard out will be:
 
-{"level":"info","lvl":30,"dt":1525643291716,"msg":"You have advanced to the next level!","data":""}
+{"level":"info","lvl":30,"time":1526204540185,"msg":"epoch time format","data":""}
+{"level":"info","lvl":30,"time":1526204540,"msg":"unix time format","data":""}
+{"level":"info","lvl":30,"time":"2018-05-13T09:42:20.187Z","msg":"iso time format","data":""}
 
 */
+```
+
+The following example uses a custom format function assigned to the `dateTimeFunction` options:
+
+```js
+
+const perj = require('./perj')
+const log = perj.create({ dateTimeFunction: myDateFormat })
+
+function myDateFormat () {
+  const dt = new Date()
+  return '"' + ('0' + dt.getDate()).slice(-2) +
+  '-' + ('0' + (dt.getMonth() + 1)).slice(-2) +
+  '-' + dt.getFullYear() +
+  ' ' + ('0' + dt.getHours()).slice(-2) +
+  ':' + ('0' + dt.getMinutes()).slice(-2) +
+  ':' + ('0' + dt.getSeconds()).slice(-2) +
+  '.' + ('00' + dt.getMilliseconds()).slice(-3) +
+  '"'
+}
+
+log.info('How\'s this for a format?')
+
 ```
