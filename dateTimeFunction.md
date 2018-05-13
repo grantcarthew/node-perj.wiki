@@ -54,7 +54,7 @@ Standard out will be:
 */
 ```
 
-The following example uses a custom format function assigned to the `dateTimeFunction` options:
+The following example uses a custom format function assigned to the `dateTimeFunction` option. It will have a performance hit:
 
 ```js
 
