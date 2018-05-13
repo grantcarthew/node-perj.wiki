@@ -22,7 +22,7 @@ See the files in the [examples directory](https://github.com/grantcarthew/node-p
 
 ## Example
 
-This example changes the `write` option to display full log message details out to the console:
+This example taken from the [node-console-full.js](https://github.com/grantcarthew/node-perj/blob/master/examples/node-console-full.js) file changes the `write` option to display full log message details out to the console:
 
 ```js
 
