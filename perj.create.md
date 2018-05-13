@@ -12,7 +12,7 @@ __Example:__
 
 ```js
 
-let log = perj.create(options)
+const log = perj.create(options)
 
 ```
 
