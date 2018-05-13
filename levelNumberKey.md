@@ -16,7 +16,7 @@ The `levelNumberKey` option is used to change the key used in the output JSON fo
 
 If you set the `levelNumberKey` option to 'level_no' then the output from the logger would look like:
 
-`{"level": "info", "level_no": 30,...`.
+`{"level": "info", "level_no": 30,...`
 
 ## Example
 
