@@ -16,61 +16,43 @@ The assigned function should take one argument which is the JSON string.
 
 ## Description:
 
-The `write` option is used to 
+The `write` option allows you to intercept the JSON string. To send the JSON log strings to a data store, consider piping standard out to standard in of a transport module. See the [[Transports]] document for more details. For development purposes this options can be handy to write the JSON string to the console in an attractive way.
+
+See the files in the [examples directory] for ideas how you can use the `write` option.
 
 ## Example
 
-This example changes the `dateTimeFunction` to show the different results of the three [[helper functions|perj.dateTimeFunctions]]:
+This example changes the `write` option to display full log message details out to the console:
 
 ```js
 
-const perj = require('perj')
-const epochLog = perj.create({ dateTimeFunction: perj.dateTimeFunctions.epoch })
-const unixLog = perj.create({ dateTimeFunction: perj.dateTimeFunctions.unix })
-const isoLog = perj.create({ dateTimeFunction: perj.dateTimeFunctions.iso })
+const perj = require('../perj')
+const host = require('os').hostname()
+const pid = process.pid
+const file = require('path').basename(module.filename)
+const name = 'full'
 
-epochLog.info('epoch time format')
-unixLog.info('unix time format')
-isoLog.info('iso time format')
+const log = perj.create({ name, write, host, pid, file })
 
-/*
-
-Standard out will be:
-
-{"level":"info","lvl":30,"time":1526204540185,"msg":"epoch time format","data":""}
-{"level":"info","lvl":30,"time":1526204540,"msg":"unix time format","data":""}
-{"level":"info","lvl":30,"time":"2018-05-13T09:42:20.187Z","msg":"iso time format","data":""}
-
-*/
-```
-
-The following example uses a custom format function assigned to the `dateTimeFunction` option. It will have a performance hit:
-
-```js
-
-const perj = require('./perj')
-const log = perj.create({ dateTimeFunction: myDateFormat })
-
-function myDateFormat () {
-  const dt = new Date()
-  return '"' + dt.getFullYear() +
-  '-' + ('0' + (dt.getMonth() + 1)).slice(-2) +
-  '-' + ('0' + dt.getDate()).slice(-2) +
-  ' ' + ('0' + dt.getHours()).slice(-2) +
-  ':' + ('0' + dt.getMinutes()).slice(-2) +
-  ':' + ('0' + dt.getSeconds()).slice(-2) +
-  '.' + ('00' + dt.getMilliseconds()).slice(-3) +
-  '"'
+function write (logString) {
+  const item = JSON.parse(logString)
+  const dt = new Date(item.time)
+  let output = `[${dt.toISOString()}][${item.level}][${item.name}](${item.host}:${item.pid}:${item.file}) ${item.msg}\n`
+  output += JSON.stringify(item.data, null, 2)
+  console.log(output)
 }
 
-log.info('How\'s this for a format?')
+log.info({ foo: 'bar' })
+
 
 /*
 
-Standard out will be:
+console output will be:
 
-{"level":"info","lvl":30,"time":"2018-05-13 20:16:09.786","msg":"How's this for a format?","data":""}
+[2018-05-03T02:46:54.611Z][info][full](Dev:7094:console-full.js)
+{
+  "foo": "bar"
+}
 
 */
-
 ```
