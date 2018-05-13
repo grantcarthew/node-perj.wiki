@@ -1,6 +1,6 @@
 ## perj `level` Option
 
-The level option enables you to set the logging level.
+The `level` option enables you to set the logging level.
 
 ### Type: `String`
 
