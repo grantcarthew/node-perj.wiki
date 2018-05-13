@@ -1,5 +1,7 @@
 ## perj `levels` Option
 
+The `perj` levels options enables you to define custom level logging functions and levels.
+
 ### Type: `Object`
 
 ### Default:
