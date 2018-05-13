@@ -2,6 +2,7 @@
 
 * [[Home]]
 * [[Performance]]
+* [[Examples]]
 * [[Change Log]]
 
 ## How it Works
