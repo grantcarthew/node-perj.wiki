@@ -1,5 +1,26 @@
+## Method Signature
 
-#### perj.create Example
+### `perj.create(options)`
+
+__Parameter:__ Null or an [[Options]] object.
+
+__Returns:__ `Object`
+
+*   A logger object.
+
+__Example:__
+
+```js
+
+let log = perj.create(options)
+
+```
+
+## Description
+
+
+
+## Examples
 
 As with the quick start above, the following example adds a `name`, `host`, `pid`, and `file` as top level properties to the log entries. These properties do not exist by default because that would require `perj` to import the `os` Node.js module. Node.js modules are not imported to ease the use of `perj` on either Node.js or in the Browser.
 
