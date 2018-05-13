@@ -75,4 +75,12 @@ function myDateFormat () {
 
 log.info('How\'s this for a format?')
 
+/*
+
+Standard out will be:
+
+{"level":"info","lvl":30,"time":"13-05-2018 20:09:34.242","msg":"How's this for a format?","data":""}
+
+*/
+
 ```
