@@ -30,7 +30,6 @@
 
 ### [[log]]
 
-*  [[log Object]]
 *  [[log.level]]
 *  [[log.levels]]
 *  [[log.addLevel]]
