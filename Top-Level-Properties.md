@@ -131,3 +131,5 @@ JSON result in a readable format:
 */
 
 ```
+
+One of the primary goals of `perj` is 'Designed to be integrated rather than used out of the box (DIY)'. With this in mind and the flexibility of the top level properties, design your own JSON format. Give it a version so you can upgrade in the future.
