@@ -18,7 +18,7 @@ const log = perj.create(options)
 
 ## Description
 
-
+The `create` method is the primary function to instantiate logger objects. As you can see above it only takes one options argument in the form of a plain object. This options argument can change the function of the logger or add extra information to the logger output. See the [[Options]] and [[Top Level Properties]] documents for more detail.
 
 ## Examples
 
