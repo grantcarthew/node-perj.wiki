@@ -10,9 +10,15 @@ The `dateTimeKey` option enables you to change the JSON key used for the date / 
 
 ## Description:
 
-The `dateTimeKey` option is used to change the key used in the output JSON for the date / time value. For example, the default `dateTimeKey` of 'time' will produce an output from the logger of `{"level": "info", "lvl": 30, "time": 12345,...`. If you set the `dateTimeKey` option to 'dt' then the output from the logger would look like `{"level": "info", "lvl": 30, "dt": 12345,...`.
+The `dateTimeKey` option is used to change the key used in the output JSON for the date / time value. For example, the default `dateTimeKey` of 'time' will produce an output from the logger of:
 
-__Example:__
+`{"level": "info", "lvl": 30, "time": 12345,...`
+
+If you set the `dateTimeKey` option to 'dt' then the output from the logger would look like:
+
+`{"level": "info", "lvl": 30, "dt": 12345,...`
+
+## Example
 
 This example changes the `dateTimeKey` from the default of 'time' to 'dt':
 
