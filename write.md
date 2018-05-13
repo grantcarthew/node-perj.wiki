@@ -47,7 +47,7 @@ log.info('example text for logging', { foo: 'bar' })
 
 /*
 
-console output will be:
+Console output will be:
 
 [2018-05-03T02:46:54.611Z][info][full](Dev:7094:console-full.js) example text for logging
 {
