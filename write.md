@@ -1,6 +1,6 @@
 ## perj `write` Option
 
-The `write` option enables you to change the default output target of `process.stdout` for Node.js, or `console.log` for the browser, to a custom transport function.
+The `write` option enables you to change the default output target of `process.stdout` for Node.js, or `console.log` for the browser, to a custom function.
 
 ### Type: `Function`
 
