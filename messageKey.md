@@ -16,9 +16,9 @@ The `messageKey` option is used to change the key used in the output JSON for th
 
 If you set the `messageKey` option to 'message' then the output from the logger would look like:
 
-`{"level": "info", "lvl": 30, "time": 12345, "message": "something",...`.
+`{"level": "info", "lvl": 30, "time": 12345, "message": "something",...`
 
-__Example:__
+## Example
 
 This example changes the `messageKey` from the default of 'msg' to 'message':
 
