@@ -57,8 +57,77 @@ JSON result in a readable format:
 
 ```
 
-As you can see above, there is now a 'module' property set to the value of 'Registration'.
+Now you can see there is a 'module' property set to the value of 'Registration'.
 
 You can add multiple top level properties at once. Here is an example adding format version, hostname, process id, file, and name top level properties:
 
+```js
 
+const perj = require('perj')
+const ver = 1
+const host = require('os').hostname()
+const pid = process.pid
+const file = require('path').basename(module.filename)
+const name = 'app'
+const log = perj.create({ ver, host, pid, file, name })
+log.info('hello world', { foo: 'bar' })
+
+/*
+
+JSON result in a readable format:
+{
+  "level": "info",
+  "lvl": 30,
+  "ver": 1,
+  "host": "Dev",
+  "pid": 79862,
+  "file": "quick.js",
+  "name": "app",
+  "time": 1526250630689,
+  "msg": "hello world",
+  "data": {
+    "foo": "bar"
+  }
+}
+
+*/
+
+```
+
+Now that is starting to look like a more feature rich JSON log message. You can use any valid JSON type as the value assigned to the top level properties. Here we are nesting the platform properties under a 'platform' top level property.
+
+```js
+
+const perj = require('perj')
+const ver = 1
+const host = require('os').hostname()
+const pid = process.pid
+const file = require('path').basename(module.filename)
+const platform = { host, pid, file }
+const name = 'app'
+const log = perj.create({ ver, platform, name })
+log.info('hello world', { foo: 'bar' })
+
+/*
+
+JSON result in a readable format:
+{
+  "level": "info",
+  "lvl": 30,
+  "ver": 1,
+  "platform": {
+    "host": "Dev",
+    "pid": 79970,
+    "file": "quick.js"
+  },
+  "name": "app",
+  "time": 1526250948299,
+  "msg": "hello world",
+  "data": {
+    "foo": "bar"
+  }
+}
+
+*/
+
+```
