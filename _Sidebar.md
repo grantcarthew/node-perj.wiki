@@ -22,13 +22,15 @@
 
 ## API
 
-### perj
+### [[perj]]
 
+* [[perj Object]]
 * [[perj.create]]
 * [[perj.dateTimeFunctions]]
 
 ### log
 
+*  [[log Object]]
 *  [[log.level]]
 *  [[log.levels]]
 *  [[log.addLevel]]
