@@ -16,7 +16,7 @@ The assigned function should take one argument which is the JSON string.
 
 ## Description:
 
-The `write` option allows you to intercept the JSON string. To send the JSON log strings to a data store, consider piping standard out to standard in of a transport module. See the [[Transports]] document for more details. For development purposes this options can be handy to write the JSON string to the console in an attractive way.
+The `write` option allows you to intercept the JSON string. To send the JSON log strings to a data store, consider piping standard out to standard in of a transport module. See the [[Transports]] document for more detail. For development purposes this options can be handy to write the JSON string to the console in an attractive way.
 
 See the files in the [examples directory] for ideas how you can use the `write` option.
 
