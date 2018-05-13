@@ -10,7 +10,7 @@ The `levelNumberKey` option enables you to change the JSON key used for the leve
 
 ## Description:
 
-The `levelNumberKey` option is used to change the key used in the output JSON for the level number value. For example, the default `levelNumberKey` of 'lvl' will produce an output from the logger of `{"level": "info", "lvl": 30,...`. If you set the `levelNumberKey` option to 'level_no' then the output from the logger would look like `{"log_level": "info", "level_no": 30,...`.
+The `levelNumberKey` option is used to change the key used in the output JSON for the level number value. For example, the default `levelNumberKey` of 'lvl' will produce an output from the logger of `{"level": "info", "lvl": 30,...`. If you set the `levelNumberKey` option to 'level_no' then the output from the logger would look like `{"level": "info", "level_no": 30,...`.
 
 __Example:__
 
