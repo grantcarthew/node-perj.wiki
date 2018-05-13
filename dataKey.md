@@ -18,7 +18,7 @@ If you set the `dataKey` option to 'context' then the output from the logger wou
 
 `{"level": "info", "lvl": 30, "time": 12345, "msg": "something", "context": {...`.
 
-__Example:__
+## Example
 
 This example changes the `dataKey` from the default of 'data' to 'context':
 
