@@ -22,7 +22,7 @@ let log = perj.create(options)
 
 ## Examples
 
-Following is an example of the [[Options object]] being used to create a logger object. The options are simply being set to their default value on Node.js. This is just to show the syntax:
+Following is an example of the [[Options]] object being used to create a logger object. The options are simply being set to their default value on Node.js. This is just to show the syntax:
 
 ```js
 
