@@ -1,3 +1,5 @@
+## `perj` Options
+
 The following options can be changed when creating a log object. None of these options are required due to the default values:
 
 | Name                  | Type       | Default                         |
