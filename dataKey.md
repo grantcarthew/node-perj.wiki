@@ -16,7 +16,7 @@ The `dataKey` option is used to change the key used in the output JSON for the d
 
 If you set the `dataKey` option to 'context' then the output from the logger would look like:
 
-`{"level": "info", "lvl": 30, "time": 12345, "msg": "something", "context": {...`.
+`{"level": "info", "lvl": 30, "time": 12345, "msg": "something", "context": {...`
 
 ## Example
 
