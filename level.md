@@ -1,51 +1,34 @@
 ## perj `level` Option
 
-The `perj` level option enables you to set the logging level.
+The level option enables you to set the logging level.
 
 ### Type: `String`
 
-### Default:
+### Default: `info`
 
-```js
-{
-    fatal: 60,
-    error: 50,
-    warn: 40,
-    info: 30,
-    debug: 20,
-    trace: 10
-}
-```
-
-### Valid: `Object` with keys set to `Number` values.
+### Valid: A string key that matches one of the keys supplied with the [[levels]] option. The default level strings are 'fatal', 'error', 'warn', 'info', 'debug', and 'trace'. These can be completely customized using the [[levels]] option.
 
 ## Description:
 
-The `levels` option object is used to build the logger level functions. The key values, such as 'trace' become the function names. The `Number` value is used in conjunction with the `level` option.
+The `level` option is used to determine the logging level. Setting this value to the logging [[levels]] key with the highest number such as 'fatal' will prevent all log messages except 'fatal' messages. Setting it to the key with lowest number such as 'trace' will cause all log messages to be output. The default value of 'info' will cause the logger to output 'fatal', 'error', 'warn', and 'info' messages. The remaining 'debug' and 'trace' messages will be suppressed.
 
-Once the levels have been applied to the log object, you can call each level like so: `log.warn('Don't do that!')`
+The level number such as `30` for the 'info' level, is sent with the log output under the `lvl` key by default. See the [[levels]] document for more detail.
 
-## Example:
+__Example:__
 
-This example changes the levels significantly:
+This example sets the log level to 'error' causing only 'error' and 'fatal' log messages to be output:
 
 ```js
 
 const perj = require('perj')
-const levels = { silly: 100, crazy: 200, nuts: 300 }
-const log = perj.create({ levels, level: 'silly' })
+const log = perj.create({ level: 'error' })
 
-log.silly('This is a very silly log entry')
-log.crazy('This log entry is just looney!')
-log.nuts('And this one is a few screws loose')
+log.info('This message will not be output by the logger.')
+log.error('This message will be output by the logger.')
+log.fatal('As will this one.')
 
 // Standard out:
-// {"level":"silly","lvl":100,"time":1525495702926,"msg":"This is a very silly log entry","data":""}
-// {"level":"crazy","lvl":200,"time":1525495702930,"msg":"This log entry is just looney!","data":""}
-// {"level":"nuts","lvl":300,"time":1525495702934,"msg":"And this one is a few screws loose","data":""}
+// {"level":"error","lvl":50,"time":1525643291716,"msg":"This message will be output by the logger.","data":""}
+// {"level":"fatal","lvl":60,"time":1525643291721,"msg":"As will this one.","data":""}
 
 ```
-
-_Note: In the above example, the `log` object will only have a `silly`, `crazy`, and `nuts` log functions. The default levels such as `info` do not get created._
-
-
