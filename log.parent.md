@@ -21,7 +21,7 @@ child.parent.info('parent logging here!')
 
 ## Description
 
-
+When using [[log.child]] to create a child logger, the new child logger will have a `log.parent` property set to the value of the parent logger object. This is a convenience property to help you access the parent logger.
 
 ## Examples
 
@@ -30,19 +30,8 @@ Here is a simple example of using the `log.level` property:
 ```js
 
 const perj = require('perj')
-const log = perj.create()
-
-console.log(log.level)
-// console output: 'info'
-
-log.info('information')
-// stdout: {"level":"info","lvl":30,"time":1526276932034,"msg":"information","data":""}
-
-log.level = 'warn'
-// logging level changed to 'warn'
-
-log.info('information')
-// no output
+const log = perj.create(options)
+const child = log.child({ sessionId: '1234' })
+child.parent.info('parent logging here!')
 
 ```
-
