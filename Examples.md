@@ -14,7 +14,6 @@ const ver = 1
 const host = require('os').hostname()
 const pid = process.pid
 const name = 'app'
-const log = perj.create({ write })
 
 module.exports = function newLogger (moduleRef) {
   const file = path.basename(moduleRef.filename)
