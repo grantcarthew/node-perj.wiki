@@ -72,6 +72,7 @@ I think one of the best features of `perj` is the flexibility in the logging arg
 1. The first `String` message will be assigned to the `msg` JSON key. The first `String` message is defined as either a `String` argument or the message on an Error object.
 1. Extra `String` messages will be found attached to the `data` JSON key.
 1. One or more `Object` arguments will be found attached to the `data` JSON key.
+1. If there is more than one value attached to the `data` key the key will be an `Array`.
 
 Let's see how that works with some code. Here is calling the 'info' logging function with a number of different arguments and their associated output:
 
