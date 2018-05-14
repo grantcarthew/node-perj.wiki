@@ -16,7 +16,7 @@ The decision to use a flexible logging API and intelligent error serialization h
 
 In `perj` you can log any number of strings or objects in any order. This was a design decision from the start to enable rich content in log entries.
 
-When logging `Error` objects with `perj`, the error object is serialized down through the prototype chain looking for any extra data added to the object.
+When logging `Error` objects with `perj`, the error object is serialized up through the prototype chain looking for any extra data added to the object.
 
 It is worth noting that `pino` has some advanced options being [extreme mode](https://getpino.io/#/docs/extreme) and [unsafe](https://getpino.io/#/docs/API?id=parameters). If you enable these options, `pino` will far out perform `perj`. Checkout the [`pino` benchmarks](https://getpino.io/#/?id=benchmarks) for more detail.
 
