@@ -31,8 +31,11 @@ Here is what the default [[levels]] object looks like with the names and numbers
 When you create the logger each of these log levels is created as a function. Here is an example using each of the functions and there output:
 
 ```js
+const perj = require('perj')
+const log = perj.create()
 
 log.level = 'trace'
+
 log.fatal('fatal')
 log.error('error')
 log.warn('warn')
@@ -57,3 +60,7 @@ Standard out will be:
 ```
 
 There are a couple of points on interest in the above example. Firstly, the `log.level` was set to 'trace'. If this change was not made the `debug` and `trace` messages would not have been seen. Secondly you will see the output contains the 5 required keys being `level`, `lvl`, `time`, `msg`, and `data`. Both the level name and number are present in every log output.
+
+The [[log.level]] setting is important. If you set `log.level = 'warn'` then you will only see `fatal`, `error`, and `warn` log messages sent to the [[write]] function (process.stdout by default). This allows you to turn down the verbosity of the logging in production and likewise turn it up for development.
+
+Throughout your code you can write `log.info()` statements to help understand the flow of processing when debugging and help trace errors. Use the `log.error()` to report exceptions and the other levels where you see fit.
