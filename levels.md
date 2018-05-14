@@ -25,6 +25,8 @@ The `levels` option object is used to build the logger level functions. The key 
 
 Once the levels have been applied to the log object, you can call each level like so: `log.warn('Don't do that!')`
 
+If you had a need to disable logging in your application you could add a `{ silent: Infinity }` log level. Once the level exists you could set it with [[log.level]] and all logging would cease. There would be a `log.silent()` function however you just never use it.
+
 ## Example:
 
 This example changes the levels significantly:
