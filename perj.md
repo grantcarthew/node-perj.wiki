@@ -11,4 +11,4 @@ const dt = perj.dateTimeFunctions.epoch // get a copy of the epoch function
 
 ```
 
-Read more about [[perj.create]] and [[perj.dateTimeFunctions]] on their API documents.
+Read more about [[perj.create]] and [[perj.dateTimeFunctions]] on their API documents. 👉
