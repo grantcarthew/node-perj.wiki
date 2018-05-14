@@ -98,6 +98,63 @@ If you would like to try out the benchmark yourself, follow these steps:
 
 _Note: Each time the benchmark file is run it will run the tests twice._
 
+### v0.0.3
+
+```sh
+perjCommonOperations*1000000: 21290.290ms
+pinoCommonOperations*1000000: 22545.939ms
+perjLogErrors*1000000: 54384.423ms
+pinoLogErrors*1000000: 40073.030ms
+perjCreateChild*1000000: 53604.216ms
+pinoCreateChild*1000000: 74133.078ms
+perjCommonOperations*1000000: 23456.996ms
+pinoCommonOperations*1000000: 22504.599ms
+perjLogErrors*1000000: 67685.615ms
+pinoLogErrors*1000000: 46234.603ms
+perjCreateChild*1000000: 62609.007ms
+pinoCreateChild*1000000: 69243.511ms
+
+perjCommonOperations*10000000: 187997.236ms
+pinoCommonOperations*10000000: 220090.398ms
+perjLogErrors*10000000: 712864.523ms
+pinoLogErrors*10000000: 425622.179ms
+perjCreateChild*10000000: 603857.438ms
+pinoCreateChild*10000000: 650634.799ms
+perjCommonOperations*10000000: 218345.216ms
+pinoCommonOperations*10000000: 226936.829ms
+perjLogErrors*10000000: 619984.278ms
+pinoLogErrors*10000000: 437733.621ms
+perjCreateChild*10000000: 647178.691ms
+pinoCreateChild*10000000: 708353.445ms
+
+perjCommonOperations*10000000: 197742.260ms
+pinoCommonOperations*10000000: 221740.101ms
+perjLogErrors*10000000: 599044.505ms
+pinoLogErrors*10000000: 437556.255ms
+perjCreateChild*10000000: 629347.002ms
+pinoCreateChild*10000000: 723454.587ms
+perjCommonOperations*10000000: 206614.868ms
+pinoCommonOperations*10000000: 216039.248ms
+perjLogErrors*10000000: 600528.965ms
+pinoLogErrors*10000000: 406881.939ms
+perjCreateChild*10000000: 588275.406ms
+pinoCreateChild*10000000: 688000.797ms
+
+perjCommonOperations*10000000: 194998.022ms
+pinoCommonOperations*10000000: 200475.779ms
+perjLogErrors*10000000: 568836.751ms
+pinoLogErrors*10000000: 391010.481ms
+perjCreateChild*10000000: 509070.307ms
+pinoCreateChild*10000000: 632736.682ms
+perjCommonOperations*10000000: 220656.036ms
+pinoCommonOperations*10000000: 235209.621ms
+perjLogErrors*10000000: 542932.211ms
+pinoLogErrors*10000000: 409723.879ms
+perjCreateChild*10000000: 515817.710ms
+pinoCreateChild*10000000: 633623.602ms
+
+```
+
 ### v0.0.2
 
 ```sh
