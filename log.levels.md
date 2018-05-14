@@ -49,5 +49,8 @@ Console output:
 }
 */
 
+console.log(log.levels.error)
+// 50
+
 ```
 
