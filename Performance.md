@@ -12,6 +12,8 @@ _Note:_ The `pino` logger is feature rich and mature. Please consider using [pin
 
 ## `perj` vs `pino`
 
+To start with it is worth noting that `perj` is a very basic logging package designed to be used as a building block. In comparison [pino](https://github.com/pinojs/pino) if a fully mature feature rich logger. You should really check it out.
+
 The decision to use a flexible logging API and intelligent error serialization has caused a minor performance hit when compared to [pino](https://github.com/pinojs/pino).
 
 In `perj` you can log any number of strings or objects in any order. This was a design decision from the start to enable rich content in log entries.
