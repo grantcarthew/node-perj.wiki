@@ -93,7 +93,7 @@ log.info({ first: 'object' }, 'first string', 'second string')
 log.info({ first: 'object' }, 'single string', { second: 'object' })
 log.error(new Error('first error'))
 log.error(new Error('first error'), 'custom message after error')
-log.error('custome message before error', new Error('first error'))
+log.error('custom message before error', new Error('first error'))
 log.error(new Error('first error'), new Error('second error'))
 log.error(new Error('first error'), new Error('second error'), new Error('third error'))
 
@@ -251,7 +251,7 @@ The above code will produce the following output. Note that I have formatted the
   "level": "error",
   "lvl": 50,
   "time": 1526274419621,
-  "msg": "custome message before error",
+  "msg": "custom message before error",
   "data": {
     "stack": "Error: first error\n    at Object.<anonymous> (/home/grant/node-perj/quick.js:35:43)\n    at Module._compile (internal/modules/cjs/loader.js:678:30)\n    at Object.Module._extensions..js (internal/modules/cjs/loader.js:689:10)\n    at Module.load (internal/modules/cjs/loader.js:589:32)\n    at tryModuleLoad (internal/modules/cjs/loader.js:528:12)\n    at Function.Module._load (internal/modules/cjs/loader.js:520:3)\n    at Function.Module.runMain (internal/modules/cjs/loader.js:719:10)\n    at startup (internal/bootstrap/node.js:228:19)\n    at bootstrapNodeJSCore (internal/bootstrap/node.js:576:3)",
     "message": "first error",
