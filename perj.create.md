@@ -14,6 +14,7 @@ __Example:__
 
 ```js
 
+const perj = require('perj')
 const log = perj.create(options)
 
 ```
