@@ -2,6 +2,8 @@
 
 ### `perj.create(options)`
 
+__Type:__ `Function`
+
 __Parameter:__ Null or an [[Options]] object.
 
 __Returns:__ `Object`
