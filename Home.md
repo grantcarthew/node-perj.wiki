@@ -4,9 +4,6 @@ A simple, fast JSON logger.
 
 [![perj](https://rawgit.com/grantcarthew/node-perj/master/perj.svg)](https://github.com/grantcarthew/node-perj)
 
-
-Documentations is not complete. See the [[WORKLOG]] for more detail.
-
 Use the Wiki sidebar menu on the right to learn how to use `perj`. 👉
 
 ## Goals
