@@ -8,11 +8,11 @@ __logger.js__
 
 ```js
 
+const path = require('path')
 const perj = require('perj')
 const ver = 1
 const host = require('os').hostname()
 const pid = process.pid
-const path = require('path').basename(module.filename)
 const name = 'full'
 const log = perj.create({ write })
 
