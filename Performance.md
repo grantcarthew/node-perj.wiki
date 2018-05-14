@@ -72,10 +72,12 @@ Result Swing: From 4.23% slower to 14.58% faster.
 On Average: `perj` appears to be 5.37% __faster__ than `pino`.
 
 __Error Logging:__
+
 Result Swing: From 67.49% slower to 35.71% slower.
 On Average: `perj` appears to be 45.89% __slower__ than `pino`.
 
 __Create Child:__
+
 Result Swing: From 7.19% faster to 27.69 percent faster.
 On Average: `perj` appears to be 14.31% __faster__ than `pino`
 
