@@ -64,13 +64,20 @@ To benchmark the creation and use of a child logger, two new child log objects a
 
 ## Benchmark Results
 
-When running the benchmark tests over 10 million loops the following performance characteristics were noted:
+When running the benchmark tests over 10 million loops for 8 repeats the following performance characteristics were noted (last updated v0.0.3):
 
-__Common Operations:__ `perj` appears to be 5% to 9% __faster__ than `pino`
+__Common Operations:__
 
-__Error Logging:__ `perj` appears to be 33% __slower__ than `pino`
+Result Swing: From 4.23% slower to 14.58% faster.
+On Average: `perj` appears to be 5.37% __faster__ than `pino`.
 
-__Create Child:__ `perj` appears to be 25% __faster__ than `pino`
+__Error Logging:__
+Result Swing: From 67.49% slower to 35.71% slower.
+On Average: `perj` appears to be 45.89% __slower__ than `pino`.
+
+__Create Child:__
+Result Swing: From 7.19% faster to 27.69 percent faster.
+On Average: `perj` appears to be 14.31% __faster__ than `pino`
 
 The tests were performed on a Lenovo P50 laptop within a Debian 9 virtual machine.
 
