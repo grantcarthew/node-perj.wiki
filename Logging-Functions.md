@@ -67,7 +67,7 @@ Throughout your code you can write `log.info()` statements to help understand th
 
 ## Log Arguments
 
-I think one of the best features of `perj` is the flexibility in the logging arguments. You can call each log function with any number of arguments on any type. Here is the logic behind where the log arguments get placed:
+I think one of the best features of `perj` is the flexibility in the logging arguments. You can call each log function with any number of arguments of any type. Here is the logic behind where the log arguments get placed:
 
 1. The first `String` message will be assigned to the `msg` JSON key. The first `String` message is defined as either a `String` argument or the message on an Error object.
 1. Extra `String` messages will be found attached to the `data` JSON key.
