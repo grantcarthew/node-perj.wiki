@@ -136,6 +136,42 @@ JSON result in a readable format:
 
 Lastly, it is worth seeing the [[log.child]] feature in action here. At the root of your application you can create a high level logger that has generic application properties. In a sub-module of the application you can further add to the root logger by using the [[log.child]] method to create a child logger from the parent. The child logger will inherit the top level properties from the parent logger and add more top level properties to it.
 
+```js
 
+const perj = require('perj')
+const log = perj.create({ module: 'Registration' })
+log.info('parent log message', { foo: 'bar' })
+
+const clog = log.child({ sub: 'OAuth' })
+clog.info('child log message', { foo: 'bar' })
+
+/*
+
+JSON result in a readable format:
+{
+  "level": "info",
+  "lvl": 30,
+  "module": "Registraion",
+  "time": 1526271866030,
+  "msg": "parent log message",
+  "data": {
+    "foo": "bar"
+  }
+}
+{
+  "level": "info",
+  "lvl": 30,
+  "module": "Registraion",
+  "sub": "OAuth",
+  "time": 1526271866032,
+  "msg": "child log message",
+  "data": {
+    "foo": "bar"
+  }
+}
+
+*/
+
+```
 
 One of the primary goals of `perj` is 'Designed to be integrated rather than used out of the box (DIY)'. With this in mind and the flexibility of the top level properties, design your own JSON format. Give it a version so you can upgrade in the future.
