@@ -34,4 +34,7 @@ const log = perj.create(options)
 const child = log.child({ sessionId: '1234' })
 child.parent.info('parent logging here!')
 
+// Notice there is no 'sessionId' key
+// output: {"level":"info","lvl":30,"time":1526279764200,"msg":"parent logging here!","data":""}
+
 ```
