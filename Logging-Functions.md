@@ -37,7 +37,7 @@ log.fatal('fatal')
 log.error('error')
 log.warn('warn')
 log.info('info')
-log.debug('debug)
+log.debug('debug')
 log.trace('trace')
 
 /*
