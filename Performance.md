@@ -100,9 +100,10 @@ If you would like to try out the benchmark yourself, follow these steps:
 
 _Note: Each time the benchmark file is run it will run the tests twice._
 
-### v0.0.3
+### v0.0.3 - [2018-05-14] Lenovo P50
 
 ```sh
+
 perjCommonOperations*1000000: 21290.290ms
 pinoCommonOperations*1000000: 22545.939ms
 perjLogErrors*1000000: 54384.423ms
@@ -157,11 +158,10 @@ pinoCreateChild*10000000: 633623.602ms
 
 ```
 
-### v0.0.2
+### v0.0.2 - [2018-05-12] Lenovo P50
 
 ```sh
 
-[2018-05-12] Lenovo P50
 perjCommonOperations*10000000: 211953.173ms
 pinoCommonOperations*10000000: 232990.590ms
 perjCommonWithError*10000000: 363468.663ms
