@@ -35,6 +35,7 @@
 *  [[log.addLevel]]
 *  [[log.write]]
 *  [[log.child]]
+*  [[log.parent]]
 *  [[log.stringify]]
 *  [[log.json]]
 
