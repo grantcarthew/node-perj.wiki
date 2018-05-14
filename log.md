@@ -13,4 +13,4 @@ const log = perj.create()
 
 In the above example the log variable is holding a reference to the logger object.
 
-See the sidebar menu for the log object API. 👉
+Use the Wiki sidebar menu on the right to learn more about the log API. 👉
