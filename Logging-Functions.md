@@ -74,7 +74,7 @@ I think one of the best features of `perj` is the flexibility in the logging arg
 1. One or more `Object` arguments will be found attached to the `data` JSON key.
 1. If there is more than one value attached to the `data` key the key will be an `Array`.
 
-Let's see how that works with some code. Here is calling the `info` and `error` logging function with a number of different arguments and their associated output. Note that you can pass Error objects to any log function:
+Let's see how that works with some code. Here is calling the `info` and `error` logging functions with a number of different arguments and their associated output. Note that you can pass Error objects to any log function:
 
 ```js
 const perj = require('perj')
