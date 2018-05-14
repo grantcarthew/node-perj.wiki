@@ -43,7 +43,8 @@ console.dir(log.levels)
     warn: 40,
     info: 30,
     debug: 20,
-    trace: 10
+    trace: 10,
+    extreme: 1
 }
 */
 
