@@ -52,23 +52,23 @@ To benchmark common log operations the log methods are called five times per tes
 * Medium object and a string message.
 * Large object and a string message.
 
-### Common Operations with Error
+### Error Logging
 
-To see the log performance when serializing an Error object a pre-created Error object is logged prior to also running the common log operations described above.
+To see the log performance when serializing an Error object five pre-created Error objects are logged.
 
-### Common Operations with Child
+### Create Child
 
-To benchmark the creation and use of a child logger the common log operations above are carried out with a new child log object created within the test.
+To benchmark the creation and use of a child logger two new child log objects are created within the test and an message is logged with each.
 
 ## Benchmark Results
 
 When running the benchmark tests over 10 million loops the following performance characteristics were noted:
 
-__Common Operations:__ `perj` appears to be 8% to 9% __faster__ than `pino`
+__Common Operations:__ `perj` appears to be 5% to 9% __faster__ than `pino`
 
-__Common Operations with Error:__ `perj` appears to be 12% to 15% __slower__ than `pino`
+__Error Logging:__ `perj` appears to be 33% __slower__ than `pino`
 
-__Common Operations with Child:__ `perj` appears to be 5% to 6% __faster__ than `pino`
+__Create Child:__ `perj` appears to be 25% __faster__ than `pino`
 
 The tests were performed on a Lenovo P50 laptop within a Debian 9 virtual machine.
 
