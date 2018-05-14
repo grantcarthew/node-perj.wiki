@@ -54,11 +54,11 @@ To benchmark common log operations the log methods are called five times per tes
 
 ### Error Logging
 
-To see the log performance when serializing an Error object five pre-created Error objects are logged.
+To see the log performance when serializing an Error object, five pre-created Error objects are logged.
 
 ### Create Child
 
-To benchmark the creation and use of a child logger two new child log objects are created within the test and an message is logged with each.
+To benchmark the creation and use of a child logger, two new child log objects are created within the test and an message is logged with each.
 
 ## Benchmark Results
 
