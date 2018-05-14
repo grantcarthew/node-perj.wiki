@@ -38,14 +38,18 @@ log.addLevel({ extreme: 1 })
 console.dir(log.levels)
 /*
 {
-    fatal: 60,
-    error: 50,
-    warn: 40,
-    info: 30,
-    debug: 20,
-    trace: 10,
-    extreme: 1
+  fatal: 60,
+  error: 50,
+  warn: 40,
+  info: 30,
+  debug: 20,
+  trace: 10,
+  extreme: 1
 }
 */
+
+log.level = 'extreme'
+log.extreme('vrooooom....')
+// {"level":"extreme","lvl":1,"time":1526278553689,"msg":"vrooooom....","data":""}
 
 ```
