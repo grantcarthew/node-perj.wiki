@@ -13,7 +13,7 @@ const perj = require('perj')
 const ver = 1
 const host = require('os').hostname()
 const pid = process.pid
-const name = 'full'
+const name = 'app'
 const log = perj.create({ write })
 
 module.exports = function newLogger (moduleRef) {
