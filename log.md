@@ -1,6 +1,6 @@
 ## `log` Object
 
-To use the `perj` package to log JSON message you need to create a logger object. The term `log` is used throughout this wiki to reference the logger objects used in the examples.
+To use the `perj` package to log JSON messages you need to create a logger object. The term `log` is used throughout this wiki to reference the logger objects used in the examples.
 
 You create a logger object from the [[perj]] object:
 
