@@ -1,0 +1,77 @@
+## Method Signature
+
+### `log.child(object)`
+
+__Type:__ `Function`
+
+__Parameter:__ Object with one or more key / value pairs.
+
+__Returns:__ `Object` as a child logger.
+
+__Example:__
+
+```js
+
+const perj = require('perj')
+const log = perj.create(options)
+log.child({ module: 'mail' })
+
+```
+
+## Description
+
+When you create a logger object from the `perj` object `const log = perj.create()` it will get some default top level properties being `level`, `lvl`, `time`, `msg`, and `data`. These are required top level properties and can not be removed. You may wish to add to these properties. You can do so using two different techniques.
+
+The first technique is during the logger creation call. When you use the [[perj.create]] function and create a logger you can pass an object with one or more key / value pairs to assign as top level properties.
+
+```js
+
+const perj = require('perj')
+const log = perj.create({ extra: 'top' })
+log.info('foo')
+// output: {"level":"info","lvl":30,"extra":"top","time":1526279544491,"msg":"foo","data":""}
+
+```
+
+The second technique is to use the `log.child` function call to extend the parent logger with extra top level properties:
+
+```js
+
+// continue from above
+const childLog = log.child({ more: 'toppy' })
+log.info('parent')
+// output: {"level":"info","lvl":30,"extra":"top","time":1526279764200,"msg":"parent","data":""}
+
+childLog.info('child')
+// output: {"level":"info","lvl":30,"extra":"top","more":"toppy","time":1526279764200,"msg":"child","data":""}
+
+```
+
+See the [[Top Level Properties]] document for more detail.
+
+## Examples
+
+This example creates three loggers: a parent, first child, and second child.
+
+```js
+
+const perj = require('perj')
+const parent = perj.create()
+const firstChild = parent.child({ firstChild: true })
+const secondChild = firstChild.child({ secondChild: true })
+
+// Using the three loggers
+parent.info('one')
+firstChild.info('two')
+secondChild.info('three')
+
+/*
+Standard output:
+
+{"level":"info","lvl":30,"time":1526280039569,"msg":"one","data":""}
+{"level":"info","lvl":30,"firstChild":true,"time":1526280039570,"msg":"two","data":""}
+{"level":"info","lvl":30,"firstChild":true,"secondChild":true,"time":1526280039571,"msg":"three","data":""}
+
+*/
+
+```
