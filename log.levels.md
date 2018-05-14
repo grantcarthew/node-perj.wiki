@@ -1,0 +1,53 @@
+## Method Signature
+
+### `log.levels`
+
+__Type:__ `Property` Read Only
+
+__Get:__ Returns the current logging levels object.
+
+`const levels = log.levels`
+
+__Example:__
+
+```js
+
+const perj = require('perj')
+const log = perj.create(options)
+const levels = log.levels
+
+console.dir(levels)
+// levels object...
+
+```
+
+## Description
+
+The `log.levels` property gives you a handle to the [[levels]] object. It is a read only property. If you try to assign to it the application will throw an exception.
+
+See the [[level]] and [[levels]] option documents for more detail.
+
+## Examples
+
+Here is a simple example of using the `log.levels` property:
+
+```js
+
+const perj = require('perj')
+const log = perj.create()
+
+console.dir(log.levels)
+/*
+Console output:
+{
+    fatal: 60,
+    error: 50,
+    warn: 40,
+    info: 30,
+    debug: 20,
+    trace: 10
+}
+*/
+
+```
+
