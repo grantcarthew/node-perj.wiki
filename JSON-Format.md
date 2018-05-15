@@ -79,7 +79,7 @@ The `lvl` key holds the log level corresponding number as you can see from the t
 
 Some logging packages only provide a string name of the log level in the log messages. Some logging packages only provide the level number. For the sake of 9 bytes of output, `perj` includes both the level name and number in the JSON output. This will enable you to query the logs for either level or number events.
 
-See the [[lvlKey]] option if you would like to change the name of the key.
+See the [[levelNumberKey]] option if you would like to change the name of the key.
 
 ### `time` Key
 
@@ -87,7 +87,7 @@ The `time` key holds a value representing the date and time the log message was 
 
 This can easily be changed by using the [[dateTimeFunction]] option.
 
-See the [[timeKey]] option if you would like to change the name of the key.
+See the [[dateTimeKey]] option if you would like to change the name of the key.
 
 ### `msg` Key
 
@@ -99,7 +99,7 @@ The `msg` key holds the first string argument passed into the log function. The 
 
 This means the `msg` key will only ever be a string value.
 
-See the [[msgKey]] option if you would like to change the name of the key.
+See the [[messageKey]] option if you would like to change the name of the key.
 
 ### `data` Key
 
