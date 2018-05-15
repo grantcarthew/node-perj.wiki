@@ -13,6 +13,11 @@ This document explains the JSON structure used for the `perj` logger and why the
   * [msg Key](#msg-key)
   * [data Key](#data-key)
 * [Key Suggestions](#key-suggestions)
+  * [version Key](#version-key)
+  * [name Key](#name-key)
+  * [process Key](#process-key)
+  * [hostname Key](#hostname-key)
+  * [location Related Keys](#location-related-keys)
 
 ## Default Log Format
 
@@ -114,6 +119,75 @@ If there is more than one item, being either string or object, that needs to be 
 See the [[dataKey]] option if you would like to change the name of the key.
 
 ## Key Suggestions
+
+As stated in the primary goals of the `perj` package, it is designed to be integrated rather than used out of the box. With that in mind the required top level properties were kept to a minimum.
+
+Every log message will have a `level`, `lvl`, `time`, `msg`, and `data` top level property.
+
+You can add top level properties or keys easily. See the [[Top Level Properties]] document for more detail.
+
+Depending on your platform, Node.js or browser, you may want to add any of the following to your logging module:
+
+### `version` Key
+
+You could name the `version` key something other than the full name such as `ver` or simply `v`.
+
+Set the `version` key to a number which represents the JSON format version. This is for your own use so you can change the format of your JSON in the future and know which version the messages are using.
+
+```js
+
+const log = perj.create({ ver: 1 })
+
+```
+
+### `name` Key
+
+Add a `name`, `module` or `label` key to your JSON messages so you can identify the micro-service or module that is writing a log message.
+
+If using Node.js there is a global module object that you can use to extract the file name the code is being executed from. Here is an example of using `perj` within a module to add a `module` top level property:
+
+```js
+
+const moduleName = require('path').basename(module.filename)
+const log = perj.create({ module: moduleName })
+
+```
+
+It would be recommended to expand on this to create your own logger module to easily use withing other modules.
+
+### `process` Key
+
+A `process` or `pid` can be handy when debugging if you are using Node.js.
+
+```js
+
+const log = perj.create({ pid: process.pid })
+
+```
+
+### `hostname` Key
+
+If you have a distributed application or micro-service a `hostname` or `host` top level property can be useful.
+
+```js
+
+// Use one of the following
+// Node.js
+const host = require('os').hostname()
+// Browser
+const host = location.hostname
+const log = perj.create({ host })
+
+```
+
+### `location` Related Keys
+
+Without listing any specific examples here, if you are logging from the browser the [Location](https://developer.mozilla.org/en-US/docs/Web/API/Location) interface has some values that could be of use.
+
+Hit F12 and type location in the console and hit enter to inspect it.
+
+
+
 
 
 
