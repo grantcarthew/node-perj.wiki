@@ -71,17 +71,23 @@ Each one of these levels has a corresponding level function such as `log.warn()`
 
 During creation of the logger object you can change the log levels to any names and numbers you like. See the [[levels]] document for more detail.
 
+See the [[levelKey]] option if you would like to change the name of the key.
+
 ### `lvl` Key
 
 The `lvl` key holds the log level corresponding number as you can see from the table above. This number is used internally by `perj` to determine which level log messages should be written out.
 
 Some logging packages only provide a string name of the log level in the log messages. Some logging packages only provide the level number. For the sake of 9 bytes of output, `perj` includes both the level name and number in the JSON output. This will enable you to query the logs for either level or number events.
 
+See the [[lvlKey]] option if you would like to change the name of the key.
+
 ### `time` Key
 
 The `time` key holds a value representing the date and time the log message was written. By default `perj` uses epoch time or the number of milliseconds elapsed since January 1, 1970 00:00:00 UTC.
 
 This can easily be changed by using the [[dateTimeFunction]] option.
+
+See the [[timeKey]] option if you would like to change the name of the key.
 
 ### `msg` Key
 
@@ -93,6 +99,8 @@ The `msg` key holds the first string argument passed into the log function. The 
 
 This means the `msg` key will only ever be a string value.
 
+See the [[msgKey]] option if you would like to change the name of the key.
+
 ### `data` Key
 
 One of the primary goals of `perj` was to nest extra messages and data under a top level key. The `data` key is that key.
@@ -102,6 +110,8 @@ If you supply more than one string as arguments to the log function the extra st
 Any object you supply as arguments to the log function will be nested under the `data` key.
 
 If there is more than one item, being either string or object, that needs to be nested under the `data` key, it is nested as an Array.
+
+See the [[dataKey]] option if you would like to change the name of the key.
 
 ## Key Suggestions
 
