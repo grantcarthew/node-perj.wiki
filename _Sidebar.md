@@ -7,6 +7,7 @@
 
 ## How it Works
 
+* [[JSON Format]]
 * [[Options]]
   * [[levels]]
   * [[level]]
