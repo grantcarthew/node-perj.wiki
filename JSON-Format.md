@@ -41,3 +41,13 @@ Here is the above JSON string in an easy format for analysis:
 }
 
 ```
+
+As you can see above there are five default top level keys in the JSON object. These keys are required and will be present in every log file. That doesn't mean you have to keep the default string label. You can change every key in `perj` by using the [[Options]] object during logger instantiation.
+
+### `level` Key
+
+The `level` key is used to indicate the level of the message. The default levels are:
+
+
+
+
