@@ -154,7 +154,7 @@ const log = perj.create({ module: moduleName })
 
 ```
 
-It would be recommended to expand on this to create your own logger module to easily use withing other modules.
+It would be recommended to expand on this to create your own logger module to easily use within your other modules.
 
 ### `process` Key
 
