@@ -6,6 +6,14 @@ The `perj` logger converts log arguments into a standard JSON log format and sen
 
 This document explains the JSON structure used for the `perj` logger and why the format was chosen.
 
+* [Default Log Format](#default-log-format)
+  * [level Key](#level-key)
+  * [lvl Key](#lvl-key)
+  * [time Key](#time-key)
+  * [msg Key](#msg-key)
+  * [data Key](#data-key)
+* [Key Suggestions](#key-suggestions)
+
 ## Default Log Format
 
 The `perj` package is not designed to be used straight out of the box. In fact it is missing some important standard log values in the output if you use it without customization.
@@ -94,6 +102,8 @@ If you supply more than one string as arguments to the log function the extra st
 Any object you supply as arguments to the log function will be nested under the `data` key.
 
 If there is more than one item, being either string or object, that needs to be nested under the `data` key, it is nested as an Array.
+
+## Key Suggestions
 
 
 
