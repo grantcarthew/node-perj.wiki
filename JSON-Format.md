@@ -24,4 +24,20 @@ The following string is sent to standard out:
 {"level":"info","lvl":30,"time":1526383932101,"msg":"string message","data":{"simple":"object"}}
 */
 
-``` 
+```
+
+Here is the above JSON string in an easy format for analysis:
+
+```json
+
+{
+   "level":"info",
+   "lvl":30,
+   "time":1526383932101,
+   "msg":"string message",
+   "data":{
+      "simple":"object"
+   }
+}
+
+```
