@@ -48,6 +48,8 @@ As you can see above there are five default top level keys in the JSON object. T
 
 The `level` key is used to indicate the level of the message. The default levels are:
 
+| Level | Number | Usage |
+| fatal | 
 
 
 
