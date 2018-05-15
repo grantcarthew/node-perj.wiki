@@ -49,7 +49,55 @@ As you can see above there are five default top level keys in the JSON object. T
 The `level` key is used to indicate the level of the message. The default levels are:
 
 | Level | Number | Usage |
-| fatal | 
+|-------|--------|-------|
+| fatal | 60 | The application can no longer execute. |
+| error | 50 | Something critical went wrong. |
+| warn  | 40 | Something went wrong. |
+| info  | 30 | A normal log event. Useful for following the application process. |
+| debug | 20 | Noisy loop messages or debugging information. |
+| trace | 10 | Every step the application takes. |
+
+Using the [[level]] option you can control how noisy the logger is by suppressing lower numbered log messages.
+
+Each one of these levels has a corresponding level function such as `log.warn()` that you can call to produce a specific level JSON output.
+
+During creation of the logger object you can change the log levels to any names and numbers you like. See the [[levels]] document for more detail.
+
+### `lvl` Key
+
+The `lvl` key holds the log level corresponding number as you can see from the table above. This number is used internally by `perj` to determine which level log messages should be written out.
+
+Some logging packages only provide a string name of the log level in the log messages. Some logging packages only provide the level number. For the sake of 9 bytes of output, `perj` includes both the level name and number in the JSON output. This will enable you to query the logs for either level or number events.
+
+### `time` Key
+
+The `time` key holds a value representing the date and time the log message was written. By default `perj` uses epoch time or the number of milliseconds elapsed since January 1, 1970 00:00:00 UTC.
+
+This can easily be changed by using the [[dateTimeFunction]] option.
+
+### `msg` Key
+
+The `msg` key holds the first string argument passed into the log function. The first string logic is based on the following:
+
+1. First string argument found such as `log.info('first')`.
+1. First Error message found such as `log.error(new Error('first'))`.
+1. Whichever of the above is first eg: `log.error('first', new Error('second'))`.
+
+This means the `msg` key will only ever be a string value.
+
+### `data` Key
+
+One of the primary goals of `perj` was to nest extra messages and data under a top level key. The `data` key is that key.
+
+If you supply more than one string as arguments to the log function the extra strings will be nested under the `data` key.
+
+Any object you supply as arguments to the log function will be nested under the `data` key.
+
+If there is more than one item, being either string or object, that needs to be nested under the `data` key, it is nested as an Array.
+
+
+
+
 
 
 
