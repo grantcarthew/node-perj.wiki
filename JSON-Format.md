@@ -17,6 +17,7 @@ This document explains the JSON structure used for the `perj` logger and why the
   * [name Key](#name-key)
   * [process Key](#process-key)
   * [hostname Key](#hostname-key)
+  * [session Key](#session-key)
   * [location Related Keys](#location-related-keys)
 
 ## Default Log Format
@@ -179,6 +180,14 @@ const host = location.hostname
 const log = perj.create({ host })
 
 ```
+
+### `session` Key
+
+Adding a `session` key to your JSON log messages will allow you to debug based around a specific session. In a micro-services environment this is a requirement.
+
+If you can't use the browser session or other related session values across your modules, consider adding a custom unique session identifier and adding it to your data store.
+
+Some examples of unique id generators include [ulid](https://www.npmjs.com/package/ulid), [cuid](https://www.npmjs.com/package/cuid), the classic [uuid](https://www.npmjs.com/package/uuid), or you could even use [ObjectId](https://docs.mongodb.com/manual/reference/method/ObjectId/). There are [many more](https://github.com/grantcarthew/awesome-id).
 
 ### `location` Related Keys
 
