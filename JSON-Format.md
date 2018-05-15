@@ -8,3 +8,20 @@ This document explains the JSON structure used for the `perj` logger and why the
 
 ## Default Log Format
 
+The `perj` package is not designed to be used straight out of the box. In fact it is missing some important standard log values in the output if you use it without customization.
+
+Here is an example of using the `perj` logger with no options supplied:
+
+```js
+
+const perj = require('perj')
+const log = perj.create()
+
+log.info('string message', { simple: 'object' })
+/*
+The following string is sent to standard out:
+
+{"level":"info","lvl":30,"time":1526383932101,"msg":"string message","data":{"simple":"object"}}
+*/
+
+``` 
