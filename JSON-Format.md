@@ -187,7 +187,7 @@ Adding a `session` key to your JSON log messages will allow you to debug based a
 
 If you can't use the browser session or other related session values across your modules, consider adding a custom unique session identifier and adding it to your data store.
 
-Some examples of unique id generators include [ulid](https://www.npmjs.com/package/ulid), [cuid](https://www.npmjs.com/package/cuid), the classic [uuid](https://www.npmjs.com/package/uuid), or you could even use [ObjectId](https://docs.mongodb.com/manual/reference/method/ObjectId/). There are [many more](https://github.com/grantcarthew/awesome-id).
+Some examples of unique id generators include [ulid](https://www.npmjs.com/package/ulid), [cuid](https://www.npmjs.com/package/cuid), the classic [uuid](https://www.npmjs.com/package/uuid), or you could even use [ObjectId](https://docs.mongodb.com/manual/reference/method/ObjectId/). There are [many more](https://github.com/grantcarthew/awesome-unique-id).
 
 ### `location` Related Keys
 
