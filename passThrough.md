@@ -18,6 +18,8 @@ This feature is only really useful if you are logging within the application pro
 
 Lastly, it is important to note that there is a performance hit if you have `passThrough` enabled and call the [[log.child]] function. There is no significant change in the performance of the other log functions.
 
+_Note: The object passed through as the second argument to the [[write]] function has been sanitized. Error objects have been flattened and circular references have been removed._
+
 ## Example
 
 This example shows how you can use the `passThrough` option with your own custom [[write]] function:
