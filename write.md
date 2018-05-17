@@ -22,7 +22,7 @@ With [[passThrough]] set to `true`:
 
 The `write` option allows you to intercept the JSON string. To send the JSON log strings to a data store, consider piping standard out to standard in of a transport module. See the [[Transports]] document for more detail.
 
-If you enable the [[passThrough]] when creating the logger, then `perj` will pass the JSON string and the object used to create it through to the `write` function. This can be useful for getting the `time` or other values from the log message without having to `JSON.parse()` the JSON string. See the [[passThrough]] document for more detail.
+If you enable the [[passThrough]] option when creating the logger, then `perj` will pass the JSON string and the object used to create it through to the `write` function. This can be useful for getting the `time` or other values from the log message without having to `JSON.parse()` the JSON string. See the [[passThrough]] document for more detail.
 
 See the [[Examples]] document for ideas how you can use the `write` option.
 
