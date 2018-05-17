@@ -10,7 +10,7 @@ The `passThrough` option changes the arguments that are passed to the [[write]] 
 
 ## Description:
 
-The `passThrough` option causes `perj` to pass both the JSON log string and the object used to create the JSON log string.
+The `passThrough` option causes `perj` to pass both the JSON log string and the object used to create the JSON log string to the [[write]] function.
 
 This can be handy for your [[write]] function if you wish to get the log message metadata such as the `time` or `level`. Without `passThrough` being enabled you would need to `JSON.parse()` the log message to easily retrieve these values.
 
