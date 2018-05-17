@@ -10,19 +10,24 @@ Node: `process.stdout.write.bind(process.stdout)`
 
 Browser: `console.log`
 
-### Valid: `function (text) { // process JSON here }`
+### Valid: 
+
+With [[passThrough]] set to `false`: `function (String) { // process JSON here }`
+With [[passThrough]] set to `true`: `function (String, Object) { // process JSON and Object here }`
 
 The assigned function should take one argument which is the JSON string.
 
 ## Description:
 
-The `write` option allows you to intercept the JSON string. To send the JSON log strings to a data store, consider piping standard out to standard in of a transport module. See the [[Transports]] document for more detail. For development purposes this options can be handy to write the JSON string to the console in an attractive way.
+The `write` option allows you to intercept the JSON string. To send the JSON log strings to a data store, consider piping standard out to standard in of a transport module. See the [[Transports]] document for more detail.
+
+If you enable the [[passThrough]] when creating the logger, then `perj` will pass the JSON string and the object used to create it through to the `write` function. This can be useful for getting the `time` or other values from the log message without having to `JSON.parse()` the JSON string. See the [[passThrough]] document for more detail.
 
 See the [[Examples]] document for ideas how you can use the `write` option.
 
 ## Example
 
-This example taken from the [node-console-full.js](https://github.com/grantcarthew/node-perj/blob/master/examples/node-console-full.js) file changes the `write` option to display full log message details out to the console:
+This example taken from the [dev-inprocess-node-console-full.js](https://github.com/grantcarthew/node-perj/blob/master/examples/dev-inprocess-node-console-full.js) file changes the `write` option to display full log message details out to the console:
 
 ```js
 
@@ -31,14 +36,14 @@ const host = require('os').hostname()
 const pid = process.pid
 const file = require('path').basename(module.filename)
 const name = 'full'
+const passThrough = true
 
-const log = perj.create({ name, write, host, pid, file })
+const log = perj.create({ name, host, pid, file, passThrough, write })
 
-function write (logString) {
-  const item = JSON.parse(logString)
-  const dt = new Date(item.time)
-  let output = `[${dt.toISOString()}][${item.level}][${item.name}](${item.host}:${item.pid}:${item.file}) ${item.msg}\n`
-  output += JSON.stringify(item.data, null, 2)
+function write (logString, logObject) {
+  const dt = new Date(logObject.time)
+  let output = `[${dt.toISOString()}][${logObject.level}][${logObject.name}](${logObject.host}:${logObject.pid}:${logObject.file}) ${logObject.msg}\n`
+  output += JSON.stringify(logObject.data, null, 2)
   console.log(output)
 }
 
