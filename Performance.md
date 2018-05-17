@@ -64,7 +64,7 @@ To benchmark the creation and use of a child logger, two new child log objects a
 
 ## Benchmark Results
 
-When running the benchmark tests over 10 million loops for 8 repeats the following performance characteristics were noted (last updated v0.0.3):
+When running the benchmark tests over 1 million loops the following performance characteristics were noted (last updated v0.0.5):
 
 ### Common Operations
 
@@ -111,6 +111,51 @@ If you would like to try out the benchmark yourself, follow these steps:
 ## Version Benchmark History
 
 _Note: Each time the benchmark file is run it will run the tests twice._
+
+### v0.0.5 - [2018-05-17] - New `passThrough` option.
+
+```sh
+
+perjCommonOperations*1000000: 40481.224ms
+pinoCommonOperations*1000000: 51547.673ms
+perjLogErrors*1000000: 52851.178ms
+pinoLogErrors*1000000: 38381.419ms
+perjCreateChild*1000000: 55382.964ms
+pinoCreateChild*1000000: 58546.219ms
+perjCommonOperations*1000000: 37768.729ms
+pinoCommonOperations*1000000: 53209.095ms
+perjLogErrors*1000000: 57061.031ms
+pinoLogErrors*1000000: 39782.637ms
+perjCreateChild*1000000: 54958.164ms
+pinoCreateChild*1000000: 63000.307ms
+
+perjCommonOperations*1000000: 41864.063ms
+pinoCommonOperations*1000000: 54971.259ms
+perjLogErrors*1000000: 55436.472ms
+pinoLogErrors*1000000: 39007.535ms
+perjCreateChild*1000000: 55097.577ms
+pinoCreateChild*1000000: 63665.125ms
+perjCommonOperations*1000000: 42504.206ms
+pinoCommonOperations*1000000: 54896.494ms
+perjLogErrors*1000000: 57386.454ms
+pinoLogErrors*1000000: 39696.452ms
+perjCreateChild*1000000: 54535.835ms
+pinoCreateChild*1000000: 59877.513ms
+
+perjCommonOperations*1000000: 41052.586ms
+pinoCommonOperations*1000000: 52494.557ms
+perjLogErrors*1000000: 52593.082ms
+pinoLogErrors*1000000: 39224.375ms
+perjCreateChild*1000000: 54706.311ms
+pinoCreateChild*1000000: 60812.625ms
+perjCommonOperations*1000000: 41694.980ms
+pinoCommonOperations*1000000: 53886.822ms
+perjLogErrors*1000000: 55324.709ms
+pinoLogErrors*1000000: 40511.344ms
+perjCreateChild*1000000: 55004.031ms
+pinoCreateChild*1000000: 63509.218ms
+
+```
 
 ### v0.0.3 - [2018-05-14] Lenovo P50
 
