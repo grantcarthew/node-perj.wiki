@@ -13,6 +13,7 @@ Browser: `console.log`
 ### Valid: 
 
 With [[passThrough]] set to `false`: `function (String) { // process JSON here }`
+
 With [[passThrough]] set to `true`: `function (String, Object) { // process JSON and Object here }`
 
 The assigned function should take one argument which is the JSON string.
