@@ -17,6 +17,7 @@
   * [[dateTimeFunction]]
   * [[messageKey]]
   * [[dataKey]]
+  * [[passThrough]]
   * [[write]]
 * [[Top Level Properties]]
 * [[Logging Functions]]
