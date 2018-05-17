@@ -1,10 +1,10 @@
 ## Method Signature
 
-### `log.write(text)`
+### `log.write(text [, logObject])`
 
 __Type:__ `Function`
 
-__Parameter:__ Single `String` argument.
+__Parameter:__ `String` argument with optional `Object` (if [[passThrough]] is enabled).
 
 __Returns:__ `undefined`
 
@@ -23,6 +23,8 @@ log.write('custom log string')
 ## Description
 
 The `write` method exposes the loggers write function so you can send your own custom JSON strings to the configured transports or `process.stdout`.
+
+If the [[passThrough]] option is enabled the `write` function will accept a second argument being the log object. See the [[passThrough]] document for more detail.
 
 ## Examples
 

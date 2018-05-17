@@ -47,6 +47,7 @@ const logOptions = {
   dateTimeFunction: perj.dateTimeFunctions.epoch,
   messageKey: 'msg',
   dataKey: 'data',
+  passThrough: false,
   write: process.stdout.write.bind(process.stdout)
 }
 

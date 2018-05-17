@@ -12,6 +12,7 @@ The following options can be changed when creating a log object. None of these o
 | [[dateTimeFunction]]  | Function   | perj.dateTimeFunctions.epoch    |
 | [[messageKey]]        | String     | 'msg'                           | 
 | [[dataKey]]           | String     | 'data'                          |
+| [[passThrough]]       | Boolean    | false                           |
 | [[write]]             | Function   | process.stdout.write            |
 
 ## Example
@@ -38,6 +39,7 @@ const logOptions = {
   dateTimeFunction: perj.dateTimeFunctions.epoch,
   messageKey: 'msg',
   dataKey: 'data',
+  passThrough: false,
   write: process.stdout.write.bind(process.stdout)
 }
 
