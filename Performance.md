@@ -64,25 +64,52 @@ To benchmark the creation and use of a child logger, two new child log objects a
 
 ## Benchmark Results
 
-When running the benchmark tests over 1 million loops the following performance characteristics were noted (last updated v0.0.5):
-
-### Common Operations
-
-Result Swing: From 4.23% slower to 14.58% faster.
-
-On Average: `perj` appears to be 5.37% __faster__ than `pino`.
-
-### Error Logging
-
-Result Swing: From 67.49% slower to 35.71% slower.
-
-On Average: `perj` appears to be 45.89% __slower__ than `pino`.
-
-### Create Child
-
-Result Swing: From 7.19% faster to 27.69 percent faster.
-
-On Average: `perj` appears to be 14.31% __faster__ than `pino`
+```sh
+perj Common Log Operations x 60,647 ops/sec ±2.43% (84 runs sampled)
+pino Common Log Operations x 43,243 ops/sec ±1.59% (84 runs sampled)
+perj Single String Message x 465,897 ops/sec ±2.61% (82 runs sampled)
+pino Single String Message x 510,141 ops/sec ±3.02% (77 runs sampled)
+perj Single Long String x 9,830 ops/sec ±2.54% (80 runs sampled)
+pino Single Long String x 4,162 ops/sec ±1.57% (85 runs sampled)
+perj Single Object Data x 390,121 ops/sec ±2.46% (78 runs sampled)
+pino Single Object Data x 508,347 ops/sec ±2.73% (83 runs sampled)
+perj Deep Object Data x 12,943 ops/sec ±1.48% (88 runs sampled)
+pino Deep Object Data x 8,695 ops/sec ±1.63% (86 runs sampled)
+perj Single String And Object Data x 398,137 ops/sec ±2.56% (86 runs sampled)
+pino Single String And Object Data x 382,279 ops/sec ±2.34% (86 runs sampled)
+perj Logging Error Objects x 29,098 ops/sec ±2.36% (85 runs sampled)
+pino Logging Error Objects x 44,621 ops/sec ±1.80% (85 runs sampled)
+perj Create Single Child x 115,590 ops/sec ±1.98% (81 runs sampled)
+pino Create Single Child x 275,415 ops/sec ±2.06% (84 runs sampled)
+perj Create Three Children x 15,848 ops/sec ±2.42% (81 runs sampled)
+pino Create Three Children x 13,940 ops/sec ±1.56% (88 runs sampled)
+perj Create Five Children x 8,546 ops/sec ±2.62% (80 runs sampled)
+pino Create Five Children x 6,677 ops/sec ±1.92% (82 runs sampled)
+NOTE: pino is not using extreme mode.
+╔═══════════════════════════════╤═══════════╤═══════════╤═════════════════════╗
+║ Benchmark Ops/Sec             │ perj      │ pino      │ Result              ║
+╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
+║ Common Log Operations         │ 60646.77  │ 43243.23  │ perj: 28.70% faster ║
+╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
+║ Single String Message         │ 465896.50 │ 510141.23 │ pino: 8.67% faster  ║
+╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
+║ Single Long String            │ 9830.49   │ 4161.92   │ perj: 57.66% faster ║
+╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
+║ Single Object Data            │ 390121.25 │ 508347.19 │ pino: 23.26% faster ║
+╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
+║ Deep Object Data              │ 12943.34  │ 8694.63   │ perj: 32.83% faster ║
+╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
+║ Single String And Object Data │ 398136.79 │ 382279.40 │ perj: 3.98% faster  ║
+╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
+║ Logging Error Objects         │ 29097.94  │ 44621.32  │ pino: 34.79% faster ║
+╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
+║ Create Single Child           │ 115590.06 │ 275414.75 │ pino: 58.03% faster ║
+╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
+║ Create Three Children         │ 15848.25  │ 13940.03  │ perj: 12.04% faster ║
+╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
+║ Create Five Children          │ 8546.14   │ 6677.13   │ perj: 21.87% faster ║
+╚═══════════════════════════════╧═══════════╧═══════════╧═════════════════════╝
+```
 
 The tests were performed on a Lenovo P50 laptop within a Debian 9 virtual machine.
 
