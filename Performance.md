@@ -24,7 +24,7 @@ It is worth noting that `pino` has some advanced options being [extreme mode](ht
 
 ## Benchmark Operations
 
-To determine the performance of `perj`, a [benchmark file](/grantcarthew/node-perj/blob/master/benchmarks/benchmark.js) performs different logging operations on each benchmark run. The benchmark jobs are also performed against `pino` as a comparison.
+To determine the performance of `perj`, a [benchmark file](/grantcarthew/node-perj/blob/master/benchmarks/benchmark-compare.js) performs different logging operations on each benchmark run. The benchmark jobs are also performed against `pino` as a comparison.
 
 Both logging packages are configured to have a similar payload when logging a simple message.
 
@@ -43,24 +43,6 @@ pino will log the following for the benchmark tests:
 */
 
 ```
-
-### Common Operations
-
-To benchmark common log operations the log methods are called five times per test with the following arguments:
-
-* String message only.
-* Large object.
-* Small object and a string message.
-* Medium object and a string message.
-* Large object and a string message.
-
-### Error Logging
-
-To see the log performance when serializing an Error object, five pre-created Error objects are logged.
-
-### Create Child
-
-To benchmark the creation and use of a child logger, two new child log objects are created within the test and an message is logged with each.
 
 ## Benchmark Results
 
