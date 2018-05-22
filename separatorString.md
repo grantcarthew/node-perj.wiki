@@ -1,6 +1,6 @@
-## perj `separator` Option
+## perj `separatorString` Option
 
-The `separator` option allows you to customize the string used to separate child top level properties.
+The `separatorString` option allows you to customize the string used to separate child top level properties.
 
 ### Type: `String`
 
