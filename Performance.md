@@ -65,50 +65,59 @@ To benchmark the creation and use of a child logger, two new child log objects a
 ## Benchmark Results
 
 ```sh
-perj Common Log Operations x 60,647 ops/sec ±2.43% (84 runs sampled)
-pino Common Log Operations x 43,243 ops/sec ±1.59% (84 runs sampled)
-perj Single String Message x 465,897 ops/sec ±2.61% (82 runs sampled)
-pino Single String Message x 510,141 ops/sec ±3.02% (77 runs sampled)
-perj Single Long String x 9,830 ops/sec ±2.54% (80 runs sampled)
-pino Single Long String x 4,162 ops/sec ±1.57% (85 runs sampled)
-perj Single Object Data x 390,121 ops/sec ±2.46% (78 runs sampled)
-pino Single Object Data x 508,347 ops/sec ±2.73% (83 runs sampled)
-perj Deep Object Data x 12,943 ops/sec ±1.48% (88 runs sampled)
-pino Deep Object Data x 8,695 ops/sec ±1.63% (86 runs sampled)
-perj Single String And Object Data x 398,137 ops/sec ±2.56% (86 runs sampled)
-pino Single String And Object Data x 382,279 ops/sec ±2.34% (86 runs sampled)
-perj Logging Error Objects x 29,098 ops/sec ±2.36% (85 runs sampled)
-pino Logging Error Objects x 44,621 ops/sec ±1.80% (85 runs sampled)
-perj Create Single Child x 115,590 ops/sec ±1.98% (81 runs sampled)
-pino Create Single Child x 275,415 ops/sec ±2.06% (84 runs sampled)
-perj Create Three Children x 15,848 ops/sec ±2.42% (81 runs sampled)
-pino Create Three Children x 13,940 ops/sec ±1.56% (88 runs sampled)
-perj Create Five Children x 8,546 ops/sec ±2.62% (80 runs sampled)
-pino Create Five Children x 6,677 ops/sec ±1.92% (82 runs sampled)
+perj Common Log Operations x 63,877 ops/sec ±2.22% (84 runs sampled)
+pino Common Log Operations x 41,148 ops/sec ±3.90% (80 runs sampled)
+perj Single String Message x 656,706 ops/sec ±2.15% (81 runs sampled)
+pino Single String Message x 565,075 ops/sec ±2.83% (83 runs sampled)
+perj Single Long String x 11,513 ops/sec ±3.01% (80 runs sampled)
+pino Single Long String x 4,192 ops/sec ±1.43% (87 runs sampled)
+perj Flat Object Data x 410,356 ops/sec ±2.65% (75 runs sampled)
+pino Flat Object Data x 501,651 ops/sec ±2.22% (86 runs sampled)
+perj Simple Object Data x 212,588 ops/sec ±1.72% (84 runs sampled)
+pino Simple Object Data x 159,325 ops/sec ±1.86% (85 runs sampled)
+perj Complex Object Data x 79,071 ops/sec ±1.54% (86 runs sampled)
+pino Complex Object Data x 46,407 ops/sec ±3.21% (81 runs sampled)
+perj Deep Object Data x 11,789 ops/sec ±2.60% (82 runs sampled)
+pino Deep Object Data x 8,674 ops/sec ±1.46% (85 runs sampled)
+perj Single String And Object Data x 433,250 ops/sec ±2.68% (83 runs sampled)
+pino Single String And Object Data x 389,189 ops/sec ±2.72% (84 runs sampled)
+perj Logging Error Objects x 30,298 ops/sec ±1.74% (88 runs sampled)
+pino Logging Error Objects x 46,377 ops/sec ±2.03% (83 runs sampled)
+perj Create Single Child x 112,487 ops/sec ±3.49% (78 runs sampled)
+pino Create Single Child x 261,352 ops/sec ±2.57% (82 runs sampled)
+perj Create Two Children x 25,260 ops/sec ±3.30% (79 runs sampled)
+pino Create Two Children x 22,490 ops/sec ±3.00% (78 runs sampled)
+perj Create Three Children x 14,789 ops/sec ±4.01% (77 runs sampled)
+pino Create Three Children x 12,379 ops/sec ±2.34% (78 runs sampled)
 NOTE: pino is not using extreme mode.
 ╔═══════════════════════════════╤═══════════╤═══════════╤═════════════════════╗
 ║ Benchmark Ops/Sec             │ perj      │ pino      │ Result              ║
 ╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
-║ Common Log Operations         │ 60646.77  │ 43243.23  │ perj: 28.70% faster ║
+║ Common Log Operations         │ 63876.96  │ 41148.38  │ perj: 35.58% faster ║
 ╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
-║ Single String Message         │ 465896.50 │ 510141.23 │ pino: 8.67% faster  ║
+║ Single String Message         │ 656706.30 │ 565074.90 │ perj: 13.95% faster ║
 ╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
-║ Single Long String            │ 9830.49   │ 4161.92   │ perj: 57.66% faster ║
+║ Single Long String            │ 11513.24  │ 4191.93   │ perj: 63.59% faster ║
 ╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
-║ Single Object Data            │ 390121.25 │ 508347.19 │ pino: 23.26% faster ║
+║ Flat Object Data              │ 410356.48 │ 501651.50 │ pino: 18.20% faster ║
 ╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
-║ Deep Object Data              │ 12943.34  │ 8694.63   │ perj: 32.83% faster ║
+║ Simple Object Data            │ 212587.64 │ 159324.84 │ perj: 25.05% faster ║
 ╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
-║ Single String And Object Data │ 398136.79 │ 382279.40 │ perj: 3.98% faster  ║
+║ Complex Object Data           │ 79070.85  │ 46407.13  │ perj: 41.31% faster ║
 ╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
-║ Logging Error Objects         │ 29097.94  │ 44621.32  │ pino: 34.79% faster ║
+║ Deep Object Data              │ 11788.68  │ 8674.24   │ perj: 26.42% faster ║
 ╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
-║ Create Single Child           │ 115590.06 │ 275414.75 │ pino: 58.03% faster ║
+║ Single String And Object Data │ 433249.60 │ 389189.04 │ perj: 10.17% faster ║
 ╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
-║ Create Three Children         │ 15848.25  │ 13940.03  │ perj: 12.04% faster ║
+║ Logging Error Objects         │ 30298.35  │ 46377.05  │ pino: 34.67% faster ║
 ╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
-║ Create Five Children          │ 8546.14   │ 6677.13   │ perj: 21.87% faster ║
+║ Create Single Child           │ 112486.52 │ 261351.95 │ pino: 56.96% faster ║
+╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
+║ Create Two Children           │ 25260.13  │ 22490.24  │ perj: 10.97% faster ║
+╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
+║ Create Three Children         │ 14789.17  │ 12378.86  │ perj: 16.30% faster ║
 ╚═══════════════════════════════╧═══════════╧═══════════╧═════════════════════╝
+
 ```
 
 The tests were performed on a Lenovo P50 laptop within a Debian 9 virtual machine.
