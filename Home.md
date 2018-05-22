@@ -10,12 +10,12 @@ Use the Wiki sidebar menu on the right to learn how to use `perj`. 👉
 
 The `perj` project has the following goals:
 
-* KISS: Keep it simple smiley. ✔️
-* Designed to be integrated rather than used out of the box (DIY). ✔️
-* Cross platform (Node.js and Browser) with no platform dependencies. ✔️
-* Flexible log and additional property options. ✔️
-* Fast. ✔️
-* Feature limited. ✔️
+* KISS: Keep it simple smiley ✔️
+* Designed to be integrated rather than used out of the box (DIY) ✔️
+* Cross platform (Node.js and Browser) with no platform dependencies ✔️
+* Flexible log and additional property options ✔️
+* Fast ✔️
+* Feature limited ✔️
 
 ## Features
 
