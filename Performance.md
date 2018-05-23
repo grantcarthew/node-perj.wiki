@@ -6,7 +6,6 @@ One of the goals of `perj` was to ensure the logger worked as fast as possible. 
 * [Benchmark Operations](#benchmark-operations)
 * [Benchmark Results](#benchmark-results)
 * [Run The Test](#run-the-test)
-* [Version Benchmark History](#version-benchmark-history)
 
 _Note:_ The `pino` logger is feature rich and mature. Please consider using [pino](https://www.npmjs.com/package/pino) prior to choosing to use `perj`.
 
