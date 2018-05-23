@@ -11,7 +11,7 @@ _Note:_ The `pino` logger is feature rich and mature. Please consider using [pin
 
 ## `perj` vs `pino`
 
-_To start with it is worth noting that `perj` is designed to be used as a building block. In comparison [pino](https://github.com/pinojs/pino) if a fully mature feature rich logger. You should really check it out._
+_To start with it is worth noting that `perj` is designed to be used as a building block. In comparison [pino](https://github.com/pinojs/pino) is a fully mature feature rich logger. You should really check it out._
 
 The job of optimizing `perj` has been simple because [pino](https://github.com/pinojs/pino) is an extremely fast logger. To test the performance of `perj` all that needed doing was to compare its speed to `pino`.
 
