@@ -20,28 +20,42 @@ For this to work you must meet these requirements:
 
 ## Example
 
-This example :
+This example shows the default `separatorString` being used on a top level key called 'component':
 
 ```js
 
 const perj = require('../perj')
-const host = require('os').hostname()
-const pid = process.pid
-const file = require('path').basename(module.filename)
-const name = 'full'
-const passThrough = true
 
-const log = perj.create({ component: 'app' })
-log.info('example text for logging', { foo: 'bar' })
+const parent = perj.create({ component: 'app' })
+parent.info('parent')
+// {"level":"info","lvl":50,"component":"app","time":1525643291716,"msg":"parent","data":""}
 
-/*
+const firstChild = parent.child({ component: 'route' })
+firstChild.info('child1')
+// {"level":"info","lvl":50,"component":"app:route","time":1525643291716,"msg":"child1","data":""}
 
-Console output will be:
+const secondChild = firstChild.child({ component: 'auth' })
+secondChild.info('child2')
+// {"level":"info","lvl":50,"component":"app:route:auth","time":1525643291716,"msg":"child2","data":""}
 
-[2018-05-03T02:46:54.611Z][info][full](Dev:7094:console-full.js) example text for logging
-{
-  "foo": "bar"
-}
+```
 
-*/
+This example shows a custom `separatorString` being used on a top level key called 'module':
+
+```js
+
+const perj = require('../perj')
+
+const parent = perj.create({ separatorString: ' > ', module: 'app' })
+parent.info('parent')
+// {"level":"info","lvl":50,"module":"app","time":1525643291716,"msg":"parent","data":""}
+
+const firstChild = parent.child({ module: 'route' })
+firstChild.info('child1')
+// {"level":"info","lvl":50,"module":"app > route","time":1525643291716,"msg":"child1","data":""}
+
+const secondChild = firstChild.child({ module: 'auth' })
+secondChild.info('child2')
+// {"level":"info","lvl":50,"module":"app > route > auth","time":1525643291716,"msg":"child2","data":""}
+
 ```
