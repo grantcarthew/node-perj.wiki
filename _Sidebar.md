@@ -18,7 +18,7 @@
   * [[messageKey]]
   * [[dataKey]]
   * [[passThrough]]
-  * [[separator]]
+  * [[separatorString]]
   * [[write]]
 * [[Top Level Properties]]
 * [[Logging Functions]]
