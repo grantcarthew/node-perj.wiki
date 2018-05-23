@@ -10,13 +10,15 @@ The `separatorString` option allows you to customize the string used to separate
 
 ## Description:
 
-If you create a [[Top Level Property]] key with a value of a string, then use the same key when you create a child logger, the `separatorString` is inserted between the parent and child string values.
+If you create a top level property `key` with a value of a string, then use the same `key` when you create a child logger, the `separatorString` is inserted between the parent and child string values.
 
 For this to work you must meet these requirements:
-* Create a [[Top Level Property]] when creating either a root or child logger.
+
+* Create a top level property when creating either a root or child logger.
 * Remember the `key` name you used.
 * Ensure the `key` contains a string value.
 * Use the same `key` name when you create child loggers from the parent.
+* Ensure the `key` on the child contains a string.
 
 ## Example
 
