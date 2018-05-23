@@ -20,6 +20,10 @@ For this to work you must meet these requirements:
 * Use the same `key` name when you create child loggers from the parent.
 * Ensure the `key` on the child contains a string.
 
+Here is an example of a value you would get from a child logger if you changed the `separatorString` from the default of `:` to ` > `:
+
+`keyName: 'parent > child1 > child2 > child3 > child4'` and so on.
+
 ## Example
 
 This example shows the default `separatorString` being used on a top level key called 'component':
