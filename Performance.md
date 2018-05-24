@@ -116,8 +116,6 @@ NOTE: pino is not using extreme mode.
 
 ```
 
-The tests were performed on a Lenovo P50 laptop within a Debian 9 virtual machine.
-
 ## Run The Test
 
 If you would like to try out the benchmark yourself, follow these steps:
