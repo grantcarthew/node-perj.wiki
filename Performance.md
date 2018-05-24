@@ -11,7 +11,7 @@ One of the goals of `perj` was to ensure the logger worked as fast as possible. 
 
 _To start with it is worth noting that `perj` is designed to be used as a building block. In comparison [pino](https://github.com/pinojs/pino) is a fully mature feature rich logger. You should really check it out._
 
-The job of optimizing `perj` has been simple because [pino](https://github.com/pinojs/pino) is an extremely fast logger. To test the performance of `perj` all that needed doing was to compare its speed to `pino`.
+Testing the performance of `perj` has been a simple process thanks to the logging benchmark being set by [pino](https://github.com/pinojs/pino). By running benchmarks that compare `perj` to `pino` when configured in a similar way we can see if `perj` can stand up to the tried and true standard.
 
 If you review the primary goals of the `perj` logger you will see that `Fast` is not on the top of the list. It is still a goal of this package however not at the expense of the API. In `perj` you can log any number of strings or objects in any order. This was a design decision from the start to enable rich content in log entries.
 
