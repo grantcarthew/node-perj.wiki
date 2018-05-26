@@ -1,5 +1,11 @@
 # perj Change Log
 
+## v0.0.11 / 2018-05-26
+
+- Major changes to performance since v0.0.4.
+- Added `separatorString` options.
+- Now built for both browser and node in the one file.
+
 ## v0.0.4 / 2018-05-16
 
 * Fixed `defaultWrite` function.
