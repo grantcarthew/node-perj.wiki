@@ -12,8 +12,8 @@ __Example:__
 
 ```js
 
-const perj = require('perj')
-const log = perj.create(options)
+const { Perj } = require('perj')
+const log = new Perj(options)
 const levels = log.levels
 
 console.dir(levels)
@@ -33,8 +33,8 @@ Here is a simple example of using the `log.levels` property:
 
 ```js
 
-const perj = require('perj')
-const log = perj.create()
+const { Perj } = require('perj')
+const log = new Perj()
 
 console.dir(log.levels)
 /*

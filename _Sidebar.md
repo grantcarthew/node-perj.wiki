@@ -28,8 +28,8 @@
 
 ### [[perj]]
 
-* [[perj.create]]
-* [[perj.dateTimeFunctions]]
+* [[constructor]]
+* [[dateTimeFunctions]]
 
 ### [[log]]
 

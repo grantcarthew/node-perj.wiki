@@ -24,8 +24,8 @@ This example changes the `levelKey` from the default of 'level' to 'log_level':
 
 ```js
 
-const perj = require('perj')
-const log = perj.create({ levelKey: 'log_level' })
+const { Perj } = require('perj')
+const log = new Perj({ levelKey: 'log_level' })
 
 log.info('You have advanced to the next level!')
 

@@ -12,8 +12,8 @@ __Example:__
 
 ```js
 
-const perj = require('perj')
-const log = perj.create(options)
+const { Perj } = require('perj')
+const log = new Perj(options)
 const child = log.child({ sessionId: '1234' })
 child.parent.info('parent logging here!')
 
@@ -29,8 +29,8 @@ Here is a simple example of using the `log.level` property:
 
 ```js
 
-const perj = require('perj')
-const log = perj.create(options)
+const { Perj } = require('perj')
+const log = new Perj(options)
 const child = log.child({ sessionId: '1234' })
 child.parent.info('parent logging here!')
 

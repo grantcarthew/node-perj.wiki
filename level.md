@@ -24,8 +24,8 @@ This example sets the log level to 'error' causing only 'error' and 'fatal' log 
 
 ```js
 
-const perj = require('perj')
-const log = perj.create({ level: 'error' })
+const { Perj } = require('perj')
+const log = new Perj({ level: 'error' })
 
 log.info('This message will not be output by the logger.')
 log.error('This message will be output by the logger.')

@@ -16,7 +16,7 @@ __Example:__
 
 ```js
 
-const log = perj.create(options)
+const log = new Perj(options)
 if (log.level === 'info') {
   log.level = 'debug'
 }
@@ -37,8 +37,8 @@ Here is a simple example of using the `log.level` property:
 
 ```js
 
-const perj = require('perj')
-const log = perj.create()
+const { Perj } = require('perj')
+const log = new Perj()
 
 console.log(log.level)
 // console output: 'info'

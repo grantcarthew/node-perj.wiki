@@ -30,9 +30,9 @@ This example shows the default `separatorString` being used on a top level key c
 
 ```js
 
-const perj = require('../perj')
+const { Perj } = require('../perj')
 
-const parent = perj.create({ component: 'app' })
+const parent = new Perj({ component: 'app' })
 parent.info('parent')
 // {"level":"info","lvl":50,"component":"app","time":1525643291716,"msg":"parent","data":""}
 
@@ -50,9 +50,9 @@ This example shows a custom `separatorString` being used on a top level key call
 
 ```js
 
-const perj = require('../perj')
+const { Perj } = require('../perj')
 
-const parent = perj.create({ separatorString: ' > ', module: 'app' })
+const parent = new Perj({ separatorString: ' > ', module: 'app' })
 parent.info('parent')
 // {"level":"info","lvl":50,"module":"app","time":1525643291716,"msg":"parent","data":""}
 

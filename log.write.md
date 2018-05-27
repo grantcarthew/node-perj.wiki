@@ -12,8 +12,8 @@ __Example:__
 
 ```js
 
-const perj = require('perj')
-const log = perj.create(options)
+const { Perj } = require('perj')
+const log = new Perj(options)
 
 log.write('custom log string')
 // Standard out: 'custom log string'
@@ -32,8 +32,8 @@ The following example writes 'custom log string' to the configured `write` funct
 
 ```js
 
-const perj = require('perj')
-const log = perj.create(options)
+const { Perj } = require('perj')
+const log = new Perj(options)
 
 log.write('custom log string')
 // Standard out: 'custom log string'

@@ -6,8 +6,8 @@ You create a logger object from the [[perj]] object:
 
 ```js
 
-const perj = require('perj')
-const log = perj.create()
+const { Perj } = require('perj')
+const log = new Perj()
 
 ```
 

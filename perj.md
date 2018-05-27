@@ -4,11 +4,11 @@ When you `require` the `perj` package in your code you will receive the `perj` O
 
 ```js
 
-const perj = require('perj')
+const { Perj, dateTimeFunctions } = require('perj')
 
-const log = perj.create() // creates a logger object
-const dt = perj.dateTimeFunctions.epoch // get a copy of the epoch function
+const log = new Perj() // creates a logger object
+const dt = dateTimeFunctions.epoch // get a copy of the epoch function
 
 ```
 
-Read more about [[perj.create]] and [[perj.dateTimeFunctions]] on their API documents. 👉
+Read more about [[new Perj]] and [[dateTimeFunctions]] on their API documents. 👉

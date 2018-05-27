@@ -28,14 +28,14 @@ This example shows how you can use the `passThrough` option with your own custom
 
 ```js
 
-const perj = require('../perj')
+const { Perj } = require('../perj')
 const host = require('os').hostname()
 const pid = process.pid
 const file = require('path').basename(module.filename)
 const name = 'full'
 const passThrough = true
 
-const log = perj.create({ name, host, pid, file, passThrough, write })
+const log = new Perj({ name, host, pid, file, passThrough, write })
 
 function write (json, obj) {
   const dt = new Date(obj.time)

@@ -28,8 +28,8 @@ Here is an example of using the `perj` logger with no options supplied:
 
 ```js
 
-const perj = require('perj')
-const log = perj.create()
+const { Perj } = require('perj')
+const log = new Perj()
 
 log.info('string message', { simple: 'object' })
 /*
@@ -137,7 +137,7 @@ Set the `version` key to a number which represents the JSON format version. This
 
 ```js
 
-const log = perj.create({ ver: 1 })
+const log = new Perj({ ver: 1 })
 
 ```
 
@@ -150,7 +150,7 @@ If using Node.js there is a global module object that you can use to extract the
 ```js
 
 const moduleName = require('path').basename(module.filename)
-const log = perj.create({ module: moduleName })
+const log = new Perj({ module: moduleName })
 
 ```
 
@@ -162,7 +162,7 @@ A `process` or `pid` can be handy when debugging if you are using Node.js.
 
 ```js
 
-const log = perj.create({ pid: process.pid })
+const log = new Perj({ pid: process.pid })
 
 ```
 
@@ -177,7 +177,7 @@ If you have a distributed application or micro-service a `hostname` or `host` to
 const host = require('os').hostname()
 // Browser
 const host = location.hostname
-const log = perj.create({ host })
+const log = new Perj({ host })
 
 ```
 

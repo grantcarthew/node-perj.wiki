@@ -12,22 +12,22 @@ __Example:__
 
 ```js
 
-const perj = require('perj')
-const log = perj.create(options)
+const { Perj } = require('perj')
+const log = new Perj(options)
 log.child({ module: 'mail' })
 
 ```
 
 ## Description
 
-When you create a logger object from the `perj` object `const log = perj.create()` it will get some default top level properties being `level`, `lvl`, `time`, `msg`, and `data`. These are required top level properties and can not be removed. You may wish to add to these properties. You can do so using two different techniques.
+When you create a logger object from the `perj` object `const log = new Perj()` it will get some default top level properties being `level`, `lvl`, `time`, `msg`, and `data`. These are required top level properties and can not be removed. You may wish to add to these properties. You can do so using two different techniques.
 
-The first technique is during the logger creation call. When you use the [[perj.create]] function and create a logger you can pass an object with one or more key / value pairs to assign as top level properties.
+The first technique is during the logger creation call. When you use the [[new Perj]] function and create a logger you can pass an object with one or more key / value pairs to assign as top level properties.
 
 ```js
 
-const perj = require('perj')
-const log = perj.create({ extra: 'top' })
+const { Perj } = require('perj')
+const log = new Perj({ extra: 'top' })
 log.info('foo')
 // output: {"level":"info","lvl":30,"extra":"top","time":1526279544491,"msg":"foo","data":""}
 
@@ -55,8 +55,8 @@ This example creates three loggers: a parent, first child, and second child.
 
 ```js
 
-const perj = require('perj')
-const parent = perj.create()
+const { Perj } = require('perj')
+const parent = new Perj()
 const firstChild = parent.child({ firstChild: true })
 const secondChild = firstChild.child({ secondChild: true })
 

@@ -12,8 +12,8 @@ __Example:__
 
 ```js
 
-const perj = require('perj')
-const log = perj.create(options)
+const { Perj } = require('perj')
+const log = new Perj(options)
 log.addLevel({ extreme: 1 })
 
 ```
@@ -30,8 +30,8 @@ Adding an `extreme` level to a logger object:
 
 ```js
 
-const perj = require('perj')
-const log = perj.create()
+const { Perj } = require('perj')
+const log = new Perj()
 
 log.addLevel({ extreme: 1 })
 

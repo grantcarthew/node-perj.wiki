@@ -12,8 +12,8 @@ __Example:__
 
 ```js
 
-const perj = require('perj')
-const log = perj.create(options)
+const { Perj } = require('perj')
+const log = new Perj(options)
 log.json(process.config)
 
 ```
@@ -28,8 +28,8 @@ This example is the same as above with the output shown:
 
 ```js
 
-const perj = require('perj')
-const log = perj.create(options)
+const { Perj } = require('perj')
+const log = new Perj(options)
 log.json(process.config)
 
 /*

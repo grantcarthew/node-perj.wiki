@@ -9,7 +9,7 @@ The following options can be changed when creating a log object. None of these o
 | [[levelKey]]          | String     | 'level'                         |
 | [[levelNumberKey]]    | String     | 'lvl'                           |
 | [[dateTimeKey]]       | String     | 'time'                          |
-| [[dateTimeFunction]]  | Function   | perj.dateTimeFunctions.epoch    |
+| [[dateTimeFunction]]  | Function   | dateTimeFunctions.epoch         |
 | [[messageKey]]        | String     | 'msg'                           | 
 | [[dataKey]]           | String     | 'data'                          |
 | [[passThrough]]       | Boolean    | false                           |
@@ -21,7 +21,7 @@ Following is an example of the options object being used to create a logger obje
 
 ```js
 
-const perj = require('perj')
+const { Perj, dateTimeFunctions } = require('perj')
 
 const logOptions = {
   levels: {
@@ -36,13 +36,13 @@ const logOptions = {
   levelKey: 'level',
   levelNumberKey: 'lvl',
   dateTimeKey: 'time',
-  dateTimeFunction: perj.dateTimeFunctions.epoch,
+  dateTimeFunction: dateTimeFunctions.epoch,
   messageKey: 'msg',
   dataKey: 'data',
   passThrough: false,
   write: process.stdout.write.bind(process.stdout)
 }
 
-const log = perj.create(logOptions)
+const log = new Perj(logOptions)
 
 ```

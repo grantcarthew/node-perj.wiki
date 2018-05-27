@@ -8,8 +8,8 @@ Here is an example of creating a logger with just the default options and no add
 
 ```js
 
-const perj = require('perj')
-const log = perj.create()
+const { Perj } = require('perj')
+const log = new Perj()
 log.info('hello world', { foo: 'bar' })
 
 /*
@@ -35,8 +35,8 @@ This example will add a 'module' property to the JSON output:
 
 ```js
 
-const perj = require('perj')
-const log = perj.create({ module: 'Registration' })
+const { Perj } = require('perj')
+const log = new Perj({ module: 'Registration' })
 log.info('hello world', { foo: 'bar' })
 
 /*
@@ -63,13 +63,13 @@ You can add multiple top level properties at once. Here is an example adding for
 
 ```js
 
-const perj = require('perj')
+const { Perj } = require('perj')
 const ver = 1
 const host = require('os').hostname()
 const pid = process.pid
 const file = require('path').basename(module.filename)
 const name = 'app'
-const log = perj.create({ ver, host, pid, file, name })
+const log = new Perj({ ver, host, pid, file, name })
 log.info('hello world', { foo: 'bar' })
 
 /*
@@ -100,14 +100,14 @@ You can use any valid JSON type as the value assigned to the top level propertie
 
 ```js
 
-const perj = require('perj')
+const { Perj } = require('perj')
 const ver = 1
 const host = require('os').hostname()
 const pid = process.pid
 const file = require('path').basename(module.filename)
 const platform = { host, pid, file }
 const name = 'app'
-const log = perj.create({ ver, platform, name })
+const log = new Perj({ ver, platform, name })
 log.info('hello world', { foo: 'bar' })
 
 /*
@@ -138,8 +138,8 @@ Lastly, it is worth seeing the [[log.child]] feature in action here. At the root
 
 ```js
 
-const perj = require('perj')
-const log = perj.create({ module: 'Registration' })
+const { Perj } = require('perj')
+const log = new Perj({ module: 'Registration' })
 log.info('parent log message', { foo: 'bar' })
 
 const clog = log.child({ sub: 'OAuth' })

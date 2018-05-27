@@ -14,9 +14,9 @@ The assigned function should take no arguments and return a valid JSON data type
 
 ## Description:
 
-The `dateTimeFunction` option is used to change the value assigned to the [[dateTimeKey]] key in the JSON output. There is a set of [[helper functions|perj.dateTimeFunctions]] you can use to switch from the default epoch time to unix time or iso format.
+The `dateTimeFunction` option is used to change the value assigned to the [[dateTimeKey]] key in the JSON output. There is a set of [[helper functions|dateTimeFunctions]] you can use to switch from the default epoch time to unix time or iso format.
 
-Here is a copy of the [[helper functions|perj.dateTimeFunctions]] in the [perj.js file](https://github.com/grantcarthew/node-perj/blob/master/perj.js):
+Here is a copy of the [[helper functions|dateTimeFunctions]] in the [perj.js file](https://github.com/grantcarthew/node-perj/blob/master/perj.js):
 
 ```js
 
@@ -30,14 +30,14 @@ const dateTimeFunctions = Object.freeze({
 
 ## Example
 
-This example changes the `dateTimeFunction` to show the different results of the three [[helper functions|perj.dateTimeFunctions]]:
+This example changes the `dateTimeFunction` to show the different results of the three [[helper functions|dateTimeFunctions]]:
 
 ```js
 
-const perj = require('perj')
-const epochLog = perj.create({ dateTimeFunction: perj.dateTimeFunctions.epoch })
-const unixLog = perj.create({ dateTimeFunction: perj.dateTimeFunctions.unix })
-const isoLog = perj.create({ dateTimeFunction: perj.dateTimeFunctions.iso })
+const { Perj, dateTimeFunctions } = require('perj')
+const epochLog = new Perj({ dateTimeFunction: dateTimeFunctions.epoch })
+const unixLog = new Perj({ dateTimeFunction: dateTimeFunctions.unix })
+const isoLog = new Perj({ dateTimeFunction: dateTimeFunctions.iso })
 
 epochLog.info('epoch time format')
 unixLog.info('unix time format')
@@ -58,8 +58,8 @@ The following example uses a custom format function assigned to the `dateTimeFun
 
 ```js
 
-const perj = require('./perj')
-const log = perj.create({ dateTimeFunction: myDateFormat })
+const { Perj } = require('./perj')
+const log = new Perj({ dateTimeFunction: myDateFormat })
 
 function myDateFormat () {
   const dt = new Date()

@@ -1,6 +1,6 @@
 ## Method Signature
 
-### `perj.create(options)`
+### `new Perj(options)`
 
 __Type:__ `Function`
 
@@ -14,8 +14,8 @@ __Example:__
 
 ```js
 
-const perj = require('perj')
-const log = perj.create(options)
+const { Perj } = require('perj')
+const log = new Perj(options)
 
 ```
 
@@ -29,7 +29,7 @@ Following is an example of the [[Options]] object being used to create a logger 
 
 ```js
 
-const perj = require('perj')
+const { Perj, dateTimeFunctions } = require('perj')
 
 const logOptions = {
   levels: {
@@ -44,14 +44,14 @@ const logOptions = {
   levelKey: 'level',
   levelNumberKey: 'lvl',
   dateTimeKey: 'time',
-  dateTimeFunction: perj.dateTimeFunctions.epoch,
+  dateTimeFunction: dateTimeFunctions.epoch,
   messageKey: 'msg',
   dataKey: 'data',
   passThrough: false,
   write: process.stdout.write.bind(process.stdout)
 }
 
-const log = perj.create(logOptions)
+const log = new Perj(logOptions)
 
 ```
 
@@ -59,7 +59,7 @@ The following example adds a `name`, `host`, `pid`, and `file` as top level prop
 
 ```js
 
-const perj = require('perj')
+const { Perj } = require('perj')
 
 // Customise the variables below as needed.
 const ver = 1 // Log format version
@@ -69,7 +69,7 @@ const pid = process.pid
 const file = require('path').basename(module.filename)
 
 // Options not supplied will be set to their defaults
-const log = perj.create({name, host, pid, file})
+const log = new Perj({name, host, pid, file})
 
 log.info('the quick brown fox jumps over the lazy dog')
 

@@ -9,7 +9,7 @@ __logger.js__
 ```js
 
 const path = require('path')
-const perj = require('perj')
+const { Perj } = require('perj')
 const ver = 1
 const host = require('os').hostname()
 const pid = process.pid
@@ -17,7 +17,7 @@ const name = 'app'
 
 module.exports = function newLogger (moduleRef) {
   const file = path.basename(moduleRef.filename)
-  return perj.create({ ver, host, pid, name, file })
+  return new Perj({ ver, host, pid, name, file })
 }
 
 ```
