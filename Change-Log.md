@@ -1,5 +1,9 @@
 # perj Change Log
 
+## v0.0.12 / 2018-05-27
+
+- Switched from `perj.create` to `new Perj`.
+
 ## v0.0.11 / 2018-05-26
 
 - Major changes to performance since v0.0.4.
