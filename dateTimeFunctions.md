@@ -57,7 +57,7 @@ const logOptions = {
   levelKey: 'level',
   levelNumberKey: 'lvl',
   dateTimeKey: 'time',
-  dateTimeFunction: dateTimeFunctions.epoch,
+  dateTimeFunction: dateTimeFunctions.epoch, // <= Change here
   messageKey: 'msg',
   dataKey: 'data',
   passThrough: false,
@@ -68,30 +68,18 @@ const log = new Perj(logOptions)
 
 ```
 
-The following example adds a `name`, `host`, `pid`, and `file` as top level properties to the log entries. These properties do not exist by default because that would require `perj` to import the `os` Node.js module. Node.js modules are not imported to ease the use of `perj` on either Node.js or in the Browser.
+The following example shows the syntax to change to a custom date / time function.
 
 ```js
 
 const { Perj } = require('perj')
 
-// Customise the variables below as needed.
-const ver = 1 // Log format version
-const name = 'QuickStart'
-const host = require('os').hostname()
-const pid = process.pid
-const file = require('path').basename(module.filename)
+function customDateTime () {
+  // Your date time format code goes here.
+  return your.crazy.time.format
+}
 
-// Options not supplied will be set to their defaults
-const log = new Perj({name, host, pid, file})
-
-log.info('the quick brown fox jumps over the lazy dog')
-
-/*
-
-The following will be sent to the process standard out:
-
-{"level":"info","lvl":30,"ver":1,"name":"QuickStart","host":"Dev","pid":56795,"file":"quick.js","time":1526212446856,"msg":"the quick brown fox jumps over the lazy dog","data":""}
-
-*/
+// Do not use `()` below or it will call the function rather than assign it.
+const log = new Perj({ dateTimeFunction: customDateTime })
 
 ```
