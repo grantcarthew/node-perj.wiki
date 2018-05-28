@@ -1,5 +1,11 @@
 # perj Change Log
 
+## v0.0.13 / 2018-05-28
+
+- Fixed `passThrough` separator string issue.
+- Added more examples.
+- Updated devDependencies.
+
 ## v0.0.12 / 2018-05-27
 
 - Switched from `perj.create` to `new Perj`.
