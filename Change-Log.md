@@ -3,6 +3,7 @@
 ## v0.0.13 / 2018-05-28
 
 - Fixed `passThrough` separator string issue.
+- Fixed `passThrough` data string.
 - Added more examples.
 - Updated devDependencies.
 
