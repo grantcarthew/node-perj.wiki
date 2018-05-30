@@ -2,7 +2,7 @@
 
 The [jq](https://stedolan.github.io/jq/) command line tool is an excellent way of analyzing your log files. If you are logging to file and need to view or query the logs for debugging, this is the tool to use.
 
-Go to the [documentation](https://stedolan.github.io/jq/) for `jq` and learn how to use it. Here is a taste:
+Go to the [documentation](https://stedolan.github.io/jq/) for `jq` and learn how to use it. Test it out on [jq play}(https://jqplay.org/). Here is a taste:
 
 ```sh
 
