@@ -23,6 +23,7 @@
 * [[Top Level Properties]]
 * [[Logging Functions]]
 * [[Transports]]
+* [[jq]]
 
 ## API
 
