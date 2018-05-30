@@ -3,6 +3,7 @@
 * [[Home]]
 * [[Performance]]
 * [[Examples]]
+* [[FAQ]]
 * [[Change Log]]
 
 ## How it Works
