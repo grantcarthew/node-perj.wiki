@@ -6,6 +6,7 @@
 - Fixed `passThrough` data string.
 - Added more examples.
 - Updated devDependencies.
+- Fixed undefined and null handling.
 
 ## v0.0.12 / 2018-05-27
 
