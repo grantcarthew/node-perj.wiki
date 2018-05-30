@@ -8,6 +8,6 @@ node app.js | node transport.js
 
 ```
 
-For now you can use the [pino transport](https://getpino.io/#/docs/transports) packages for inspiration.
+See the [examples](https://github.com/grantcarthew/node-perj/tree/master/examples) with `stdin` in the file name. These examples are custom transports you can use by piping your application `stdin` into the example file.
 
-Some transport packages will be written soon and stored in the [examples](https://github.com/grantcarthew/node-perj/tree/master/examples) directory... watch this space.
+You could also use some of the [pino transport](https://getpino.io/#/docs/transports) packages for inspiration.
