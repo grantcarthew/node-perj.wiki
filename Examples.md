@@ -1,6 +1,6 @@
 ## How can I use `perj`?
 
-There is an [`examples`](https://github.com/grantcarthew/node-perj/tree/master/examples) directory with files you can use to get you started using `perj`. This directory is not complete and there will be more examples added as they become available.
+There is an [`examples`](https://github.com/grantcarthew/node-perj/tree/master/examples) directory with files you can use to get you started using `perj`. If you have a good example you would like to add please raise an [issue](https://github.com/grantcarthew/node-perj/issues) or send a [pull request](https://github.com/grantcarthew/node-perj/pulls).
 
 As a best practice write your own logger that wraps `perj` and exports the root logger object. Here is an example for a Node.js application. This example is just to give you an idea on how you can integrate `perj` into your application:
 
