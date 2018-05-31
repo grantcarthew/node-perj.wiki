@@ -4,7 +4,7 @@ There is an [`examples`](https://github.com/grantcarthew/node-perj/tree/master/e
 
 As a best practice write your own logger that wraps `perj` and exports the root logger object.
 
-Here is an example for a Node.js application. This example is just to give you an idea on how you can integrate `perj` into your application. See the [app example](https://github.com/grantcarthew/node-perj/blob/master/examples/app/README.md) for more ideas:
+The following example for Node.js is to give you an idea on how you can integrate `perj` into your application. See the [app example](https://github.com/grantcarthew/node-perj/blob/master/examples/app/README.md) for more ideas:
 
 __logger.js__
 
