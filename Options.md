@@ -2,18 +2,21 @@
 
 The following options can be changed when creating a log object. None of these options are required due to the default values:
 
-| Name                  | Type       | Default                         |
-|-----------------------|------------|---------------------------------|
-| [[levels]]            | Object     | Default Levels (see below)      |
-| [[level]]             | String     | 'info'                          |
-| [[levelKey]]          | String     | 'level'                         |
-| [[levelNumberKey]]    | String     | 'lvl'                           |
-| [[dateTimeKey]]       | String     | 'time'                          |
-| [[dateTimeFunction]]  | Function   | dateTimeFunctions.epoch         |
-| [[messageKey]]        | String     | 'msg'                           | 
-| [[dataKey]]           | String     | 'data'                          |
-| [[passThrough]]       | Boolean    | false                           |
-| [[write]]             | Function   | process.stdout.write            |
+| Name                      | Type       | Default                         |
+|---------------------------|------------|---------------------------------|
+| [[levels]]                | Object     | Default Levels (see below)      |
+| [[level]]                 | String     | 'info'                          |
+| [[levelKey]]              | String     | 'level'                         |
+| [[levelKeyEnabled]]       | Boolean    | true                            |
+| [[levelNumberKey]]        | String     | 'lvl'                           |
+| [[levelNumberKeyEnabled]] | Boolean    | true                            |
+| [[dateTimeKey]]           | String     | 'time'                          |
+| [[dateTimeFunction]]      | Function   | dateTimeFunctions.epoch         |
+| [[messageKey]]            | String     | 'msg'                           | 
+| [[dataKey]]               | String     | 'data'                          |
+| [[separatorString]]       | String     | ':'                             |
+| [[passThrough]]           | Boolean    | false                           |
+| [[write]]                 | Function   | process.stdout.write            |
 
 ## Example
 
@@ -34,11 +37,14 @@ const logOptions = {
   },
   level: 'info',
   levelKey: 'level',
+  levelKeyEnabled: true,
   levelNumberKey: 'lvl',
+  levelNumberKeyEnabled: true,
   dateTimeKey: 'time',
   dateTimeFunction: dateTimeFunctions.epoch,
   messageKey: 'msg',
   dataKey: 'data',
+  separatorString: ':',
   passThrough: false,
   write: process.stdout.write.bind(process.stdout)
 }
