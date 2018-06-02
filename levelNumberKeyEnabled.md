@@ -1,6 +1,6 @@
 ## perj `levelNumberKeyEnabled` Option
 
-The `levelNumberKeyEnabled` option turns on the `levelNumberKey` in the JSON output.
+The `levelNumberKeyEnabled` option turns on the [[levelNumberKey]] in the JSON output.
 
 ### Type: `Boolean`
 
