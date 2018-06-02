@@ -18,7 +18,7 @@ If you set the `levelNumberKeyEnabled` options to 'true' or leave it at the defa
 
 `{"level":"info","lvl":30,"time":1525643291716,"msg":"You have advanced to the next level!","data":""}`
 
-__Warning:__ Do not set both the `levelNumberKeyEnabled` and the `levelKeyEnabled` options to `false` or you will not be able to tell at what level the log output was made.
+__Warning:__ Do not set both the `levelNumberKeyEnabled` and the [[levelKeyEnabled]] options to `false` or you will not be able to tell at what level the log output was made.
 
 ## Example
 
