@@ -1,5 +1,9 @@
 # perj Change Log
 
+## v0.0.14 / 2018-06
+
+- Added `levelKeyEnabled` and `levelNumberKeyEnabled` options.
+
 ## v0.0.13 / 2018-05-28
 
 - Fixed `passThrough` separator string issue.
