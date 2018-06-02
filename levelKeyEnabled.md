@@ -18,6 +18,8 @@ If you set the `levelKeyEnabled` options to 'true' or leave it at the default va
 
 `{"level":"info","lvl":30,"time":1525643291716,"msg":"You have advanced to the next level!","data":""}`
 
+__Warning:__ Do not set both the `levelKeyEnabled` and the [[levelNumberKeyEnabled]] options to `false` or you will not be able to tell at what level the log output was made.
+
 ## Example
 
 This example changes the `levelKeyEnabled` from the default value of `true` to `false`:
