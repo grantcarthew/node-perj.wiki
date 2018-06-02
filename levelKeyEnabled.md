@@ -20,7 +20,7 @@ If you set the `levelKeyEnabled` options to 'true' or leave it at the default va
 
 ## Example
 
-This example changes the `levelKeyEnabled` from the default value of 'true' to 'false':
+This example changes the `levelKeyEnabled` from the default value of `true` to `false`:
 
 ```js
 
