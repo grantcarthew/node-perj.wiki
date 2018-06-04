@@ -56,7 +56,7 @@ function reqSerializer (reqObj) {
 }
 
 app.use(function (req, res, next) {
-  // Nesting 'req' under a 'req' key to enable the 'req' serializer.
+  // Nesting 'req' under a 'req' key to enable the 'reqSerializer' function.
   // Equivalent to log.info({ req: req })
   log.info({ req })
   next()
