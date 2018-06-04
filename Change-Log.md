@@ -3,6 +3,7 @@
 ## v0.0.14 / 2018-06
 
 - Added `levelKeyEnabled` and `levelNumberKeyEnabled` options.
+- Added `serializers` option.
 
 ## v0.0.13 / 2018-05-28
 
