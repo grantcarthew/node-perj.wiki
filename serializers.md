@@ -4,7 +4,7 @@ The `serializers` option allows you to simplify the serialization of complex obj
 
 ### Type: `Object`
 
-### Default: `null`
+### Default: `false`
 
 ### Valid: An object with `keys` set to `function` values.
 
