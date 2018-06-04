@@ -14,7 +14,7 @@ Setting to a [falsey](https://developer.mozilla.org/en-US/docs/Glossary/Falsy) v
 
 If you have a complex object and wish to log some of its properties to your log storage, you will want to simplify it. By passing a properly configured `serializers` object you can offload the simplification process to the `perj` logger.
 
-When you set the `key` in the `serializers` object you need to set it to the name of the complex object you wish to simplify. A good example is the http `request` or `req` object.
+When you set the `key` in the `serializers` object you need to set it to the name of the complex object you wish to simplify.
 
 The `value` you set for the `key` needs to be a function that will take one argument, the original object, and returns a simplified version of the object. It __should not__ return a JSON string. Simply return a JavaScript object with the keys and values set to the content you wish to log.
 
