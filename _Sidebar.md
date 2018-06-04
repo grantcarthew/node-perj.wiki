@@ -21,6 +21,7 @@
   * [[messageKey]]
   * [[dataKey]]
   * [[separatorString]]
+  * [[serializers]]
   * [[passThrough]]
   * [[write]]
 * [[Top Level Properties]]
