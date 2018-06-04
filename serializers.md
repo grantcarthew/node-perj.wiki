@@ -6,7 +6,9 @@ The `serializers` option allows you to simplify the serialization of complex obj
 
 ### Default: `null`
 
-### Valid: An object with `keys` set to `function` values. Setting to a [falsey](https://developer.mozilla.org/en-US/docs/Glossary/Falsy) value disables the serialization logic branch.
+### Valid: An object with `keys` set to `function` values.
+
+Setting to a [falsey](https://developer.mozilla.org/en-US/docs/Glossary/Falsy) value disables the serialization logic branch.
 
 ## Description:
 
