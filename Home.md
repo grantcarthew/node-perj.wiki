@@ -10,23 +10,22 @@ Use the Wiki sidebar menu on the right to learn how to use `perj`. 👉
 
 The `perj` project has the following goals:
 
-* KISS: Keep it simple smiley ✔️
 * Designed to be integrated rather than used out of the box (DIY) ✔️
 * Cross platform (Node.js and Browser) with no platform dependencies ✔️
 * Flexible log and additional property options ✔️
 * Fast ✔️
-* Feature limited ✔️
 
 ## Features
 
 * No dependencies.
+* Flexible API.
 * Flexible log methods:
   * Log items can be any number in any order of any type.
 * The first string is nested under the 'msg' key:
   * First string includes a string argument or an Error message.
   * Additional string arguments are nested under the data key.
 * Objects are nested under the 'data' key as an object or array of objects.
-* No transports included (see primary goal).
+* [[Examples]] to get you started.
 
 ## Rational
 
