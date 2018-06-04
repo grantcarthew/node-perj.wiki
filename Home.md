@@ -1,6 +1,6 @@
 # perj
 
-A simple, fast JSON logger.
+A fast, flexible JSON logger.
 
 [![perj](https://rawgit.com/grantcarthew/node-perj/master/perj.svg)](https://github.com/grantcarthew/node-perj)
 
