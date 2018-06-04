@@ -1,6 +1,6 @@
 ## perj `serializers` Option
 
-The `serializers` option allows you to simplify the serialization of complex object by picking a subset of keys to log.
+The `serializers` option allows you to simplify the serialization of complex objects by picking a subset of keys to log.
 
 ### Type: `Object`
 
