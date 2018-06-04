@@ -18,7 +18,7 @@ const pid = process.pid
 const name = 'app'
 
 module.exports = function newLogger (moduleRef) {
-  const file = path.basename(moduleRef.filename)
+  const file = path.basename(moduleRef.filename, '.js')
   return new Perj({ ver, host, pid, name, file })
 }
 
