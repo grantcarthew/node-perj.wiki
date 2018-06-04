@@ -74,7 +74,7 @@ app.listen(3000, () => {
 
 Standard out for the request object:
 
-{"host":"192.168.245.2:3000","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:60.0) Gecko/20100101 Firefox/60.0","accept":"text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8","accept-language":"en-US,en;q=0.5","accept-encoding":"gzip, deflate","connection":"keep-alive","upgrade-insecure-requests":"1","pragma":"no-cache","cache-control":"no-cache"}},"params":{},"query":{},"remoteAddress":"::ffff:192.168.245.1","remotePort":59889}}
+{"level":"info","lvl":30,"time":1527491425582,"msg":"","data":{"req":{"method":"GET","url":"/","headers":{"host":"192.168.245.2:3000","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:60.0) Gecko/20100101 Firefox/60.0","accept":"text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8","accept-language":"en-US,en;q=0.5","accept-encoding":"gzip, deflate","connection":"keep-alive","upgrade-insecure-requests":"1","pragma":"no-cache","cache-control":"no-cache"}},"params":{},"query":{},"remoteAddress":"::ffff:192.168.245.1","remotePort":59889}}
 
 */
 
