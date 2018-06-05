@@ -4,6 +4,7 @@
 
 - Added `levelKeyEnabled` and `levelNumberKeyEnabled` options.
 - Added `serializers` option.
+- Added `stringifyFunction` option.
 
 ## v0.0.13 / 2018-05-28
 
