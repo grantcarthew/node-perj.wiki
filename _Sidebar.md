@@ -22,6 +22,7 @@
   * [[dataKey]]
   * [[separatorString]]
   * [[serializers]]
+  * [[stringifyFunction]]
   * [[passThrough]]
   * [[write]]
 * [[Top Level Properties]]
