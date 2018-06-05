@@ -16,6 +16,7 @@ The following options can be changed when creating a log object. None of these o
 | [[dataKey]]               | String     | 'data'                          |
 | [[separatorString]]       | String     | ':'                             |
 | [[serializers]]           | String     | 'false'                         |
+| [[stringifyFunction]]     | Function   | 'false'                         |
 | [[passThrough]]           | Boolean    | false                           |
 | [[write]]                 | Function   | process.stdout.write            |
 
@@ -47,6 +48,7 @@ const logOptions = {
   dataKey: 'data',
   separatorString: ':',
   serializers: false,
+  stringifyFunction: JSON.stringify,
   passThrough: false,
   write: process.stdout.write.bind(process.stdout)
 }
