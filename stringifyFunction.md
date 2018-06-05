@@ -6,7 +6,7 @@ The `stringifyFunction` option enables you supply a custom stringify function.
 
 ### Default: `false`
 
-Setting to a [falsey](https://developer.mozilla.org/en-US/docs/Glossary/Falsy) value will cause `perj` to use an internal copy of [fast-safe-stringify](https://www.npmjs.com/package/fast-safe-stringify).
+Setting to a [falsey](https://developer.mozilla.org/en-US/docs/Glossary/Falsy) value will cause `perj` to use an internal copy of [fast-safe-stringify](https://github.com/grantcarthew/node-perj/blob/master/src/stringify.js).
 
 ### Valid: `function (value) { return // valid JSON }`
 
@@ -14,7 +14,7 @@ Setting to a [falsey](https://developer.mozilla.org/en-US/docs/Glossary/Falsy) v
 
 The `stringifyFunction` option is used to change the function used to create JSON output.
 
-By exposing this option you have the flexibility of changing the default copy of [fast-safe-stringify](https://www.npmjs.com/package/fast-safe-stringify) function to any other stringify function.
+By exposing this option you have the flexibility of changing the default copy of [fast-safe-stringify](https://github.com/grantcarthew/node-perj/blob/master/src/stringify.js) function to any other stringify function.
 
 __WARNING:__ Changing this options will customize the JSON output from `perj`. It does not change the JavaScript object you have access to if you use the [[passThrough]] option with a custom [[write]] function.
 
