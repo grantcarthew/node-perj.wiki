@@ -15,8 +15,8 @@ The following options can be changed when creating a log object. None of these o
 | [[messageKey]]            | String     | 'msg'                           | 
 | [[dataKey]]               | String     | 'data'                          |
 | [[separatorString]]       | String     | ':'                             |
-| [[serializers]]           | String     | 'false'                         |
-| [[stringifyFunction]]     | Function   | 'false'                         |
+| [[serializers]]           | String     | false                           |
+| [[stringifyFunction]]     | Function   | false                           |
 | [[passThrough]]           | Boolean    | false                           |
 | [[write]]                 | Function   | process.stdout.write            |
 
