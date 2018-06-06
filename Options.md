@@ -16,7 +16,7 @@ The following options can be changed when creating a log object. None of these o
 | [[dataKey]]                | String     | 'data'                          |
 | [[separatorString]]        | String     | ':'                             |
 | [[serializers]]            | Object     | false (disables serializers)    |
-| [[serializeErrorFunction]] | String     | false                           |
+| [[serializeErrorFunction]] | Function   | [serialize-error](https://github.com/grantcarthew/node-perj/blob/master/src/serialize-error.js) |
 | [[stringifyFunction]]      | Function   | [stringify](https://github.com/grantcarthew/node-perj/blob/master/src/stringify.js) |
 | [[passThrough]]            | Boolean    | false                           |
 | [[write]]                  | Function   | process.stdout.write            |
