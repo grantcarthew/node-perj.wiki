@@ -22,6 +22,7 @@
   * [[dataKey]]
   * [[separatorString]]
   * [[serializers]]
+  * [[serializeErrorFunction]]
   * [[stringifyFunction]]
   * [[passThrough]]
   * [[write]]
