@@ -1,14 +1,15 @@
 ## `perj` Object
 
-When you `require` the `perj` package in your code you will receive the `perj` Object. This Object only has to members to its API; `create` and `dateTimeFunctions`.
+When you `require` or `import` the `perj` package in your code you will receive the `Perj` Object. This object is required to be instantiated and does not have any static methods or properties. You must use the `new` key word to create a logger object.
+
+Because the `Perj` object is exposed it makes it easy for you to extend the prototype (class) to customize your logger within your projects.
 
 ```js
 
-const { Perj, dateTimeFunctions } = require('perj')
+const Perj = require('perj')
 
 const log = new Perj() // creates a logger object
-const dt = dateTimeFunctions.epoch // get a copy of the epoch function
 
 ```
 
-Read more about [[new Perj]] and [[dateTimeFunctions]] on their API documents. 👉
+Read more about the [[constructor|Perj constructor]] and the resulting loggers API. 👉

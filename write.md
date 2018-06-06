@@ -32,7 +32,7 @@ This example taken from the [dev-inprocess-node-console-full.js](https://github.
 
 ```js
 
-const { Perj } = require('../perj')
+const Perj = require('../perj')
 const host = require('os').hostname()
 const pid = process.pid
 const file = require('path').basename(module.filename)

@@ -14,7 +14,7 @@ __Example:__
 
 ```js
 
-const { Perj } = require('perj')
+const Perj = require('perj')
 const log = new Perj(options)
 
 ```
@@ -29,7 +29,7 @@ Following is an example of the [[Options]] object being used to create a logger 
 
 ```js
 
-const { Perj, dateTimeFunctions } = require('perj')
+const Perj = require('perj')
 
 const logOptions = {
   levels: {
@@ -44,7 +44,7 @@ const logOptions = {
   levelKey: 'level',
   levelNumberKey: 'lvl',
   dateTimeKey: 'time',
-  dateTimeFunction: dateTimeFunctions.epoch,
+  dateTimeFunction: () => Date.now(),
   messageKey: 'msg',
   dataKey: 'data',
   passThrough: false,
@@ -59,7 +59,7 @@ The following example adds a `name`, `host`, `pid`, and `file` as top level prop
 
 ```js
 
-const { Perj } = require('perj')
+const Perj = require('perj')
 
 // Customise the variables below as needed.
 const ver = 1 // Log format version

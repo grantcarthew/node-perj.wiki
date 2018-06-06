@@ -11,7 +11,7 @@ __logger.js__
 ```js
 
 const path = require('path')
-const { Perj } = require('perj')
+const Perj = require('perj')
 const ver = 1
 const host = require('os').hostname()
 const pid = process.pid

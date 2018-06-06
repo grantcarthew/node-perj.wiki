@@ -24,7 +24,7 @@ This example changes the `dataKey` from the default of 'data' to 'context':
 
 ```js
 
-const { Perj } = require('perj')
+const Perj = require('perj')
 const log = new Perj({ dataKey: 'context' })
 
 log.info('See attached', { foo: 'bar' })

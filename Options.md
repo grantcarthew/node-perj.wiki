@@ -11,7 +11,7 @@ The following options can be changed when creating a log object. None of these o
 | [[levelNumberKey]]         | String     | 'lvl'                           |
 | [[levelNumberKeyEnabled]]  | Boolean    | true                            |
 | [[dateTimeKey]]            | String     | 'time'                          |
-| [[dateTimeFunction]]       | Function   | dateTimeFunctions.epoch         |
+| [[dateTimeFunction]]       | Function   | () => Date.now() // epoch time  |
 | [[messageKey]]             | String     | 'msg'                           | 
 | [[dataKey]]                | String     | 'data'                          |
 | [[separatorString]]        | String     | ':'                             |
@@ -27,7 +27,7 @@ Following is an example of the options object being used to create a logger obje
 
 ```js
 
-const { Perj, dateTimeFunctions } = require('perj')
+const Perj = require('perj')
 
 const logOptions = {
   levels: {
@@ -44,11 +44,12 @@ const logOptions = {
   levelNumberKey: 'lvl',
   levelNumberKeyEnabled: true,
   dateTimeKey: 'time',
-  dateTimeFunction: dateTimeFunctions.epoch,
+  dateTimeFunction: () => Date.now(),
   messageKey: 'msg',
   dataKey: 'data',
   separatorString: ':',
   serializers: false,
+  serializeErrorFunction: () => { /* Custom Function */ },
   stringifyFunction: JSON.stringify,
   passThrough: false,
   write: process.stdout.write.bind(process.stdout)

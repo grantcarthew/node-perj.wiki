@@ -28,7 +28,7 @@ Here is an example of using the `perj` logger with no options supplied:
 
 ```js
 
-const { Perj } = require('perj')
+const Perj = require('perj')
 const log = new Perj()
 
 log.info('string message', { simple: 'object' })

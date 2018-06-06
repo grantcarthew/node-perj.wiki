@@ -12,7 +12,7 @@ __Example:__
 
 ```js
 
-const { Perj } = require('perj')
+const Perj = require('perj')
 const log = new Perj(options)
 log.child({ module: 'mail' })
 
@@ -26,7 +26,7 @@ The first technique is during the logger creation call. When you use the [[new P
 
 ```js
 
-const { Perj } = require('perj')
+const Perj = require('perj')
 const log = new Perj({ extra: 'top' })
 log.info('foo')
 // output: {"level":"info","lvl":30,"extra":"top","time":1526279544491,"msg":"foo","data":""}
@@ -55,7 +55,7 @@ This example creates three loggers: a parent, first child, and second child.
 
 ```js
 
-const { Perj } = require('perj')
+const Perj = require('perj')
 const parent = new Perj()
 const firstChild = parent.child({ firstChild: true })
 const secondChild = firstChild.child({ secondChild: true })

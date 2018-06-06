@@ -26,7 +26,7 @@ This example changes the `levelKeyEnabled` from the default value of `true` to `
 
 ```js
 
-const { Perj } = require('perj')
+const Perj = require('perj')
 const log = new Perj({ levelKeyEnabled: false })
 
 log.info('You have advanced to the next level!')

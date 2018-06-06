@@ -24,7 +24,7 @@ This example changes the `dateTimeKey` from the default of 'time' to 'dt':
 
 ```js
 
-const { Perj } = require('perj')
+const Perj = require('perj')
 const log = new Perj({ dateTimeKey: 'dt' })
 
 log.info('You have advanced to the next level!')

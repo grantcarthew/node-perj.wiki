@@ -37,7 +37,7 @@ Here is a simple example of using the `log.level` property:
 
 ```js
 
-const { Perj } = require('perj')
+const Perj = require('perj')
 const log = new Perj()
 
 console.log(log.level)

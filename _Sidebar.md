@@ -36,7 +36,6 @@
 ### [[perj]]
 
 * [[constructor]]
-* [[dateTimeFunctions]]
 
 ### [[log]]
 

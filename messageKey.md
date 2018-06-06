@@ -24,7 +24,7 @@ This example changes the `messageKey` from the default of 'msg' to 'message':
 
 ```js
 
-const { Perj } = require('perj')
+const Perj = require('perj')
 const log = new Perj({ messageKey: 'message' })
 
 log.info('You have advanced to the next level!')

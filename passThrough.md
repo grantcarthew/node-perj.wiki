@@ -28,7 +28,7 @@ This example shows how you can use the `passThrough` option with your own custom
 
 ```js
 
-const { Perj } = require('../perj')
+const Perj = require('../perj')
 const host = require('os').hostname()
 const pid = process.pid
 const file = require('path').basename(module.filename)

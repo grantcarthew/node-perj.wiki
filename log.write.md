@@ -12,7 +12,7 @@ __Example:__
 
 ```js
 
-const { Perj } = require('perj')
+const Perj = require('perj')
 const log = new Perj(options)
 
 log.write('custom log string')
@@ -32,7 +32,7 @@ The following example writes 'custom log string' to the configured `write` funct
 
 ```js
 
-const { Perj } = require('perj')
+const Perj = require('perj')
 const log = new Perj(options)
 
 log.write('custom log string')

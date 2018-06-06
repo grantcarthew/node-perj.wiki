@@ -8,7 +8,7 @@ Here is an example of creating a logger with just the default options and no add
 
 ```js
 
-const { Perj } = require('perj')
+const Perj = require('perj')
 const log = new Perj()
 log.info('hello world', { foo: 'bar' })
 
@@ -35,7 +35,7 @@ This example will add a 'module' property to the JSON output:
 
 ```js
 
-const { Perj } = require('perj')
+const Perj = require('perj')
 const log = new Perj({ module: 'Registration' })
 log.info('hello world', { foo: 'bar' })
 
@@ -63,7 +63,7 @@ You can add multiple top level properties at once. Here is an example adding for
 
 ```js
 
-const { Perj } = require('perj')
+const Perj = require('perj')
 const ver = 1
 const host = require('os').hostname()
 const pid = process.pid
@@ -100,7 +100,7 @@ You can use any valid JSON type as the value assigned to the top level propertie
 
 ```js
 
-const { Perj } = require('perj')
+const Perj = require('perj')
 const ver = 1
 const host = require('os').hostname()
 const pid = process.pid
@@ -138,7 +138,7 @@ Lastly, it is worth seeing the [[log.child]] feature in action here. At the root
 
 ```js
 
-const { Perj } = require('perj')
+const Perj = require('perj')
 const log = new Perj({ module: 'Registration' })
 log.info('parent log message', { foo: 'bar' })
 
