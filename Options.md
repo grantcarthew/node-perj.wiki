@@ -2,23 +2,24 @@
 
 The following options can be changed when creating a log object. None of these options are required due to the default values:
 
-| Name                      | Type       | Default                         |
-|---------------------------|------------|---------------------------------|
-| [[levels]]                | Object     | Default Levels (see below)      |
-| [[level]]                 | String     | 'info'                          |
-| [[levelKey]]              | String     | 'level'                         |
-| [[levelKeyEnabled]]       | Boolean    | true                            |
-| [[levelNumberKey]]        | String     | 'lvl'                           |
-| [[levelNumberKeyEnabled]] | Boolean    | true                            |
-| [[dateTimeKey]]           | String     | 'time'                          |
-| [[dateTimeFunction]]      | Function   | dateTimeFunctions.epoch         |
-| [[messageKey]]            | String     | 'msg'                           | 
-| [[dataKey]]               | String     | 'data'                          |
-| [[separatorString]]       | String     | ':'                             |
-| [[serializers]]           | String     | false                           |
-| [[stringifyFunction]]     | Function   | [stringify](https://github.com/grantcarthew/node-perj/blob/master/src/stringify.js) |
-| [[passThrough]]           | Boolean    | false                           |
-| [[write]]                 | Function   | process.stdout.write            |
+| Name                       | Type       | Default                         |
+|----------------------------|------------|---------------------------------|
+| [[levels]]                 | Object     | Default Levels (see below)      |
+| [[level]]                  | String     | 'info'                          |
+| [[levelKey]]               | String     | 'level'                         |
+| [[levelKeyEnabled]]        | Boolean    | true                            |
+| [[levelNumberKey]]         | String     | 'lvl'                           |
+| [[levelNumberKeyEnabled]]  | Boolean    | true                            |
+| [[dateTimeKey]]            | String     | 'time'                          |
+| [[dateTimeFunction]]       | Function   | dateTimeFunctions.epoch         |
+| [[messageKey]]             | String     | 'msg'                           | 
+| [[dataKey]]                | String     | 'data'                          |
+| [[separatorString]]        | String     | ':'                             |
+| [[serializers]]            | Object     | false (disables serializers)    |
+| [[serializeErrorFunction]] | String     | false                           |
+| [[stringifyFunction]]      | Function   | [stringify](https://github.com/grantcarthew/node-perj/blob/master/src/stringify.js) |
+| [[passThrough]]            | Boolean    | false                           |
+| [[write]]                  | Function   | process.stdout.write            |
 
 ## Example
 
