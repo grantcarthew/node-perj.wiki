@@ -60,3 +60,38 @@ Here is the above output in human readable format:
 }
 
 ```
+
+As an comparison here is the same error using the default `Error` serializer:
+
+```json
+{"level":"error","lvl":50,"time":1528267516154,"msg":"Example error","data":{"constructor":"Error","name":"Error","stack":"Error: Example error\n    at repl:1:11\n    at Script.runInThisContext (vm.js:91:20)\n    at REPLServer.defaultEval (repl.js:329:29)\n    at bound (domain.js:396:14)\n    at REPLServer.runBound [as eval] (domain.js:409:12)\n    at REPLServer.onLine (repl.js:625:10)\n    at REPLServer.emit (events.js:187:15)\n    at REPLServer.EventEmitter.emit (domain.js:442:20)\n    at REPLServer.Interface._onLine (readline.js:290:10)\n    at REPLServer.Interface._line (readline.js:638:8)","message":"Example error","Error":{"constructor":"Error","name":"Error","message":"","Object":{"constructor":"Object","name":""}}}}
+
+```
+
+Again, in human readable format:
+
+```js
+
+{
+  "level": "error",
+  "lvl": 50,
+  "time": 1528267516154,
+  "msg": "Example error",
+  "data": {
+    "constructor": "Error",
+    "name": "Error",
+    "stack": "Error: Example error\n    at repl:1:11\n    at Script.runInThisContext (vm.js:91:20)\n    at REPLServer.defaultEval (repl.js:329:29)\n    at bound (domain.js:396:14)\n    at REPLServer.runBound [as eval] (domain.js:409:12)\n    at REPLServer.onLine (repl.js:625:10)\n    at REPLServer.emit (events.js:187:15)\n    at REPLServer.EventEmitter.emit (domain.js:442:20)\n    at REPLServer.Interface._onLine (readline.js:290:10)\n    at REPLServer.Interface._line (readline.js:638:8)",
+    "message": "Example error",
+    "Error": {
+      "constructor": "Error",
+      "name": "Error",
+      "message": "",
+      "Object": {
+        "constructor": "Object",
+        "name": ""
+      }
+    }
+  }
+}
+
+```
