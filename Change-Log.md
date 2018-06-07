@@ -6,6 +6,8 @@
 - Added `serializers` option.
 - Added `stringifyFunction` option.
 - Added `serializeErrorFunction` option.
+- Removed `dateTimeFunctions`.
+- Changed exported object to only `Perj`.
 
 ## v0.0.13 / 2018-05-28
 
