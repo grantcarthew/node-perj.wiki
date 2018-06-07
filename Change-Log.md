@@ -8,6 +8,7 @@
 - Added `serializeErrorFunction` option.
 - Removed `dateTimeFunctions`.
 - Changed exported object to only `Perj`.
+- Added circular reference detection to `serializeErrorFunction`.
 
 ## v0.0.13 / 2018-05-28
 
