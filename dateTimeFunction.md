@@ -20,6 +20,8 @@ By default a simple epoch function is used. If you wish your logs to use unix ti
 
 Please consider the logger performance when changing this option. Using the iso time format or other more complex formatting functions can have a large effect on the logger speed.
 
+Here are the common time format functions for reference:
+
 ```js
 
 function epoch () { return Date.now() }
