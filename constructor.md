@@ -51,8 +51,8 @@ const logOptions = {
   dataKey: 'data',
   separatorString: ':',
   serializers: false,
-  serializeErrorFunction: [serialize-error](https://github.com/grantcarthew/node-perj/blob/master/src/serialize-error.js),
-  stringifyFunction: [stringify](https://github.com/grantcarthew/node-perj/blob/master/src/stringify.js),
+  serializeErrorFunction: (err) => { /* serialize-error.js */ },
+  stringifyFunction: (obj) => { /* stringify.js */ },
   passThrough: false,
   write: process.stdout.write.bind(process.stdout)
 }
