@@ -123,7 +123,7 @@ This key cannot be disabled.
 
 ### `data` Key
 
-One of the primary goals of `perj` was to nest extra messages and data under a top level key. The `data` key is that key.
+One of the primary reasons `perj` was created was to nest extra messages and data under a top level key. By default this key is called `data`.
 
 If you supply more than one string as arguments to the log function the extra strings will be nested under the `data` key.
 
