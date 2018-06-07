@@ -42,11 +42,17 @@ const logOptions = {
   },
   level: 'info',
   levelKey: 'level',
+  levelKeyEnabled: true,
   levelNumberKey: 'lvl',
+  levelNumberKeyEnabled: true,
   dateTimeKey: 'time',
   dateTimeFunction: () => Date.now(),
   messageKey: 'msg',
   dataKey: 'data',
+  separatorString: ':',
+  serializers: false,
+  serializeErrorFunction: [serialize-error](https://github.com/grantcarthew/node-perj/blob/master/src/serialize-error.js),
+  stringifyFunction: [stringify](https://github.com/grantcarthew/node-perj/blob/master/src/stringify.js),
   passThrough: false,
   write: process.stdout.write.bind(process.stdout)
 }
