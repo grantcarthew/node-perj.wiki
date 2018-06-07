@@ -59,7 +59,7 @@ Standard out will be:
 
 ```
 
-There are a couple of points on interest in the above example. Firstly, the `log.level` was set to 'trace'. If this change was not made the `debug` and `trace` messages would not have been seen. Secondly you will see the output contains the 5 required keys being `level`, `lvl`, `time`, `msg`, and `data`. Both the level name and number are present in every log output.
+There are a couple of points on interest in the above example. Firstly, the `log.level` was set to 'trace'. If this change was not made the `debug` and `trace` messages would not have been seen. Secondly you will see the output contains the 5 default keys being `level`, `lvl`, `time`, `msg`, and `data`.
 
 The [[log.level]] setting is important. If you set `log.level = 'warn'` then you will only see `fatal`, `error`, and `warn` log messages sent to the [[write]] function (process.stdout by default). This allows you to turn down the verbosity of the logging in production and likewise turn it up for development.
 
