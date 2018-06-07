@@ -16,7 +16,9 @@ The assigned function should take no arguments and return a valid JSON data type
 
 The `dateTimeFunction` option is used to change the value assigned to the [[dateTimeKey]] key in the JSON output.
 
-By default a simple epoch function is used. If you wish your logs to use unix time or iso time format, change the function by using the `dateTimeFunction` option. You could make up your own function.
+By default a simple epoch function is used. If you wish your logs to use unix time or iso time format, change the function by using the `dateTimeFunction` option.
+
+Please consider the logger performance when changing this option. Using the iso time format or other more complex formatting functions can have a large effect on the logger speed.
 
 ```js
 
