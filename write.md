@@ -28,7 +28,7 @@ See the [[Examples]] document for ideas how you can use the `write` option.
 
 ## Example
 
-This example taken from the [dev-inprocess-node-console-full.js](https://github.com/grantcarthew/node-perj/blob/master/examples/dev-inprocess-node-console-full.js) file changes the `write` option to display full log message details out to the console:
+This example changes the `write` option to display full log message details out to the console:
 
 ```js
 
@@ -36,7 +36,7 @@ const Perj = require('../perj')
 const host = require('os').hostname()
 const pid = process.pid
 const file = require('path').basename(module.filename)
-const name = 'full'
+const name = 'example'
 const passThrough = true
 
 const log = new Perj({ name, host, pid, file, passThrough, write })
@@ -55,7 +55,7 @@ log.info('example text for logging', { foo: 'bar' })
 
 Console output will be:
 
-[2018-05-03T02:46:54.611Z][info][full](Dev:7094:console-full.js) example text for logging
+[2018-05-03T02:46:54.611Z][info][example](Dev:7094:console-full.js) example text for logging
 {
   "foo": "bar"
 }
