@@ -50,6 +50,7 @@ const log = new Perj()
 
 console.dir(log.levels)
 /*
+
 Console output:
 {
     fatal: 60,
@@ -59,6 +60,7 @@ Console output:
     debug: 20,
     trace: 10
 }
+
 */
 
 console.log(log.levels.error)
