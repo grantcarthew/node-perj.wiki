@@ -1,4 +1,4 @@
-## `perj` Object
+## `Perj` Object
 
 When you `require` or `import` the `perj` package in your code you will receive the `Perj` Object. This object is required to be instantiated and does not have any static methods or properties. You must use the `new` key word to create a logger object.
 
