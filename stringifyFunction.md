@@ -4,9 +4,7 @@ The `stringifyFunction` option enables you supply a custom stringify function.
 
 ### Type: `Function`
 
-### Default: `false`
-
-Setting to a [falsey](https://developer.mozilla.org/en-US/docs/Glossary/Falsy) value will cause `perj` to use an internal copy of [fast-safe-stringify](https://github.com/grantcarthew/node-perj/blob/master/src/stringify.js).
+### Default: [stringify](https://github.com/grantcarthew/node-perj/blob/master/src/stringify.js)
 
 ### Valid: `function (value) { return // valid JSON }`
 
