@@ -14,9 +14,9 @@ The assigned function should take no arguments and return a valid JSON data type
 
 ## Description:
 
-The `dateTimeFunction` option is used to change the value assigned to the [[dateTimeKey]] key in the JSON output. There is an [example file](https://github.com/grantcarthew/node-perj/blob/master/examples/util-date-time.js) containing the default epoch time function and a unix time and iso time formats.
+The `dateTimeFunction` option is used to change the value assigned to the [[dateTimeKey]] key in the JSON output.
 
-Here are the three functions from the example file mentioned above:
+By default a simple epoch function is used. If you wish your logs to use unix time or iso time format, change the function by using the `dateTimeFunction` option. You could make up your own function.
 
 ```js
 
