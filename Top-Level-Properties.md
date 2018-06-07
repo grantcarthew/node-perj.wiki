@@ -134,7 +134,7 @@ JSON result in a readable format:
 
 ```
 
-Lastly, it is worth seeing the [[log.child]] feature in action here. At the root of your application you can create a high level logger that has generic application properties. In a sub-module of the application you can further add to the root logger by using the [[log.child]] method to create a child logger from the parent. The child logger will inherit the top level properties from the parent logger and add more top level properties to it.
+It is worth seeing the [[log.child]] feature in action here. At the root of your application you can create a high level logger that has generic application properties. In a sub-module of the application you can further add to the root logger by using the [[log.child]] method to create a child logger from the parent. The child logger will inherit the top level properties from the parent logger and add more top level properties to it.
 
 ```js
 
@@ -174,4 +174,21 @@ JSON result in a readable format:
 
 ```
 
-One of the primary goals of `perj` is 'Designed to be integrated rather than used out of the box (DIY)'. With this in mind and the flexibility of the top level properties, design your own JSON format. Give it a version so you can upgrade in the future.
+Please checkout the [[separatorString]] option to see how you can create a hierarchical key that would look something like this. Take note of the module key:
+
+```js
+
+{
+  "level": "info",
+  "lvl": 30,
+  "module": "Registraion > Route > OAuth > Twitter",
+  "time": 1526271866032,
+  "msg": "child log message",
+  "data": {
+    "foo": "bar"
+  }
+}
+
+```
+
+One of the primary goals of `perj` is 'Designed to be integrated'. With this in mind and the flexibility of the top level properties, design your own JSON format. Give it a version so you can upgrade in the future.
