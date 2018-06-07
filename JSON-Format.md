@@ -87,9 +87,11 @@ See the [[levelKeyEnabled]] options if you would like to disable this key.
 
 The `lvl` key holds the log level corresponding number as you can see from the table above. This number is used internally by `perj` to determine which level log messages should be written out.
 
-Some logging packages only provide a string name of the log level in the log messages. Some logging packages only provide the level number. For the sake of 9 bytes of output, `perj` includes both the level name and number in the JSON output. This will enable you to query the logs for either level or number events.
+Some logging packages only provide a string name of the log level in the log messages. Some logging packages only provide the level number. For the sake of 9 bytes of output, `perj` includes both the level name and number in the JSON output By default. You can disable either of the keys.
 
 See the [[levelNumberKey]] option if you would like to change the name of the key.
+
+See the [[levelNumberKeyEnabled]] option if you would like to disable this key.
 
 ### `time` Key
 
