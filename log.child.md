@@ -23,7 +23,7 @@ child.info('child log message')
 
 When you create a logger object from the `perj` object `const log = new Perj()` it will get some default top level properties being `level`, `lvl`, `time`, `msg`, and `data`. You may wish to add to these properties. You can do so using two different techniques.
 
-The first technique is during the logger creation call. When you use the [[new Perj()]] function and create a logger you can pass an object with one or more key / value pairs to assign as top level properties.
+The first technique is during the logger creation call. When you use the [[new Perj()|constructor]] function and create a logger you can pass an object with one or more key / value pairs to assign as top level properties.
 
 ```js
 
