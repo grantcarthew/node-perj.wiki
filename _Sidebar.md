@@ -33,7 +33,7 @@
 
 ## API
 
-### [[perj]]
+### [[Perj]]
 
 * [[constructor]]
 
