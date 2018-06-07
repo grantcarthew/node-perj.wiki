@@ -30,7 +30,7 @@ const Perj = require('../perj')
 const host = require('os').hostname()
 const pid = process.pid
 const file = require('path').basename(module.filename)
-const name = 'full'
+const name = 'example'
 const passThrough = true
 
 const log = new Perj({ name, host, pid, file, passThrough, write })
@@ -50,7 +50,7 @@ log.info('example text for logging', { foo: 'bar' })
 
 Console output will be:
 
-[2018-05-03T02:46:54.611Z][info][full](Dev:7094:console-full.js) example text for logging
+[2018-05-03T02:46:54.611Z][info][example](Dev:7094:console-full.js) example text for logging
 {
   "foo": "bar"
 }
