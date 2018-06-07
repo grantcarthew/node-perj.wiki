@@ -1,6 +1,6 @@
 ## Using the `perj` Logging Functions
 
-Before you can use `perj` to log content to JSON you need to create a logger using the [[new Perj]] method.
+Before you can use `perj` to log content to JSON you need to create a logger using the [[Perj constructor|constructor]].
 
 ```js
 
