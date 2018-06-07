@@ -62,7 +62,6 @@ newChildLog.info('child')
 
 ```
 
-
 See the [[Top Level Properties]] document for more detail.
 
 ## Examples
