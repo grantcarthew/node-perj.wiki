@@ -4,7 +4,7 @@
 
 __Type:__ `Function`
 
-__Parameter:__ Null or an [[Options]] object.
+__Parameter:__ `undefined` or an [[Options]] object.
 
 __Returns:__ `Object`
 
