@@ -101,17 +101,21 @@ This can easily be changed by using the [[dateTimeFunction]] option.
 
 See the [[dateTimeKey]] option if you would like to change the name of the key.
 
+This key cannot be disabled.
+
 ### `msg` Key
 
 The `msg` key holds the first string argument passed into the log function. The first string logic is based on the following:
 
 1. First string argument found such as `log.info('first')`.
-1. First Error message found such as `log.error(new Error('first'))`.
+1. First `Error` message found such as `log.error(new Error('first'))`.
 1. Whichever of the above is first eg: `log.error('first', new Error('second'))`.
 
 This means the `msg` key will only ever be a string value. Any extra string arguments will be added to the `data` key.
 
 See the [[messageKey]] option if you would like to change the name of the key.
+
+This key cannot be disabled.
 
 ### `data` Key
 
@@ -124,6 +128,8 @@ Any object you supply as arguments to the log function will be nested under the 
 If there is more than one item, being either string or object, that needs to be nested under the `data` key, it is nested as an Array.
 
 See the [[dataKey]] option if you would like to change the name of the key.
+
+This key cannot be disabled.
 
 ## Key Suggestions
 
