@@ -15,4 +15,8 @@ A) Change the [[stringifyFunction]] to a custom function or something like [fast
 
 A) Use the [[jq]] command line tool.
 
+### Q) How do I disable all logging output?
+
+A) If you wish to make your logger silent for some reason, you can customize the [[log levels|levels]]. By creating a `{ silent: Infinity }` logging level you could change the operating [[level]] to `silent`. This would prevent all log output. A corresponding `log.silent()` function would be created, just don't use it. 
+
 
