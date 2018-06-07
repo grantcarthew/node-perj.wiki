@@ -1,4 +1,3 @@
-## Frequently Asked Questions
 
 ### Q) How do I pretty print the log lines to the console?
 
