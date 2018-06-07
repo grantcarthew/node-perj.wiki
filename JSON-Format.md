@@ -111,7 +111,11 @@ The `msg` key holds the first string argument passed into the log function. The 
 1. First `Error` message found such as `log.error(new Error('first'))`.
 1. Whichever of the above is first eg: `log.error('first', new Error('second'))`.
 
-This means the `msg` key will only ever be a string value. Any extra string arguments will be added to the `data` key. If you log two messages, the `msg` key will hold the fisrt one while the second one will be attached to the `data` key. If you log three or more messages `log.info('one', 'two', 'three')`, the `msg` key will hold 'one' while the `data` key will hold an array `['two', 'three']`.
+This means the `msg` key will only ever be a string value. Any extra string arguments will be added to the `data` key.
+
+If you log two messages `log.info('one', 'two')`, the `msg` key will hold the first 'one' while the `data` key will hold the second one 'two'.
+
+If you log three or more messages `log.info('one', 'two', 'three')`, the `msg` key will hold 'one' while the `data` key will hold an array `['two', 'three']`.
 
 See the [[messageKey]] option if you would like to change the name of the key.
 
