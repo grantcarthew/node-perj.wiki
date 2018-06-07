@@ -12,9 +12,15 @@ The `serializeErrorFunction` option enables you supply a custom Error serializer
 
 One of the choices made within the `perj` logger is to be very conservative when it comes to logging `Error` objects. You never know what additional data has been added to the error object. It is also possible the package throwing an error is using a custom error object.
 
-The [internal error serializer function](https://github.com/grantcarthew/node-perj/blob/master/src/serialize-error.js) is very thorough. It crawls up the prototype chain to the parent looking for any extra data to log. It also crawls through extra `Objects` found attached to the `Error` object. Because of this, logging an `Error` object is slow compared to other processes within `perj`. This performance hit should not be an issue on a typical application because exceptions should not happen often or in great frequency.
+The [internal error serializer function](https://github.com/grantcarthew/node-perj/blob/master/src/serialize-error.js) is very thorough. If an `Error` object is logged the default serializer will:
 
-The `serializeErrorFunction` option enables you to change this function to any other that you like. If you believe the approach taken by `perj` is a little too verbose, feel free to supply your own function.
+* Crawl up the prototype chain to the base object looking for any extra data to log.
+* Crawls through extra `Objects` found attached to the `Error` object.
+* Checks for circular references.
+
+Because of this, logging an `Error` object is slow compared to other processes within `perj`. This performance hit should not be an issue on a typical application because exceptions should not happen often or in great frequency.
+
+The `serializeErrorFunction` option enables you to change this function to any other that you like. If you believe the approach taken by `perj` is a little extreme or slow, feel free to supply your own function.
 
 ## Example
 
