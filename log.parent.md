@@ -25,7 +25,7 @@ When using [[log.child]] to create a child logger, the new child logger will hav
 
 ## Examples
 
-Here is a simple example of using the `log.level` property:
+Here is a simple example of using the `log.parent` property:
 
 ```js
 
