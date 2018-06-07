@@ -37,5 +37,5 @@ log.info('logger created')
 
 ```
 
-One of the goals of the `perj` package is 'Designed to be integrated rather than used out of the box (DIY)'. Use `perj` as a lego block and build something spectacular.
+One of the goals of the `perj` package is 'Designed to be integrated (DIY)'. Use `perj` as a lego block and build something spectacular.
 
