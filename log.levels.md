@@ -17,7 +17,19 @@ const log = new Perj(options)
 const levels = log.levels
 
 console.dir(levels)
-// levels object...
+/*
+
+Default levels object:
+{
+  fatal: 60,
+  error: 50,
+  warn: 40,
+  info: 30,
+  debug: 20,
+  trace: 10
+}
+
+*/
 
 ```
 
