@@ -32,7 +32,7 @@ log.info('hello world')
 /*
 
 perj will log the following for the benchmark tests:
-{"level":"info","lvl":30,"v":1,"hostname":"Dev","pid":239309,"time":1526111032987,"msg":"hello world","data":""}
+{"level":30,"pid":238226,"hostname":"dev","v":1,"time":1528345978602,"msg":"hello world","data":""}
 
 pino will log the following for the benchmark tests:
 {"level":30,"time":1526111032989,"msg":"hello world","pid":239309,"hostname":"Dev","v":1}
