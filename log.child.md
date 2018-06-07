@@ -48,6 +48,21 @@ childLog.info('child')
 
 ```
 
+If you use a top level key that already exists in the parent logger and the key is holding a string value, the value becomes hierarchical. For example:
+
+```js
+
+// continue from above
+const newChildLog = log.child({ extra: 'toppy' })
+log.info('parent')
+// output: {"level":"info","lvl":30,"extra":"top","time":1526279764200,"msg":"parent","data":""}
+
+newChildLog.info('child')
+// output: {"level":"info","lvl":30,"extra":"top:toppy","time":1526279764200,"msg":"child","data":""}
+
+```
+
+
 See the [[Top Level Properties]] document for more detail.
 
 ## Examples
