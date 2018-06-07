@@ -32,7 +32,7 @@ This example changes the `write` option to display full log message details out 
 
 ```js
 
-const Perj = require('../perj')
+const Perj = require('perj')
 const host = require('os').hostname()
 const pid = process.pid
 const file = require('path').basename(module.filename)
