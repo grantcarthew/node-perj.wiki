@@ -1,6 +1,6 @@
 # perj Change Log
 
-## v0.0.14 / 2018-06
+## v1.0.0 / 2018-06-07
 
 - Added `levelKeyEnabled` and `levelNumberKeyEnabled` options.
 - Added `serializers` option.
