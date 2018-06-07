@@ -81,6 +81,8 @@ During creation of the logger object you can change the log levels to any names 
 
 See the [[levelKey]] option if you would like to change the name of the key.
 
+See the [[levelKeyEnabled]] options if you would like to disable this key.
+
 ### `lvl` Key
 
 The `lvl` key holds the log level corresponding number as you can see from the table above. This number is used internally by `perj` to determine which level log messages should be written out.
