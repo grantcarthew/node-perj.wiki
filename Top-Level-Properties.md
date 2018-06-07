@@ -29,7 +29,7 @@ JSON result in a readable format:
 
 ```
 
-As you can see from the example above, only the required top level properties of 'level', 'lvl', 'time', 'msg', and 'data' are present.
+As you can see from the example above, only the default top level properties of 'level', 'lvl', 'time', 'msg', and 'data' are present.
 
 This example will add a 'module' property to the JSON output:
 
