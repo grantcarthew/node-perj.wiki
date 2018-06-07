@@ -12,4 +12,4 @@ const log = new Perj() // creates a logger object
 
 ```
 
-Read more about the [[constructor|Perj constructor]] and the resulting loggers API. 👉
+Read more about the [[Perj constructor|constructor]] and the resulting loggers API. 👉
