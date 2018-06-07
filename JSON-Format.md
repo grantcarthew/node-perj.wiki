@@ -139,7 +139,7 @@ This key cannot be disabled.
 
 As stated in the primary goals of the `perj` package, it is designed to be integrated rather than used out of the box. With that in mind the required top level properties were kept to a minimum.
 
-Every log message will have a `level`, `lvl`, `time`, `msg`, and `data` top level property.
+By default every log message will have a `level`, `lvl`, `time`, `msg`, and `data` top level property. You can disable either the `level` key or the `lvl` key. You could disable both. See the [[Options]] for more details.
 
 You can add top level properties or keys easily. See the [[Top Level Properties]] document for more detail.
 
