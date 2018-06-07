@@ -20,11 +20,9 @@ const jsonString = log.stringify(process.config)
 
 ## Description
 
-The `log.stringify` function is a convenience method that exposes the internal `perj` stringify function. This is based on the [fast-safe-stringify](https://www.npmjs.com/package/fast-safe-stringify) package.
+The `log.stringify` function is a convenience method that exposes the internal `perj` stringify function. By default this is based on the [fast-safe-stringify](https://www.npmjs.com/package/fast-safe-stringify) package.
 
-To quote from the [fast-safe-stringify](https://www.npmjs.com/package/fast-safe-stringify) page:
-
-> Gracefully handles circular structures instead of throwing.
+If you change the stringify function using the [[stringifyFunction]] option, then your custom stringify function will be used by the `log.stringify` call.
 
 ## Examples
 
