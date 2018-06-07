@@ -1,6 +1,6 @@
 ## Method Signature
 
-### `log.write(text [, logObject])`
+### `log.write(String [, Object])`
 
 __Type:__ `Function`
 
