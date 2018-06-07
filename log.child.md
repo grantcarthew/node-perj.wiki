@@ -14,7 +14,8 @@ __Example:__
 
 const Perj = require('perj')
 const log = new Perj(options)
-log.child({ module: 'mail' })
+const child = log.child({ module: 'mail' })
+child.info('child log message')
 
 ```
 
