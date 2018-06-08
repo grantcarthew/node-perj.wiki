@@ -1,5 +1,10 @@
 # perj Change Log
 
+## v1.0.1 / 2018-06-08
+
+- Added gzip and source map browser files.
+- Updated README with size badges for browser install.
+
 ## v1.0.0 / 2018-06-07
 
 - Added `levelKeyEnabled` and `levelNumberKeyEnabled` options.
