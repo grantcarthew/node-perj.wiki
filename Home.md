@@ -8,8 +8,6 @@ Use the Wiki sidebar menu on the right to learn how to use `perj`. 👉
 
 ## Goals
 
-The `perj` project has the following goals:
-
 * Designed to be integrated (DIY) ✔️
 * Cross platform (Node.js and Browser) ✔️
 * Flexible log and additional property options ✔️
