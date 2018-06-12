@@ -1,5 +1,9 @@
 # perj Change Log
 
+## v1.0.2
+
+- Improved `null` handling.
+
 ## v1.0.1 / 2018-06-08
 
 - Added gzip and source map browser files.
