@@ -1,5 +1,10 @@
 # perj Change Log
 
+## v1.0.3 / 2018-07-11
+
+* Added invalid options test for `new Perj()` and `log.child()`.
+* Updated dependencies.
+
 ## v1.0.2 / 2018-06-12
 
 - Improved `null` handling.
