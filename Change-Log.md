@@ -2,7 +2,8 @@
 
 ## vNext
 
-* Dev dependencies updated
+* Dev dependencies updated.
+* Added [test-constructs](https://github.com/grantcarthew/node-test-constructs).
 
 
 ## v1.0.3 / 2018-07-11
