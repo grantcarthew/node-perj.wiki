@@ -1,5 +1,10 @@
 # perj Change Log
 
+## vNext
+
+* Dev dependencies updated
+
+
 ## v1.0.3 / 2018-07-11
 
 * Added invalid options test for `new Perj()` and `log.child()`.
