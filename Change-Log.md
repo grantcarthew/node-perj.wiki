@@ -3,8 +3,10 @@
 ## vNext
 
 * Dev dependencies updated.
-* Added [test-constructs](https://github.com/grantcarthew/node-test-constructs).
-
+* Added testing dependency [test-constructs](https://github.com/grantcarthew/node-test-constructs).
+* Created [notation-copy](/src/notation-copy.js).
+* Removed fast-safe-strinigy code and License.
+* If using PassThrough, the passed object is now sanitized.
 
 ## v1.0.3 / 2018-07-11
 
