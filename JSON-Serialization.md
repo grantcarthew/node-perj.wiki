@@ -12,7 +12,7 @@ The [notation-copy](https://github.com/grantcarthew/node-perj/blob/master/src/no
 
 The `notation-copy` module supports the following features:
 
-* Fast Object Parsing.
+* Fast object parsing.
 * Supports the same API as `Object.assign`.
 * Deep copies JavaScript objects in preparation for JSON stringification.
 * Replaces circular references with the `[Circular]` string token.
