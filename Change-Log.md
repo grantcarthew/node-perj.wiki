@@ -1,6 +1,10 @@
 # perj Change Log
 
-## vNext
+## v2.0.1 / 2018-08-03
+
+* Fixed `log.stringify` function arguments.
+
+## v2.0.0 / 2018-08-03
 
 * Dev dependencies updated.
 * Added testing dependency [test-constructs](https://github.com/grantcarthew/node-test-constructs).
