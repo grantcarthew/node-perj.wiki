@@ -1,10 +1,14 @@
 ## Method Signature
 
-### `log.stringify(data)`
+### `log.stringify(object, replacer, spacer)`
 
 __Type:__ `Function`
 
-__Parameter:__ Any JavaScript value.
+__Parameter:__ `object` Any JavaScript value or object.
+
+__Parameter:__ `replacer` A replacer function.
+
+__Parameter:__ `spacer` A number or string used to insert space for formatting.
 
 __Returns:__ JSON `String`
 
@@ -20,7 +24,7 @@ const jsonString = log.stringify(process.config)
 
 ## Description
 
-The `log.stringify` function is a convenience method that exposes the internal `perj` stringify function. By default this is based on the [fast-safe-stringify](https://www.npmjs.com/package/fast-safe-stringify) package.
+The `log.stringify` function is a convenience method that exposes the internal `perj` stringify function. By default this is based on the [notation-copy](https://github.com/grantcarthew/node-perj/blob/master/src/notation-copy.js) module wrapped by `JSON.stringify`.
 
 If you change the stringify function using the [[stringifyFunction]] option, then your custom stringify function will be used by the `log.stringify` call.
 
