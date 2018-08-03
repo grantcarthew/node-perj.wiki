@@ -8,8 +8,8 @@
 
 ## How it Works
 
-* [[JSON Serialization]]
 * [[JSON Format]]
+* [[JSON Serialization]]
 * [[Options]]
   * [[levels]]
   * [[level]]
