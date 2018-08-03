@@ -15,6 +15,7 @@ The `notation-copy` module supports the following features:
 * Fast object parsing.
 * Supports the same API as `Object.assign`.
 * Deep copies JavaScript objects in preparation for JSON stringification.
+* Converts `Error` objects properties into enumerable properties.
 * Replaces circular references with the `[Circular]` string token.
 * Removes non-JSON related artifacts such as Functions.
 * Follows the [JSON.stringify](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify#Description) MDN reference documentation for JavaScript type support.
