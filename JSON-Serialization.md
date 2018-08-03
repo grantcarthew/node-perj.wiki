@@ -4,7 +4,7 @@ Initially with version 1 of the `perj` logger the JavaScript objects were conver
 
 It was discovered soon after the initial version 1 release that the `fast-safe-stringify` module had some issues recursively parsing [Vue.js](https://vuejs.org/) objects. It was also made apparent that using the [[passThrough]] option was literally passing the object references though to the write function.
 
-With these issues in mind a new module was created called [notation-copy](https://github.com/grantcarthew/node-perj/blob/master/src/notation-copy.js).
+With these issues in mind a new internal module was created called [notation-copy](https://github.com/grantcarthew/node-perj/blob/master/src/notation-copy.js).
 
 ## `notation-copy` Module
 
