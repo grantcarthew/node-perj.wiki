@@ -43,7 +43,7 @@ pino will log the following for the benchmark tests:
 
 ## Benchmark Results
 
-Prior to `pino` v5, `perj` was faster in most of the benchmarks. With the release of `pino` v5 and the addition of the [[JSON Serialization|notation copy module]] in `perj`, the performance has dropped. As stated above, performance is not the primary goal of `perj` so this is to be expected.
+Prior to `pino` v5, `perj` was faster in most of the benchmarks. With the release of `pino` v5 and the addition of the [[notation copy module|JSON Serialization]] in `perj`, the performance has dropped. As stated above, performance is not the primary goal of `perj` so this is to be expected.
 
 ### Environment
 
