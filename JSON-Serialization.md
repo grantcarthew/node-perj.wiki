@@ -24,6 +24,6 @@ By passing an object into the `notation-copy` module the returned resulting obje
 
 The `notation-copy` module is used to copy objects passed into the `perj` log methods. These sanitized objects are then stringified with a simple `JSON.stringify` call to provide the logger output. If the [[passThrough]] option is used with a custom [[write]] function, the object passed into the custom write function is clear of circular references and non-JSON related constructs.
 
-Despite copying the content from logged objects, `perj` using the `notation-copy` module remains extremely fast when compared to `pino`. See the [[Performance]] document for more detail.
+Despite copying the content from logged objects, `perj` using the `notation-copy` module remains extremely fast. See the [[Performance]] document for more detail.
 
 
