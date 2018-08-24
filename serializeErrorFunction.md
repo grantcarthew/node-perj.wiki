@@ -4,7 +4,7 @@ The `serializeErrorFunction` option enables you supply a custom Error serializer
 
 ### Type: `Function`
 
-### Default: [Internal](https://github.com/grantcarthew/node-perj/blob/master/src/serialize-error.js) Error serializer function.
+### Default: [Internal](https://github.com/grantcarthew/node-perj/blob/master/src/options.js#L64) Error serializer function.
 
 ### Valid: `function (value) { return // Plain JavaScript Object }`
 
