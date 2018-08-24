@@ -1,5 +1,13 @@
 # perj Change Log
 
+## v3.0.0 / 2018-08-24
+
+* Changed `Error` serialization to include a default name and message.
+* Added a root error flag `error: true` when an `Error` object is logged.
+* Improved the default `stringify` function to add better type support.
+* Changed logging a function so the function is treated as an object for serialization.
+* Updated devDependencies.
+
 ## v2.0.1 / 2018-08-03
 
 * Fixed `log.stringify` function arguments.
