@@ -231,7 +231,8 @@ The above code will produce the following output. Note that I have formatted the
     "stack": "Error: first error\n    at Object.<anonymous> (/home/grant/node-perj/quick.js:33:11)\n    at Module._compile (internal/modules/cjs/loader.js:678:30)\n    at Object.Module._extensions..js (internal/modules/cjs/loader.js:689:10)\n    at Module.load (internal/modules/cjs/loader.js:589:32)\n    at tryModuleLoad (internal/modules/cjs/loader.js:528:12)\n    at Function.Module._load (internal/modules/cjs/loader.js:520:3)\n    at Function.Module.runMain (internal/modules/cjs/loader.js:719:10)\n    at startup (internal/bootstrap/node.js:228:19)\n    at bootstrapNodeJSCore (internal/bootstrap/node.js:576:3)",
     "message": "first error",
     "name": "Error"
-  }
+  },
+  "error": true
 }
 {
   "level": "error",
@@ -256,7 +257,8 @@ The above code will produce the following output. Note that I have formatted the
     "stack": "Error: first error\n    at Object.<anonymous> (/home/grant/node-perj/quick.js:35:43)\n    at Module._compile (internal/modules/cjs/loader.js:678:30)\n    at Object.Module._extensions..js (internal/modules/cjs/loader.js:689:10)\n    at Module.load (internal/modules/cjs/loader.js:589:32)\n    at tryModuleLoad (internal/modules/cjs/loader.js:528:12)\n    at Function.Module._load (internal/modules/cjs/loader.js:520:3)\n    at Function.Module.runMain (internal/modules/cjs/loader.js:719:10)\n    at startup (internal/bootstrap/node.js:228:19)\n    at bootstrapNodeJSCore (internal/bootstrap/node.js:576:3)",
     "message": "first error",
     "name": "Error"
-  }
+  },
+  "error": true
 }
 {
   "level": "error",
@@ -274,7 +276,8 @@ The above code will produce the following output. Note that I have formatted the
       "message": "second error",
       "name": "Error"
     }
-  ]
+  ],
+  "error": true
 }
 {
   "level": "error",
@@ -297,7 +300,8 @@ The above code will produce the following output. Note that I have formatted the
       "message": "third error",
       "name": "Error"
     }
-  ]
+  ],
+  "error": true
 }
 
 ```
