@@ -246,7 +246,8 @@ The above code will produce the following output. Note that I have formatted the
       "name": "Error"
     },
     "custom message after error"
-  ]
+  ],
+  "error": true
 }
 {
   "level": "error",
