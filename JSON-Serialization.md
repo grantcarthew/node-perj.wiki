@@ -17,7 +17,7 @@ The `notation-copy` module supports the following features:
 * Deep copies JavaScript objects in preparation for JSON stringification.
 * Converts `Error` objects properties into enumerable properties.
 * Replaces circular references with the `[Circular]` string token.
-* Removes non-JSON related constructs such as Functions.
+* Removes non-JSON related constructs.
 * Follows the [JSON.stringify](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify#Description) MDN reference documentation for JavaScript type support.
 
 By passing an object into the `notation-copy` module the returned resulting object has no references to the original object and is void of non-JSON constructs.
