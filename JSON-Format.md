@@ -12,6 +12,7 @@ This document explains the JSON structure used for the `perj` logger and why the
   * [time Key](#time-key)
   * [msg Key](#msg-key)
   * [data Key](#data-key)
+  * [error Key](#error-key)
 * [Key Suggestions](#key-suggestions)
   * [version Key](#version-key)
   * [name Key](#name-key)
@@ -134,6 +135,50 @@ If there is more than one item, being either string or object, that needs to be 
 See the [[dataKey]] option if you would like to change the name of the key.
 
 This key cannot be disabled.
+
+## `error` Key
+
+This key was added in v3.0.0 of the `perj` logger to make it easy to query for error log entries.
+
+This is a special top level key that will only be present in the log output if an `Error` object is logged. The `error` key will only ever be set to `true`. If there are no error objects logged the key will not exist. It does not matter if you use `log.error()`, `log.info()`, or any other level to log your message. If an error object exists, the top level error key will be set to true.
+
+Here is an example of an error being logged showing the error key:
+
+```js
+
+const Perj = require('perj')
+const log = new Perj()
+const err = new Error('sample error')
+
+log.info(err)
+/*
+The following string is sent to standard out:
+
+{"level":"info","lvl":30,"time":1535076243098,"msg":"sample error","data":{"stack":"Error: sample error\n    at repl:1:9\n    at Script.runInThisContext (vm.js:90:20)\n    at REPLServer.defaultEval (repl.js:323:29)\n    at bound (domain.js:396:14)\n    at REPLServer.runBound [as eval] (domain.js:409:12)\n    at REPLServer.onLine (repl.js:621:10)\n    at REPLServer.emit (events.js:187:15)\n    at REPLServer.EventEmitter.emit (domain.js:442:20)\n    at REPLServer.Interface._onLine (readline.js:290:10)\n    at REPLServer.Interface._line (readline.js:638:8)","message":"sample error","name":"Error"},"error":true}
+*/
+
+```
+
+Here is the above JSON string in an easy format for analysis:
+
+```js
+
+{
+  "level": "info",
+  "lvl": 30,
+  "time": 1535076243098,
+  "msg": "sample error",
+  "data": {
+    "stack": "Error: sample error\n    at repl:1:9\n    at Script.runInThisContext (vm.js:90:20)\n    at REPLServer.defaultEval (repl.js:323:29)\n    at bound (domain.js:396:14)\n    at REPLServer.runBound [as eval] (domain.js:409:12)\n    at REPLServer.onLine (repl.js:621:10)\n    at REPLServer.emit (events.js:187:15)\n    at REPLServer.EventEmitter.emit (domain.js:442:20)\n    at REPLServer.Interface._onLine (readline.js:290:10)\n    at REPLServer.Interface._line (readline.js:638:8)",
+    "message": "sample error",
+    "name": "Error"
+  },
+  "error": true
+}
+
+```
+
+This key can not be disabled.
 
 ## Key Suggestions
 
