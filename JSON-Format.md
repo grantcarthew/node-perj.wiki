@@ -136,7 +136,7 @@ See the [[dataKey]] option if you would like to change the name of the key.
 
 This key cannot be disabled.
 
-## `error` Key
+### `error` Key
 
 This key was added in v3.0.0 of the `perj` logger to make it easy to query for error log entries.
 
