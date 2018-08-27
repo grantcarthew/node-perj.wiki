@@ -15,6 +15,7 @@ The `notation-copy` module supports the following features:
 * Fast object parsing.
 * Supports the same API as `Object.assign`.
 * Deep copies JavaScript objects in preparation for JSON stringification.
+* Limits recursion to 2000 calls.
 * Converts `Error` objects properties into enumerable properties.
 * Replaces circular references with the `[Circular]` string token.
 * Removes non-JSON related constructs.
@@ -23,6 +24,8 @@ The `notation-copy` module supports the following features:
 By passing an object into the `notation-copy` module the returned resulting object has no references to the original object and is void of non-JSON constructs.
 
 The `notation-copy` module is used to copy objects passed into the `perj` log methods. These sanitized objects are then stringified with a simple `JSON.stringify` call to provide the logger output. If the [[passThrough]] option is used with a custom [[write]] function, the object passed into the custom write function is clear of circular references and non-JSON related constructs.
+
+Due to cross platform support, release v3.0.1 of the Perj module added a recursion limit. Prior to the recursion limit, if the browser `window` object was logged (e.g. `log.info(window)` ) it would kill the browser. Now if the object logged causes 2000 or more recursion calls, the object analysis is aborted and a warning is displayed on the console.
 
 Despite copying the content from logged objects, `perj` using the `notation-copy` module remains extremely fast. See the [[Performance]] document for more detail.
 
