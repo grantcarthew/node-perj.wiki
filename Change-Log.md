@@ -1,5 +1,9 @@
 # perj Change Log
 
+## v3.0.1 / 2018-08-27
+
+* Added a recursive call limit to `notation-copy`.
+
 ## v3.0.0 / 2018-08-24
 
 * Changed `Error` serialization to include a default name and message.
