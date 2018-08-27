@@ -49,7 +49,7 @@ Prior to `pino` v5, `perj` was faster in most of the benchmarks. With the releas
 
 * Lenovo P50 running a Debian 9 virtual machine
 * Node.js v10.9.0
-* `perj` v3.0.0
+* `perj` v3.0.1
 * `pino` v5.3.0
 
 ### Results
@@ -60,56 +60,56 @@ Prior to `pino` v5, `perj` was faster in most of the benchmarks. With the releas
  perj vs pino Benchmark
 ================================================================================
 NOTE: pino is not using extreme mode.
-perj Common Log Operations x 42,644 ops/sec ±1.70% (79 runs sampled)
-pino Common Log Operations x 52,878 ops/sec ±2.28% (80 runs sampled)
-perj Single String Message x 615,648 ops/sec ±1.92% (80 runs sampled)
-pino Single String Message x 557,808 ops/sec ±2.29% (84 runs sampled)
-perj Single Long String x 19,114 ops/sec ±2.29% (83 runs sampled)
-pino Single Long String x 4,322 ops/sec ±0.70% (88 runs sampled)
-perj Flat Object Data x 342,929 ops/sec ±3.21% (82 runs sampled)
-pino Flat Object Data x 424,886 ops/sec ±1.80% (85 runs sampled)
-perj Simple Object Data x 175,375 ops/sec ±2.09% (82 runs sampled)
-pino Simple Object Data x 199,108 ops/sec ±1.77% (84 runs sampled)
-perj Complex Object Data x 51,628 ops/sec ±2.31% (81 runs sampled)
-pino Complex Object Data x 68,898 ops/sec ±1.07% (86 runs sampled)
-perj Deep Object Data x 8,521 ops/sec ±2.13% (85 runs sampled)
-pino Deep Object Data x 13,375 ops/sec ±0.90% (87 runs sampled)
-perj Single String And Object Data x 362,179 ops/sec ±3.47% (80 runs sampled)
-pino Single String And Object Data x 349,231 ops/sec ±1.76% (80 runs sampled)
-perj Logging Error Objects x 31,020 ops/sec ±2.13% (82 runs sampled)
-pino Logging Error Objects x 39,910 ops/sec ±2.56% (83 runs sampled)
-perj Create Single Child x 142,410 ops/sec ±1.65% (86 runs sampled)
-pino Create Single Child x 270,368 ops/sec ±1.75% (81 runs sampled)
-perj Create Two Children x 37,882 ops/sec ±1.42% (88 runs sampled)
-pino Create Two Children x 35,289 ops/sec ±2.26% (82 runs sampled)
-perj Create Three Children x 19,173 ops/sec ±2.59% (81 runs sampled)
-pino Create Three Children x 18,935 ops/sec ±0.90% (86 runs sampled)
+perj Common Log Operations x 43,592 ops/sec ±1.73% (83 runs sampled)
+pino Common Log Operations x 55,642 ops/sec ±2.17% (84 runs sampled)
+perj Single String Message x 606,511 ops/sec ±2.15% (85 runs sampled)
+pino Single String Message x 559,995 ops/sec ±1.74% (84 runs sampled)
+perj Single Long String x 19,050 ops/sec ±2.48% (81 runs sampled)
+pino Single Long String x 4,289 ops/sec ±0.78% (90 runs sampled)
+perj Flat Object Data x 338,647 ops/sec ±2.89% (84 runs sampled)
+pino Flat Object Data x 391,122 ops/sec ±4.02% (79 runs sampled)
+perj Simple Object Data x 144,780 ops/sec ±3.61% (79 runs sampled)
+pino Simple Object Data x 207,604 ops/sec ±1.96% (84 runs sampled)
+perj Complex Object Data x 54,039 ops/sec ±0.86% (90 runs sampled)
+pino Complex Object Data x 69,433 ops/sec ±0.71% (84 runs sampled)
+perj Deep Object Data x 8,652 ops/sec ±2.01% (87 runs sampled)
+pino Deep Object Data x 13,235 ops/sec ±0.85% (87 runs sampled)
+perj Single String And Object Data x 355,919 ops/sec ±3.55% (84 runs sampled)
+pino Single String And Object Data x 350,353 ops/sec ±1.62% (81 runs sampled)
+perj Logging Error Objects x 31,511 ops/sec ±1.78% (86 runs sampled)
+pino Logging Error Objects x 41,397 ops/sec ±1.84% (87 runs sampled)
+perj Create Single Child x 141,852 ops/sec ±1.37% (88 runs sampled)
+pino Create Single Child x 263,959 ops/sec ±1.72% (85 runs sampled)
+perj Create Two Children x 36,452 ops/sec ±1.45% (87 runs sampled)
+pino Create Two Children x 35,483 ops/sec ±1.27% (86 runs sampled)
+perj Create Three Children x 18,380 ops/sec ±4.13% (77 runs sampled)
+pino Create Three Children x 18,126 ops/sec ±1.61% (83 runs sampled)
 ╔═══════════════════════════════╤═══════════╤═══════════╤═════════════════════╗
 ║ Benchmark Ops/Sec             │ perj      │ pino      │ Result              ║
 ╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
-║ Common Log Operations         │ 42644.17  │ 52878.14  │ pino: 19.35% faster ║
+║ Common Log Operations         │ 43592.14  │ 55642.30  │ pino: 21.66% faster ║
 ╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
-║ Single String Message         │ 615648.32 │ 557808.10 │ perj: 9.40% faster  ║
+║ Single String Message         │ 606510.94 │ 559995.12 │ perj: 7.67% faster  ║
 ╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
-║ Single Long String            │ 19114.36  │ 4321.67   │ perj: 77.39% faster ║
+║ Single Long String            │ 19049.85  │ 4288.59   │ perj: 77.49% faster ║
 ╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
-║ Flat Object Data              │ 342928.73 │ 424886.37 │ pino: 19.29% faster ║
+║ Flat Object Data              │ 338647.01 │ 391122.32 │ pino: 13.42% faster ║
 ╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
-║ Simple Object Data            │ 175374.60 │ 199108.35 │ pino: 11.92% faster ║
+║ Simple Object Data            │ 144779.68 │ 207603.95 │ pino: 30.26% faster ║
 ╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
-║ Complex Object Data           │ 51627.69  │ 68898.17  │ pino: 25.07% faster ║
+║ Complex Object Data           │ 54038.50  │ 69432.64  │ pino: 22.17% faster ║
 ╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
-║ Deep Object Data              │ 8521.37   │ 13374.93  │ pino: 36.29% faster ║
+║ Deep Object Data              │ 8651.70   │ 13234.78  │ pino: 34.63% faster ║
 ╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
-║ Single String And Object Data │ 362178.72 │ 349230.69 │ perj: 3.58% faster  ║
+║ Single String And Object Data │ 355918.88 │ 350352.56 │ perj: 1.56% faster  ║
 ╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
-║ Logging Error Objects         │ 31020.37  │ 39910.27  │ pino: 22.27% faster ║
+║ Logging Error Objects         │ 31511.19  │ 41397.27  │ pino: 23.88% faster ║
 ╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
-║ Create Single Child           │ 142409.80 │ 270367.93 │ pino: 47.33% faster ║
+║ Create Single Child           │ 141852.30 │ 263959.23 │ pino: 46.26% faster ║
 ╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
-║ Create Two Children           │ 37881.59  │ 35288.56  │ perj: 6.85% faster  ║
+║ Create Two Children           │ 36452.16  │ 35482.83  │ perj: 2.66% faster  ║
 ╟───────────────────────────────┼───────────┼───────────┼─────────────────────╢
-║ Create Three Children         │ 19173.46  │ 18935.23  │ perj: 1.24% faster  ║
+║ Create Three Children         │ 18379.54  │ 18125.73  │ perj: 1.38% faster  ║
 ╚═══════════════════════════════╧═══════════╧═══════════╧═════════════════════╝
 
 ```
