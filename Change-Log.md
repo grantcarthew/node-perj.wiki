@@ -1,5 +1,9 @@
 # perj Change Log
 
+## v3.1.0 / 2018-09-19
+
+* Added Buffer support for Node.js. Converts Buffer objects to strings.
+
 ## v3.0.2 / 2018-09-19
 
 * Reverted to returning null for functions.
