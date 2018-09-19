@@ -1,5 +1,9 @@
 # perj Change Log
 
+## v3.0.2 / 2018-09-19
+
+* Reverted to returning null for functions.
+
 ## v3.0.1 / 2018-08-27
 
 * Added a recursive call limit to `notation-copy`.
