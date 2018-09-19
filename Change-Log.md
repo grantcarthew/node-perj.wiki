@@ -20,7 +20,7 @@
 
 * Dev dependencies updated.
 * Added testing dependency [test-constructs](https://github.com/grantcarthew/node-test-constructs).
-* Created [notation-copy](/src/notation-copy.js).
+* Created [notation-copy](src/notation-copy.js).
 * Removed fast-safe-strinigy code and License.
 * If using [[passThrough]], the passed object is now sanitized.
 
