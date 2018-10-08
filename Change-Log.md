@@ -1,5 +1,9 @@
 # perj Change Log
 
+## v3.2.0 / 2018-09-19
+
+* Improved Buffer support for utf8, hex, and base64 encoded strings.
+
 ## v3.1.0 / 2018-09-19
 
 * Added Buffer support for Node.js. Converts Buffer objects to strings.
