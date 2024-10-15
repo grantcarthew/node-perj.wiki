@@ -1,5 +1,10 @@
 # perj Change Log
 
+## v4.0.0 / 2024-next
+
+* Migrated tests to [tape](https://github.com/tape-testing/tape).
+* Migrated to only support ECMAScript Modules (ESM).
+
 ## v3.2.0 / 2018-09-19
 
 * Improved Buffer support for utf8, hex, and base64 encoded strings.
