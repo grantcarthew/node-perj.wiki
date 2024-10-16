@@ -4,6 +4,10 @@
 
 * Migrated tests to [tape](https://github.com/tape-testing/tape).
 * Migrated to only support ECMAScript Modules (ESM).
+* Removed Jest, WebPack, Babel, del-cli, nodemon, npm-check-updates, and standard.
+* Migrated to esbuild.
+* Migrated to ESLint.
+* Refactored hasOwnProperty to [hasOwn](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/hasOwn).
 
 ## v3.2.0 / 2018-09-19
 
