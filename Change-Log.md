@@ -1,5 +1,11 @@
 # perj Change Log
 
+## v4.0.1 / 2024-10-25
+
+* Fixed examples
+* Fixed https://github.com/grantcarthew/node-perj/issues/2
+* Fixed ESM export to default
+
 ## v4.0.0 / 2024-10-20
 
 * Migrated tests to [tape](https://github.com/tape-testing/tape).
