@@ -10,15 +10,19 @@ __logger.js__
 
 ```js
 
-const path = require('path')
-import Perj from 'perj'
-const ver = 1
-const host = require('os').hostname()
-const pid = process.pid
-const name = 'app'
+import Perj from 'perj';
+import os from 'os';
+import path from 'path';
 
-module.exports = function newLogger (moduleRef) {
-  const file = path.basename(moduleRef.filename, '.js')
+// Customize the variables below as needed. They are not required.
+const ver = 1;
+const name = 'QuickStart';
+const host = os.hostname();
+const pid = process.pid;
+const file = path.basename(import.meta.url, '.js');
+
+export default function newLogger (metaUrl) {
+  const file = basename(metaUrl, '.js');
   return new Perj({ ver, host, pid, name, file })
 }
 
@@ -29,8 +33,9 @@ Now to use this `logger` module in your application:
 __app.js__
 
 ```js
+import logFactory from './logger.js'
+const log = logFactory(import.meta.url)
 
-const log = require('./logger.js')(module)
 log.info('logger created')
 
 // App code here...

@@ -63,7 +63,7 @@ The following example uses a custom format function assigned to the `dateTimeFun
 
 ```js
 
-const Perj = require('./perj')
+import Perj from 'perj';
 const log = new Perj({ dateTimeFunction: myDateFormat })
 
 function myDateFormat () {

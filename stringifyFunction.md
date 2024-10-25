@@ -23,7 +23,7 @@ This example changes the `stringifyFunction` to the [fast-redact](https://www.np
 ```js
 
 import Perj from 'perj'
-const fastRedact = require('fast-redact')
+import fastRedact from 'fast-redact'
 const mockReq = {
   headers: {
     host: 'http://example.com',

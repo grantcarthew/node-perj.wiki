@@ -65,19 +65,18 @@ The following example adds a `name`, `host`, `pid`, and `file` as top level prop
 
 ```js
 
-import Perj from 'perj'
+import Perj from 'perj';
+import os from 'os';
+import path from 'path';
 
-// Customise the variables below as needed.
-const ver = 1 // Log format version
-const name = 'QuickStart'
-const host = require('os').hostname()
-const pid = process.pid
-const file = require('path').basename(module.filename)
+// Customize the variables below as needed. They are not required.
+const ver = 1;
+const name = 'QuickStart';
+const host = os.hostname();
+const pid = process.pid;
+const file = path.basename(import.meta.url, '.js');
 
-// Options not supplied will be set to their defaults
-const log = new Perj({name, host, pid, file})
-
-log.info('the quick brown fox jumps over the lazy dog')
+const log = new Perj({ ver, name, host, pid, file });
 
 /*
 

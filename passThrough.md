@@ -27,9 +27,10 @@ This example shows how you can use the `passThrough` option with your own custom
 ```js
 
 import Perj from 'perj'
-const host = require('os').hostname()
+import { hostname } from 'os'
+import { basename } from 'path'
 const pid = process.pid
-const file = require('path').basename(module.filename)
+const file = basename(import.meta.url, '.js')
 const name = 'example'
 const passThrough = true
 

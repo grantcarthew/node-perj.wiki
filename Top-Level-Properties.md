@@ -63,12 +63,17 @@ You can add multiple top level properties at once. Here is an example adding for
 
 ```js
 
-import Perj from 'perj'
-const ver = 1
-const host = require('os').hostname()
-const pid = process.pid
-const file = require('path').basename(module.filename)
-const name = 'app'
+import Perj from 'perj';
+import os from 'os';
+import path from 'path';
+
+// Customize the variables below as needed. They are not required.
+const ver = 1;
+const name = 'app';
+const host = os.hostname();
+const pid = process.pid;
+const file = path.basename(import.meta.url, '.js');
+
 const log = new Perj({ ver, host, pid, file, name })
 log.info('hello world', { foo: 'bar' })
 
@@ -100,13 +105,18 @@ You can use any valid JSON type as the value assigned to the top level propertie
 
 ```js
 
-import Perj from 'perj'
-const ver = 1
-const host = require('os').hostname()
-const pid = process.pid
-const file = require('path').basename(module.filename)
+import Perj from 'perj';
+import os from 'os';
+import path from 'path';
+
+// Customize the variables below as needed. They are not required.
+const ver = 1;
+const name = 'app';
+const host = os.hostname();
+const pid = process.pid;
+const file = path.basename(import.meta.url, '.js');
 const platform = { host, pid, file }
-const name = 'app'
+
 const log = new Perj({ ver, platform, name })
 log.info('hello world', { foo: 'bar' })
 

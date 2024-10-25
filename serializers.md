@@ -43,9 +43,9 @@ This example shows how to use the `serializers` option to simplify the http `req
 
 ```js
 
-const express = require('express')
-const app = express()
 import Perj from 'perj'
+import express from 'express'
+const app = express()
 const log = new Perj({ serializers: { req: reqSerializer } })
 
 function reqSerializer (reqObj) {

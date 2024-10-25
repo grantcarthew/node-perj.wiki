@@ -32,11 +32,16 @@ This example changes the `write` option to display full log message details out 
 
 ```js
 
-import Perj from 'perj'
-const host = require('os').hostname()
-const pid = process.pid
-const file = require('path').basename(module.filename)
-const name = 'example'
+import Perj from 'perj';
+import os from 'os';
+import path from 'path';
+
+// Customize the variables below as needed. They are not required.
+const ver = 1;
+const name = 'example';
+const host = os.hostname();
+const pid = process.pid;
+const file = path.basename(import.meta.url, '.js');
 const passThrough = true
 
 const log = new Perj({ name, host, pid, file, passThrough, write })

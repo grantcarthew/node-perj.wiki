@@ -210,7 +210,8 @@ If using Node.js there is a global module object that you can use to extract the
 
 ```js
 
-const moduleName = require('path').basename(module.filename)
+import { basename } from 'path'
+const moduleName = basename(import.meta.url, 'js')
 const log = new Perj({ module: moduleName })
 
 ```
@@ -235,7 +236,7 @@ If you have a distributed application or micro-service a `hostname` or `host` to
 
 // Use one of the following
 // Node.js
-const host = require('os').hostname()
+import { hostname } from 'os'
 // Browser
 const host = location.hostname
 const log = new Perj({ host })
