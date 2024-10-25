@@ -1,5 +1,12 @@
 # perj Change Log
 
+## v4.0.2 / 2024-10-25
+
+* Added extra tests
+* Added test coverage
+* Updated README.md
+* General tidy up
+
 ## v4.0.1 / 2024-10-25
 
 * Fixed examples
