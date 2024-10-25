@@ -1,6 +1,6 @@
 # perj Change Log
 
-## v4.0.0 / 2024-next (not published yet!)
+## v4.0.0 / 2024-10-20
 
 * Migrated tests to [tape](https://github.com/tape-testing/tape).
 * Migrated to only support ECMAScript Modules (ESM).
