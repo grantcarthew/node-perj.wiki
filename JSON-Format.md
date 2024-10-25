@@ -29,7 +29,7 @@ Here is an example of using the `perj` logger with no options supplied:
 
 ```js
 
-const Perj = require('perj')
+import Perj from 'perj'
 const log = new Perj()
 
 log.info('string message', { simple: 'object' })
@@ -146,7 +146,7 @@ Here is an example of an error being logged showing the error key:
 
 ```js
 
-const Perj = require('perj')
+import Perj from 'perj'
 const log = new Perj()
 const err = new Error('sample error')
 

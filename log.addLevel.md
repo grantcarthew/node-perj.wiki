@@ -12,7 +12,7 @@ __Example:__
 
 ```js
 
-const Perj = require('perj')
+import Perj from 'perj'
 const log = new Perj(options)
 log.addLevel({ extreme: 1 })
 
@@ -30,7 +30,7 @@ Adding an `extreme` level to a logger object:
 
 ```js
 
-const Perj = require('perj')
+import Perj from 'perj'
 const log = new Perj()
 
 log.addLevel({ extreme: 1 })

@@ -16,7 +16,7 @@ __Example:__
 
 ```js
 
-const Perj = require('perj')
+import Perj from 'perj'
 const log = new Perj(options)
 const jsonString = log.stringify(process.config)
 
@@ -34,7 +34,7 @@ This example shows the use of both the `log.stringify` function and the [[log.wr
 
 ```js
 
-const Perj = require('perj')
+import Perj from 'perj'
 const log = new Perj()
 
 const thing = log.stringify(process.config)

@@ -6,7 +6,7 @@ You create a logger object from the [[perj]] object:
 
 ```js
 
-const Perj = require('perj')
+import Perj from 'perj'
 const log = new Perj()
 
 ```

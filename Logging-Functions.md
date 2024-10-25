@@ -4,7 +4,7 @@ Before you can use `perj` to log content to JSON you need to create a logger usi
 
 ```js
 
-const Perj = require('perj')
+import Perj from 'perj'
 const log = new Perj()
 
 ```
@@ -31,7 +31,7 @@ Here is what the default [[levels]] object looks like with the names and numbers
 When you create the logger each of these log levels is created as a function. Here is an example using each of the functions and there output:
 
 ```js
-const Perj = require('perj')
+import Perj from 'perj'
 const log = new Perj()
 
 log.level = 'trace'
@@ -77,7 +77,7 @@ I think one of the best features of `perj` is the flexibility in the logging arg
 Let's see how that works with some code. Here is calling the `info` and `error` logging functions with a number of different arguments and their associated output. Note that you can pass Error objects to any log function:
 
 ```js
-const Perj = require('perj')
+import Perj from 'perj'
 const log = new Perj()
 
 log.info('single string')

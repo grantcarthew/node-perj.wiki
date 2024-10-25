@@ -36,7 +36,7 @@ This example changes the `dateTimeFunction` to show the different results of the
 
 ```js
 
-const Perj = require('perj')
+import Perj from 'perj'
 const epochLog = new Perj({ dateTimeFunction: epoch })
 const unixLog = new Perj({ dateTimeFunction: unix })
 const isoLog = new Perj({ dateTimeFunction: iso })

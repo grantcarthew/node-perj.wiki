@@ -27,7 +27,7 @@ Following is an example of the options object being used to create a logger obje
 
 ```js
 
-const Perj = require('perj')
+import Perj from 'perj'
 
 const logOptions = {
   levels: {

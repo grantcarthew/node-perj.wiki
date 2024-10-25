@@ -33,7 +33,7 @@ This example changes the levels significantly:
 
 ```js
 
-const Perj = require('perj')
+import Perj from 'perj'
 const levels = { silly: 100, crazy: 200, nuts: 300 }
 const log = new Perj({ levels, level: 'silly' })
 

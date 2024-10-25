@@ -6,7 +6,7 @@ Because the `Perj` object is exposed it makes it easy for you to extend the prot
 
 ```js
 
-const Perj = require('perj')
+import Perj from 'perj'
 
 const log = new Perj() // creates a logger object
 

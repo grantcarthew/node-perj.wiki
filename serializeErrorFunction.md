@@ -28,7 +28,7 @@ This example changes the `serializeErrorFunction` option to a very simple functi
 
 ```js
 
-const Perj = require('perj')
+import Perj from 'perj'
 
 const log = new Perj({ serializeErrorFunction })
 const err = new Error('Example error')

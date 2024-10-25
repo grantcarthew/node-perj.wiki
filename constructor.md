@@ -14,7 +14,7 @@ __Example:__
 
 ```js
 
-const Perj = require('perj')
+import Perj from 'perj'
 const log = new Perj(options)
 
 ```
@@ -29,7 +29,7 @@ Following is an example of the [[Options]] object being used to create a logger 
 
 ```js
 
-const Perj = require('perj')
+import Perj from 'perj'
 
 const logOptions = {
   levels: {
@@ -65,7 +65,7 @@ The following example adds a `name`, `host`, `pid`, and `file` as top level prop
 
 ```js
 
-const Perj = require('perj')
+import Perj from 'perj'
 
 // Customise the variables below as needed.
 const ver = 1 // Log format version

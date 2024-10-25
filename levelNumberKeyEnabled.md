@@ -26,7 +26,7 @@ This example changes the `levelNumberKeyEnabled` from the default value of 'true
 
 ```js
 
-const Perj = require('perj')
+import Perj from 'perj'
 const log = new Perj({ levelNumberKeyEnabled: false })
 
 log.info('You have advanced to the next level!')
